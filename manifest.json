@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "React Story Facebook (Hybrid)",
   "description": "Thả biểu cảm theo ý muốn của bạn",
-  "version": "6.8.1",
+  "version": "6.9.0",
   "icons": {
     "16": "icon/icon16.png",
     "48": "icon/icon48.png",
