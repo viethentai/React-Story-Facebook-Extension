@@ -189,7 +189,7 @@ function bindActions() {
   });
 
   elements.openStory.addEventListener("click", () => {
-    chrome.tabs.create({ url: `${FACEBOOK_ORIGIN}stories/create/` });
+    chrome.tabs.create({ url: `${FACEBOOK_ORIGIN}stories/` });
   });
 
   elements.themeModeToggle.addEventListener("click", async () => {
