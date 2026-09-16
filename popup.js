@@ -4,6 +4,30 @@ const RECENT_EMOJIS_LIMIT = 12;
 const AUDIO_DB_NAME = "popup-media-db";
 const AUDIO_STORE_NAME = "tracks";
 const AUDIO_STATE_KEY = "audioPlaybackState";
+const LANGUAGE_KEY = "uiLanguage";
+const ENGLISH = {
+  "Browser Action Popup": "Browser Action Popup",
+  "Thả reaction nhanh cho Facebook Story": "Quick reactions for Facebook Stories",
+  "Trạng thái tab hiện tại": "Current tab status", "Đang kiểm tra": "Checking", "Chưa xác định": "Unknown",
+  "Tab": "Tab", "Điều khiển": "Controls", "Cài đặt": "Settings", "Làm mới": "Refresh",
+  "Tìm emoji hoặc dán trực tiếp ký tự…": "Find an emoji or paste a character…", "Gần đây": "Recent", "Kho emoji": "Emoji library",
+  "Chọn một emoji để gửi reaction cho story đang mở.": "Choose an emoji to react to the open story.",
+  "Ngôn ngữ": "Language", "Chọn ngôn ngữ hiển thị cho tiện ích.": "Choose the extension display language.",
+  "Hiện nút nổi trên Facebook": "Show floating button on Facebook", "Bật để dùng bảng emoji trực tiếp trong giao diện story.": "Enable the emoji panel directly in the story interface.",
+  "Chế độ sáng/tối": "Light/dark mode", "Đang tự động đồng bộ theo giao diện web.": "Automatically follows the website appearance.", "Giao diện: Tự động": "Appearance: Auto",
+  "Nền popup": "Popup background", "Chưa có ảnh nền tùy chỉnh.": "No custom background image.", "Thay nền": "Change background", "Xóa nền": "Remove background",
+  "Nhạc nền": "Background music", "Thêm nhiều bài hát và phát các định dạng mà trình duyệt hỗ trợ.": "Add songs and play formats supported by the browser.", "Thêm bài hát": "Add songs", "Xóa playlist": "Clear playlist",
+  "Đang phát": "Now playing", "0 bài": "0 tracks", "Chưa có bài hát nào.": "No songs yet.", "Lùi": "Previous", "Phát": "Play", "Tạm dừng": "Pause", "Tới": "Next", "Âm lượng": "Volume", "Playlist đang trống.": "The playlist is empty.", "Mở Facebook Story": "Open Facebook Story",
+  "Không thể tải danh sách emoji.": "Could not load the emoji list.", "Tab story đã sẵn sàng. Chọn emoji để gửi reaction.": "Story tab is ready. Choose an emoji to react.", "Bạn đang ở Facebook nhưng chưa mở story.": "You are on Facebook, but no story is open.", "Popup chỉ hoạt động khi tab hiện tại là Facebook Story.": "The popup only works when the current tab is a Facebook Story.",
+  "Giao diện: Dark": "Appearance: Dark", "Đang khóa popup ở dark mode.": "Popup is locked to dark mode.", "Giao diện: Light": "Appearance: Light", "Đang khóa popup ở light mode.": "Popup is locked to light mode.",
+  "Ảnh nền đã được cắt theo khung popup và sẽ giữ lại sau khi reload.": "The background is cropped for the popup and retained after reload.",
+  "Không tìm thấy tab": "No tab found", "Không có URL hoạt động": "No active URL", "Sẵn sàng gửi reaction": "Ready to react", "Đang ở Facebook": "On Facebook", "Hãy mở một story": "Open a story", "Sai ngữ cảnh": "Wrong context",
+  "Không có emoji phù hợp với từ khóa hiện tại.": "No emoji matches the current search.", "Các emoji bạn dùng gần đây sẽ hiện ở đây.": "Your recently used emoji will appear here.",
+  "Mở một Facebook Story trước khi gửi reaction.": "Open a Facebook Story before sending a reaction.", "Không tìm thấy tab đang hoạt động.": "Could not find the active tab.", "Không thể kết nối với tab này. Hãy mở Facebook Story và tải lại trang.": "Could not connect to this tab. Open a Facebook Story and reload the page.", "Tab không trả về phản hồi hợp lệ.": "The tab did not return a valid response.",
+  "Không tìm thấy dữ liệu story hiện tại. Hãy tải lại trang story rồi thử lại.": "Could not find the current story data. Reload the story page and try again.", "Không thể gửi reaction.": "Could not send the reaction.", "Tab hiện tại chưa sẵn sàng hoặc Facebook từ chối yêu cầu.": "The current tab is not ready or Facebook rejected the request.",
+  "File nhạc này không phát được trong Chromium. Hãy thử định dạng khác.": "This audio file cannot be played in Chromium. Try another format.", "Không tìm thấy file nhạc hợp lệ để thêm.": "No valid audio files were found to add.", "Đã xóa toàn bộ playlist nhạc.": "The music playlist has been cleared.", "Playlist và lịch sử phát được lưu cục bộ sau khi reload popup.": "The playlist and playback history are stored locally after the popup reloads.",
+  "Đã lưu ảnh nền cho popup.": "Popup background saved.", "Đã xóa ảnh nền và trở về nền mặc định.": "Background removed; the default background is restored.", "Đã lưu cài đặt. Mở Facebook để áp dụng giao diện nổi.": "Settings saved. Open Facebook to apply the floating interface.", "Đã bật giao diện nổi trên trang Facebook.": "Floating interface enabled on Facebook.", "Đã tắt giao diện nổi trên trang Facebook.": "Floating interface disabled on Facebook.", "Đã lưu cài đặt, nhưng tab hiện tại chưa nhận được lệnh. Hãy tải lại trang Facebook.": "Settings saved, but the current tab did not receive the command. Reload Facebook."
+};
 
 const state = {
   activeTab: null,
@@ -25,6 +49,7 @@ const state = {
   audioDuration: 0,
   audioPosition: 0,
   audioRestoreState: null
+  ,language: "vi"
 };
 
 const elements = {};
@@ -35,6 +60,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   });
 
   cacheElements();
+  await loadLanguage();
   bindTabs();
   bindActions();
   bindThemeSync();
@@ -77,6 +103,39 @@ function cacheElements() {
   elements.audioDuration = document.getElementById("audio-duration");
   elements.audioVolume = document.getElementById("audio-volume");
   elements.audioVolumeValue = document.getElementById("audio-volume-value");
+  elements.languageSelect = document.getElementById("language-select");
+}
+
+function t(value) {
+  if (state.language !== "en") return value;
+  let translated = ENGLISH[value] || value;
+  return translated
+    .replace(/^Đã thêm (\d+) bài hát vào playlist\.$/, "Added $1 songs to the playlist.")
+    .replace(/^Đang gửi (.+)\.\.\.$/, "Sending $1...")
+    .replace(/^Đã gửi reaction (.+) tới story hiện tại\.$/, "Sent reaction $1 to the current story.")
+    .replace(/^Gửi lại (.+)$/, "Send $1 again")
+    .replace(/^Đang tự động đồng bộ theo giao diện web \((.+)\)\.$/, "Automatically follows the website appearance ($1).")
+    .replace(/^(\d+) bài$/, "$1 tracks");
+}
+
+async function loadLanguage() {
+  const data = await chrome.storage.local.get({ [LANGUAGE_KEY]: "vi" });
+  state.language = data[LANGUAGE_KEY] === "en" ? "en" : "vi";
+  document.documentElement.lang = state.language;
+  elements.languageSelect.value = state.language;
+  translateStaticContent();
+}
+
+function translateStaticContent() {
+  if (state.language !== "en") return;
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach((node) => {
+    const original = node.nodeValue.trim();
+    if (original && ENGLISH[original]) node.nodeValue = node.nodeValue.replace(original, ENGLISH[original]);
+  });
+  elements.search.placeholder = t(elements.search.placeholder);
 }
 
 function bindTabs() {
@@ -91,6 +150,13 @@ function bindTabs() {
 }
 
 function bindActions() {
+  elements.languageSelect.addEventListener("change", async () => {
+    state.language = elements.languageSelect.value === "en" ? "en" : "vi";
+    await chrome.storage.local.set({ [LANGUAGE_KEY]: state.language });
+    // Reloading restores static Vietnamese source text before applying the selected language.
+    window.location.reload();
+  });
+
   elements.search.addEventListener("input", () => {
     filterEmojis(elements.search.value);
     renderEmojiGrid();
@@ -432,17 +498,17 @@ function updateThemeModeUI() {
   };
 
   const current = mapping[state.themePreference] || mapping.auto;
-  elements.themeModeToggle.textContent = current.button;
+  elements.themeModeToggle.textContent = t(current.button);
   elements.themeModeHelp.textContent = state.themePreference === "auto"
-    ? `Đang tự động đồng bộ theo giao diện web (${state.pageTheme}).`
-    : current.help;
+    ? t(`Đang tự động đồng bộ theo giao diện web (${state.pageTheme}).`)
+    : t(current.help);
 }
 
 function updateBackgroundUI() {
   const hasBackground = Boolean(state.popupBackground);
-  elements.backgroundHelp.textContent = hasBackground
+  elements.backgroundHelp.textContent = t(hasBackground
     ? "Ảnh nền đã được cắt theo khung popup và sẽ giữ lại sau khi reload."
-    : "Chưa có ảnh nền tùy chỉnh.";
+    : "Chưa có ảnh nền tùy chỉnh.");
   elements.resetBackground.disabled = !hasBackground;
 }
 
@@ -588,16 +654,16 @@ async function selectTrack(index, autoplay = false) {
 function updateAudioUI() {
   const hasTracks = state.audioTracks.length > 0;
 
-  elements.audioCount.textContent = `${state.audioTracks.length} bài`;
-  elements.audioCurrent.textContent = state.audioTracks[state.currentTrackIndex]?.name || "Chưa có bài hát nào.";
-  elements.audioPlay.textContent = state.isAudioPlaying ? "Tạm dừng" : "Phát";
+  elements.audioCount.textContent = t(`${state.audioTracks.length} bài`);
+  elements.audioCurrent.textContent = state.audioTracks[state.currentTrackIndex]?.name || t("Chưa có bài hát nào.");
+  elements.audioPlay.textContent = t(state.isAudioPlaying ? "Tạm dừng" : "Phát");
   elements.audioPrev.disabled = !hasTracks;
   elements.audioNext.disabled = !hasTracks;
   elements.audioPlay.disabled = !hasTracks;
   elements.clearAudio.disabled = !hasTracks;
-  elements.audioHelp.textContent = hasTracks
+  elements.audioHelp.textContent = t(hasTracks
     ? "Playlist và lịch sử phát được lưu cục bộ sau khi reload popup."
-    : "Thêm nhiều bài hát và phát các định dạng mà trình duyệt hỗ trợ.";
+    : "Thêm nhiều bài hát và phát các định dạng mà trình duyệt hỗ trợ.");
 
   updateAudioProgressUI();
   updateAudioVolumeUI();
@@ -629,7 +695,7 @@ function renderAudioList() {
   elements.audioList.innerHTML = "";
 
   if (state.audioTracks.length === 0) {
-    elements.audioList.innerHTML = '<div class="empty-state">Playlist đang trống.</div>';
+    elements.audioList.innerHTML = `<div class="empty-state">${t("Playlist đang trống.")}</div>`;
     return;
   }
 
@@ -1012,27 +1078,27 @@ function dataUrlToBytes(dataUrl) {
 
 function renderPageState() {
   if (!state.activeTab?.url) {
-    elements.pageStatus.textContent = "Không tìm thấy tab";
+    elements.pageStatus.textContent = t("Không tìm thấy tab");
     elements.pageStatus.className = "status-pill error";
-    elements.pageMeta.textContent = "Không có URL hoạt động";
+    elements.pageMeta.textContent = t("Không có URL hoạt động");
     return;
   }
 
   if (state.isOnStory) {
-    elements.pageStatus.textContent = "Sẵn sàng gửi reaction";
+    elements.pageStatus.textContent = t("Sẵn sàng gửi reaction");
     elements.pageStatus.className = "status-pill ready";
     elements.pageMeta.textContent = "Facebook Story";
     return;
   }
 
   if (state.isOnFacebook) {
-    elements.pageStatus.textContent = "Đang ở Facebook";
+    elements.pageStatus.textContent = t("Đang ở Facebook");
     elements.pageStatus.className = "status-pill warning";
-    elements.pageMeta.textContent = "Hãy mở một story";
+    elements.pageMeta.textContent = t("Hãy mở một story");
     return;
   }
 
-  elements.pageStatus.textContent = "Sai ngữ cảnh";
+  elements.pageStatus.textContent = t("Sai ngữ cảnh");
   elements.pageStatus.className = "status-pill error";
   elements.pageMeta.textContent = shortenUrl(state.activeTab.url);
 }
@@ -1066,7 +1132,7 @@ function renderEmojiGrid() {
   elements.grid.innerHTML = "";
 
   if (state.filteredEmojis.length === 0) {
-    elements.grid.innerHTML = '<div class="empty-state">Không có emoji phù hợp với từ khóa hiện tại.</div>';
+    elements.grid.innerHTML = `<div class="empty-state">${t("Không có emoji phù hợp với từ khóa hiện tại.")}</div>`;
     return;
   }
 
@@ -1090,7 +1156,7 @@ function renderRecentEmojis() {
   elements.recentList.innerHTML = "";
 
   if (state.recentEmojis.length === 0) {
-    elements.recentList.innerHTML = '<div class="empty-state" style="grid-column: 1 / -1;">Các emoji bạn dùng gần đây sẽ hiện ở đây.</div>';
+    elements.recentList.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">${t("Các emoji bạn dùng gần đây sẽ hiện ở đây.")}</div>`;
     return;
   }
 
@@ -1101,7 +1167,7 @@ function renderRecentEmojis() {
     button.type = "button";
     button.className = "recent-btn";
     button.textContent = value;
-    button.title = `Gửi lại ${value}`;
+    button.title = t(`Gửi lại ${value}`);
     button.disabled = !state.isOnStory || state.isPopupBusy;
     button.addEventListener("click", () => triggerReaction(value));
     fragment.appendChild(button);
@@ -1164,7 +1230,7 @@ function sendCommand(action, payload) {
 }
 
 function setMessage(text, tone = "") {
-  elements.message.textContent = text;
+  elements.message.textContent = t(text);
   elements.message.className = tone ? `message ${tone}` : "message";
 }
 
