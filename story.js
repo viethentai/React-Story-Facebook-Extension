@@ -1,5 +1,6 @@
 const STORY_URL_PREFIX = "https://www.facebook.com/stories/";
-const TARGET_SELECTOR = ".x11lhmoz.x78zum5.x1q0g3np.xsdox4t.xbudbmw.x10l6tqk.xwa60dl.xl56j7k.xtuxyv6";
+//const TARGET_SELECTOR = ".x11lhmoz.x78zum5.x1q0g3np.xsdox4t.xbudbmw.x10l6tqk.xwa60dl.xl56j7k.xtuxyv6";
+const TARGET_SELECTOR = ".xuuh30.x1qenym4.x78zum5.x1q0g3np.x1a02dak.xbudbmw.x193iq5w.x1wxaq2x.x10l6tqk.x3pnbk8.xl56j7k.xtuxyv6";
 
 let isUIEnabled = true;
 let reactContainer = null;
@@ -8,7 +9,6 @@ let currentUrl = location.href;
 let pollingIntervalId = null;
 let historyPatched = false;
 let lastStoryId = null;
-let cachedDtsg = null;
 
 chrome.storage.local.get({ showInPageUI: true }, (data) => {
   isUIEnabled = Boolean(data.showInPageUI);
@@ -16,11 +16,6 @@ chrome.storage.local.get({ showInPageUI: true }, (data) => {
 });
 
 chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
-  if (msg.action === "PING") {
-    sendResponse({ status: "ok" });
-    return false;
-  }
-
   if (msg.action === "GET_PAGE_CONTEXT") {
     sendResponse({
       status: "ok",
@@ -123,6 +118,7 @@ function queueUrlCheck() {
 function handleUrlChange() {
   if (!currentUrl.startsWith(STORY_URL_PREFIX)) {
     stopDomObserver();
+    lastStoryId = null;
     return;
   }
 
@@ -268,11 +264,13 @@ function createReactContainer(emojiList) {
   reactContainer.appendChild(emojiGroup);
 
   reactContainer.addEventListener("mouseenter", () => {
-    document.querySelectorAll("video").forEach((video) => video.pause());
+    reactContainer.pausedVideos = Array.from(document.querySelectorAll("video")).filter((video) => !video.paused);
+    reactContainer.pausedVideos.forEach((video) => video.pause());
   });
 
   reactContainer.addEventListener("mouseleave", () => {
-    document.querySelectorAll("video").forEach((video) => video.play());
+    reactContainer.pausedVideos?.forEach((video) => video.play().catch(() => {}));
+    reactContainer.pausedVideos = [];
   });
 }
 
@@ -291,7 +289,7 @@ function startDomObserver() {
     }
 
     const primaryTarget = document.querySelector(TARGET_SELECTOR);
-    const target = primaryTarget || document.querySelector(".YOUR_FALLBACK_SELECTOR");
+    const target = primaryTarget;
     if (!target || reactContainer.isConnected) {
       return;
     }
@@ -328,13 +326,15 @@ function stopDomObserver() {
   if (reactContainer?.parentNode) {
     reactContainer.parentNode.removeChild(reactContainer);
   }
+
+  if (reactContainer) {
+    reactContainer.pausedVideos = [];
+  }
 }
 
 function setActionButtonsState(btnChangeBg, btnResetBg, disabled) {
   btnChangeBg.disabled = disabled;
   btnResetBg.disabled = disabled;
-  btnChangeBg.style.pointerEvents = disabled ? "none" : "auto";
-  btnResetBg.style.pointerEvents = disabled ? "none" : "auto";
 }
 
 function restoreSavedBackground(emojiGroup) {
@@ -355,13 +355,13 @@ function getStoryId() {
 }
 
 function getFbdtsg() {
-  if (cachedDtsg) {
-    return cachedDtsg;
+  const inputToken = document.querySelector('input[name="fb_dtsg"]')?.value;
+  if (inputToken) {
+    return inputToken;
   }
 
   const match = /"DTSGInitialData".+?"token":"(.+?)"/.exec(document.documentElement.innerHTML);
-  cachedDtsg = match?.[1] || null;
-  return cachedDtsg;
+  return match?.[1] || null;
 }
 
 function getUserId() {
@@ -399,6 +399,10 @@ async function reactStory(userId, fbDtsg, storyId, emoji) {
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body
   });
+
+  if (!response.ok) {
+    throw new Error(`Facebook returned HTTP ${response.status}.`);
+  }
 
   const json = await response.json();
   if (json.errors) {
