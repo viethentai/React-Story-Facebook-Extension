@@ -252,3 +252,9 @@ html[class*="dark"] .react-container .emoji {
     font-size: 14px;
     z-index: 2147483647;
 }
+
+.react-container .emoji {
+    font-family: "BundledEmoji", sans-serif;
+    content-visibility: auto;
+    contain-intrinsic-size: 50px;
+}

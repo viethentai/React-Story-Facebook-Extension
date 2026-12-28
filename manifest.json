@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "React Story Facebook (Hybrid)",
   "description": "Thả biểu cảm theo ý muốn của bạn",
-  "version": "7.5.0",
+  "version": "7.6.0",
   "icons": {
     "16": "icon/icon16.png",
     "48": "icon/icon48.png",
@@ -38,7 +38,7 @@
   ],
   "web_accessible_resources": [
     {
-      "resources": ["db/emoji.json"],
+      "resources": ["db/emoji.json", "fonts/NotoColorEmoji.ttf"],
       "matches": ["https://www.facebook.com/*"]
     }
   ]

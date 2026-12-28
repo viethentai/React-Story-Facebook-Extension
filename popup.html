@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Browser Action Popup</title>
   <style>
+    @font-face {
+      font-family: "BundledEmoji";
+      src: url("fonts/NotoColorEmoji.ttf");
+    }
+
+    .emoji-btn,
+    .recent-btn {
+      font-family: "BundledEmoji", sans-serif !important;
+      content-visibility: auto;
+      contain-intrinsic-size: 44px;
+    }
     :root {
       color-scheme: light;
       --bg: linear-gradient(180deg, #fcfcf7 0%, #f2f6ff 100%);
