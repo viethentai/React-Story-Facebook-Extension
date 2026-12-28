@@ -425,10 +425,9 @@ function getReadableError(error) {
 }
 
 function isDarkMode() {
-  const htmlClass = document.documentElement.className;
-  return (
-    htmlClass.includes("dark") ||
-    htmlClass.includes("theme_dark") ||
-    window.matchMedia("(prefers-color-scheme: dark)").matches
-  );
+  // Giao diện Facebook chọn được ưu tiên hơn giao diện hệ điều hành.
+  const { classList } = document.documentElement;
+  if (classList.contains("__fb-dark-mode")) return true;
+  if (classList.contains("__fb-light-mode")) return false;
+  return window.matchMedia("(prefers-color-scheme: dark)").matches;
 }
