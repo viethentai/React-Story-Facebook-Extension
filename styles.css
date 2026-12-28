@@ -230,3 +230,25 @@ html[class*="dark"] .react-container .emoji {
 .react-container .btn-react {
     will-change: transform;
 }
+
+.react-container.react-container--floating {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 40px;
+    height: 48px;
+    z-index: 2147483647;
+}
+
+.react-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 80px;
+    transform: translateX(-50%);
+    padding: 10px 16px;
+    border-radius: 10px;
+    background: #242526;
+    color: #ffffff;
+    font-size: 14px;
+    z-index: 2147483647;
+}

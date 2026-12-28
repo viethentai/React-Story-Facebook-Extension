@@ -752,6 +752,18 @@
       border-color: rgba(170, 190, 220, 0.12);
     }
 
+    details.setting-card summary {
+      cursor: pointer;
+    }
+
+    details.setting-card[open] > * {
+      margin-bottom: 8px;
+    }
+
+    #stealth-restore {
+      text-align: center;
+    }
+
     #stealth-badge {
       flex: 0 0 auto;
       white-space: nowrap;
@@ -848,12 +860,14 @@
             </div>
           </div>
 
-          <div class="setting-card">
+          <details class="setting-card">
+            <summary class="setting-title">Nâng cao</summary>
             <label class="setting-help" for="stealth-keywords">Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)</label>
             <textarea id="stealth-keywords" class="search keyword-input" rows="4" spellcheck="false"></textarea>
             <button id="stealth-save" class="action-btn" type="button">Lưu từ khóa</button>
             <span id="stealth-saved" class="setting-help" aria-live="polite"></span>
-          </div>
+            <button id="stealth-restore" class="mode-btn" type="button">Khôi phục mặc định</button>
+          </details>
         </div>
       </div>
 
