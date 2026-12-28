@@ -1,4 +1,4 @@
-# React Story Facebook Extension
+# Story Reactions for Facebook
 
 A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that reacts to Facebook Stories with any emoji and can view Stories without sending the "seen" report.
 
