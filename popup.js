@@ -7,6 +7,7 @@ const AUDIO_STATE_KEY = "audioPlaybackState";
 const LANGUAGE_KEY = "uiLanguage";
 const ACTIVE_TAB_KEY = "activePopupTab";
 const ENGLISH = {
+  "Nâng cao": "Advanced", "Khôi phục mặc định": "Restore defaults", "Đã khôi phục từ khóa mặc định.": "Default keywords restored.",
   "Ẩn danh": "Anonymous", "Chặn báo \"đã xem\" Story": "Block Story \"seen\" reports", "Người đăng sẽ không thấy bạn trong danh sách đã xem.": "The poster will not see you in the viewer list.",
   "Đang bật": "On", "Đã tắt": "Off", "Request đã chặn": "Blocked requests", "Đặt lại": "Reset", "Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)": "Keywords / doc_id to block (one per line)", "Lưu từ khóa": "Save keywords",
   "Thả cảm xúc, trả lời hoặc bấm sticker thì chủ story vẫn thấy.": "Reactions, replies and sticker taps are still visible to the poster.",
@@ -433,6 +434,13 @@ async function bindStealth() {
     const list = keywords.value.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
     await chrome.storage.local.set({ stealthKeywords: list });
     saved.textContent = t(`Đã lưu ${list.length} từ khóa.`);
+    setTimeout(() => { saved.textContent = ""; }, 2000);
+  });
+  document.getElementById("stealth-restore").addEventListener("click", async () => {
+    const list = STEALTH_DEFAULTS.stealthKeywords;
+    await chrome.storage.local.set({ stealthKeywords: list });
+    keywords.value = list.join("\n");
+    saved.textContent = t("Đã khôi phục từ khóa mặc định.");
     setTimeout(() => { saved.textContent = ""; }, 2000);
   });
   chrome.storage.onChanged.addListener((changes, area) => {
