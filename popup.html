@@ -38,9 +38,15 @@
       -webkit-user-select: none;
     }
 
+    input,
+    select {
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
     html,
     body {
-      overflow: hidden;
+      overflow-x: hidden;
       scrollbar-width: none;
       -ms-overflow-style: none;
     }
@@ -325,6 +331,7 @@
 
     .action-btn {
       width: 100%;
+      margin-top: 12px;
       padding: 12px 14px;
       color: white;
       background: linear-gradient(135deg, #1f6fff 0%, #0fa4ff 100%);
@@ -342,6 +349,104 @@
       color: var(--text);
       text-align: left;
       white-space: nowrap;
+    }
+
+    #language-select {
+      text-align: center;
+      padding-right: 14px;
+      outline: none;
+      box-shadow: none;
+    }
+
+    .language-picker {
+      position: relative;
+      width: 174px;
+      flex: 0 0 174px;
+    }
+
+    .language-picker #language-select {
+      margin: 0;
+    }
+
+    .language-picker__menu {
+      position: absolute;
+      z-index: 10;
+      top: calc(100% + 6px);
+      left: 0;
+      width: 100%;
+      padding: 5px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--panel-strong);
+      box-shadow: 0 12px 24px rgba(19, 42, 76, 0.18);
+      opacity: 0;
+      transform: translateY(-8px) scaleY(0.94);
+      transform-origin: top center;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 220ms ease, visibility 220ms;
+    }
+
+    .language-picker.is-open .language-picker__menu {
+      opacity: 1;
+      transform: translateY(0) scaleY(1);
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .language-option {
+      display: block;
+      width: 100%;
+      padding: 9px 10px;
+      border: 0;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--text);
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+
+    .language-picker.is-open .language-option {
+      animation: languageOptionIn 220ms ease forwards;
+    }
+
+    .language-picker.is-open .language-option:nth-child(2) {
+      animation-delay: 45ms;
+    }
+
+    .language-option:hover,
+    .language-option.active {
+      background: rgba(31, 111, 255, 0.14);
+    }
+
+    @keyframes languageOptionIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    body[data-page-theme="dark"] .language-picker__menu {
+      background: rgba(21, 29, 43, 0.98);
+      border-color: rgba(170, 190, 220, 0.12);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .language-picker__menu,
+      .language-option {
+        transition: none;
+        animation: none !important;
+      }
+
+      .language-picker.is-open .language-option {
+        opacity: 1;
+        transform: none;
+      }
     }
 
     .player-btn {
@@ -647,12 +752,6 @@
       border-color: rgba(170, 190, 220, 0.12);
     }
 
-    .content.active {
-      max-height: 232px;
-      overflow-y: auto;
-      scrollbar-width: none;
-    }
-
     #stealth-badge {
       flex: 0 0 auto;
       white-space: nowrap;
@@ -717,6 +816,7 @@
         </div>
 
         <div id="message" class="message">Chọn một emoji để gửi reaction cho story đang mở.</div>
+        <button id="open-story" class="action-btn" type="button">Mở Facebook Story</button>
       </div>
 
       <div id="tab-stealth" class="content">
@@ -765,10 +865,13 @@
                 <span class="setting-title" data-i18n="language">Ngôn ngữ</span>
                 <span class="setting-help" data-i18n="languageHelp">Chọn ngôn ngữ hiển thị cho tiện ích.</span>
               </div>
-              <select id="language-select" class="mode-btn" aria-label="Language">
-                <option value="vi">Tiếng Việt</option>
-                <option value="en">English</option>
-              </select>
+              <div class="language-picker">
+                <button id="language-select" class="mode-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">Tiếng Việt</button>
+                <div id="language-menu" class="language-picker__menu" role="listbox" aria-label="Language options">
+                  <button class="language-option" type="button" role="option" data-language="vi">Tiếng Việt</button>
+                  <button class="language-option" type="button" role="option" data-language="en">English</button>
+                </div>
+              </div>
             </div>
           </div>
           <div class="setting-card">
@@ -836,7 +939,6 @@
             </div>
           </div>
 
-          <button id="open-story" class="action-btn" type="button">Mở Facebook Story</button>
         </div>
       </div>
     </section>
