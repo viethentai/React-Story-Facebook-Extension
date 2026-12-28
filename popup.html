@@ -59,24 +59,7 @@
       padding: 18px;
       font-family: "Segoe UI Variable Display", "Segoe UI", "Trebuchet MS", sans-serif;
       background: var(--bg);
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
       color: var(--text);
-    }
-
-    body.has-custom-bg {
-      background-image:
-        linear-gradient(rgba(255, 255, 255, 0.52), rgba(255, 255, 255, 0.52)),
-        var(--popup-bg-image),
-        var(--bg);
-    }
-
-    body[data-page-theme="dark"].has-custom-bg {
-      background-image:
-        linear-gradient(rgba(15, 23, 35, 0.62), rgba(15, 23, 35, 0.62)),
-        var(--popup-bg-image),
-        var(--bg);
     }
 
     body::before,
@@ -250,7 +233,7 @@
 
     .tabs {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(3, 1fr);
       gap: 8px;
       padding: 4px;
       border-radius: 16px;
@@ -663,6 +646,30 @@
       background: rgba(255, 255, 255, 0.06);
       border-color: rgba(170, 190, 220, 0.12);
     }
+
+    .content.active {
+      max-height: 232px;
+      overflow-y: auto;
+      scrollbar-width: none;
+    }
+
+    #stealth-badge {
+      flex: 0 0 auto;
+      white-space: nowrap;
+    }
+
+    .keyword-input {
+      width: 100%;
+      resize: none;
+      user-select: text;
+      -webkit-user-select: text;
+      font-family: Consolas, monospace;
+    }
+
+    .stat-value {
+      font-size: 20px;
+      font-weight: 700;
+    }
   </style>
 </head>
 <body>
@@ -689,6 +696,7 @@
     <section class="panel">
       <div class="tabs">
         <button class="tab active" data-target="tab-remote">Điều khiển</button>
+        <button class="tab" data-target="tab-stealth">Ẩn danh</button>
         <button class="tab" data-target="tab-settings">Cài đặt</button>
       </div>
 
@@ -709,6 +717,44 @@
         </div>
 
         <div id="message" class="message">Chọn một emoji để gửi reaction cho story đang mở.</div>
+      </div>
+
+      <div id="tab-stealth" class="content">
+        <div class="setting-block">
+          <div class="setting-card">
+            <div class="setting-row">
+              <div class="setting-copy">
+                <span class="setting-title">Chặn báo "đã xem" Story</span>
+                <span class="setting-help">Người đăng sẽ không thấy bạn trong danh sách đã xem.</span>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="stealth-toggle">
+                <span class="toggle-track"></span>
+              </label>
+            </div>
+            <div class="setting-row">
+              <span id="stealth-badge" class="status-pill">Đang kiểm tra</span>
+              <span class="setting-help">Thả cảm xúc, trả lời hoặc bấm sticker thì chủ story vẫn thấy.</span>
+            </div>
+          </div>
+
+          <div class="setting-card">
+            <div class="setting-row">
+              <div class="setting-copy">
+                <span class="setting-help">Request đã chặn</span>
+                <span id="stealth-count" class="stat-value">0</span>
+              </div>
+              <button id="stealth-reset" class="ghost-btn" type="button">Đặt lại</button>
+            </div>
+          </div>
+
+          <div class="setting-card">
+            <label class="setting-help" for="stealth-keywords">Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)</label>
+            <textarea id="stealth-keywords" class="search keyword-input" rows="4" spellcheck="false"></textarea>
+            <button id="stealth-save" class="action-btn" type="button">Lưu từ khóa</button>
+            <span id="stealth-saved" class="setting-help" aria-live="polite"></span>
+          </div>
+        </div>
       </div>
 
       <div id="tab-settings" class="content">
@@ -745,20 +791,6 @@
                 <span id="theme-mode-help" class="setting-help">Đang tự động đồng bộ theo giao diện web.</span>
               </div>
               <button id="theme-mode-toggle" class="mode-btn" type="button">Giao diện: Tự động</button>
-            </div>
-          </div>
-
-          <div class="setting-card">
-            <div class="setting-stack">
-              <div class="setting-copy">
-                <span class="setting-title">Nền popup</span>
-                <span id="background-help" class="setting-help">Chưa có ảnh nền tùy chỉnh.</span>
-              </div>
-              <div class="inline-actions">
-                <button id="change-background" class="mode-btn" type="button">Thay nền</button>
-                <button id="reset-background" class="mode-btn" type="button">Xóa nền</button>
-              </div>
-              <input id="background-file" type="file" accept="image/*" hidden>
             </div>
           </div>
 
