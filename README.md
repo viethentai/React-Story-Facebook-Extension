@@ -18,7 +18,7 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that r
 ## Anonymous viewing
 
 - It only blocks the "seen" report. Reactions, replies, polls and stickers are still visible to the poster.
-- Facebook changes its API from time to time. If you show up as a viewer, open DevTools → **Network** → filter `graphql`, then add the new `fb_api_req_friendly_name` or `doc_id` in the **Anonymous** tab.
+- Facebook changes its API from time to time. If you show up as a viewer, open DevTools → **Network** → filter `graphql`, then add the new `fb_api_req_friendly_name` or `doc_id` under **Anonymous → Advanced**.
 - Test with a second account first.
 
 ## Project structure
