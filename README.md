@@ -29,7 +29,8 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that r
 | `popup.html`, `popup.js` | Popup interface |
 | `story.js`, `styles.css` | Emoji button on the Story page |
 | `interceptor.js`, `bridge.js` | "Seen" report blocking |
-| `db/emoji.json` | Emoji list |
+| `db/emoji.json` | Emoji list with English and Vietnamese names |
+| `fonts/` | Bundled color emoji font |
 
 ## Screenshots
 
@@ -37,6 +38,8 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that r
 ![](https://i.pinimg.com/736x/ad/37/ae/ad37ae3b3ba5e29312f6c3d05a2b95cc.jpg)
 
 ## Credits and license
+
+Emoji data comes from [Emojibase](https://github.com/milesj/emojibase) ([MIT](db/LICENSE-emojibase.txt)). The font is [Noto Color Emoji](https://github.com/googlefonts/noto-emoji) ([license](fonts/LICENSE.txt)).
 
 Remade from [whoant/react-story-facebook](https://github.com/whoant/react-story-facebook).
 
