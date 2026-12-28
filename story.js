@@ -238,6 +238,10 @@ function createReactContainer(emojiList) {
       const userId = getUserId();
 
       if (!storyId || !fbDtsg || !userId) {
+        showToast(
+          "Không tìm thấy dữ liệu story. Hãy tải lại trang rồi thử lại.",
+          "Story data not found. Reload the page and try again."
+        );
         return;
       }
 
@@ -245,6 +249,7 @@ function createReactContainer(emojiList) {
         await reactStory(userId, fbDtsg, storyId, emoji.value);
       } catch (error) {
         console.error("Failed to send reaction from inline panel:", error);
+        showToast("Không gửi được cảm xúc.", "Could not send the reaction.");
       }
     });
     emojiGroup.appendChild(item);
@@ -290,11 +295,14 @@ function startDomObserver() {
 
     const primaryTarget = document.querySelector(TARGET_SELECTOR);
     const target = primaryTarget;
-    if (!target || reactContainer.isConnected) {
+    // Nút đang ở vị trí dự phòng thì chuyển về đúng chỗ khi tìm thấy.
+    const isFloating = reactContainer.classList.contains("react-container--floating");
+    if (!target || (reactContainer.isConnected && !isFloating)) {
       return;
     }
 
     try {
+      reactContainer.classList.remove("react-container--floating");
       target.appendChild(reactContainer);
     } catch (error) {
       console.error("Failed to inject story controls:", error);
@@ -302,6 +310,13 @@ function startDomObserver() {
   };
 
   tryInject();
+  // Sau 3 giây vẫn không tìm thấy vị trí quen thuộc thì đặt nút ở góc màn hình.
+  setTimeout(() => {
+    if (domObserver && reactContainer && !reactContainer.isConnected) {
+      reactContainer.classList.add("react-container--floating");
+      document.body.appendChild(reactContainer);
+    }
+  }, 3000);
   domObserver = new MutationObserver(tryInject);
 
   const observeTarget = document.body || document.documentElement;
@@ -351,7 +366,39 @@ function restoreSavedBackground(emojiGroup) {
 
 function getStoryId() {
   const elements = document.getElementsByClassName("xh8yej3 x1n2onr6 xl56j7k x5yr21d x78zum5 x6s0dn4");
-  return elements.length ? elements[elements.length - 1].getAttribute("data-id") : null;
+  const id = elements.length ? elements[elements.length - 1].getAttribute("data-id") : null;
+  return id || findVisibleStoryId();
+}
+
+// Dự phòng khi Facebook đổi class. Mã story là base64 bắt đầu bằng "UzpfSVND".
+// Chỉ nhận khi đúng một story chiếm nhiều diện tích nhất, không đoán.
+function findVisibleStoryId() {
+  const areas = new Map();
+  document.querySelectorAll('[data-id^="UzpfSVND"]').forEach((element) => {
+    const rect = element.getBoundingClientRect();
+    const width = Math.max(0, Math.min(rect.right, window.innerWidth) - Math.max(rect.left, 0));
+    const height = Math.max(0, Math.min(rect.bottom, window.innerHeight) - Math.max(rect.top, 0));
+    const id = element.getAttribute("data-id");
+    areas.set(id, Math.max(areas.get(id) || 0, width * height));
+  });
+
+  const [first, second] = [...areas].sort((a, b) => b[1] - a[1]);
+  if (!first || first[1] === 0 || (second && second[1] === first[1])) {
+    return null;
+  }
+  return first[0];
+}
+
+function showToast(vi, en) {
+  chrome.storage.local.get({ uiLanguage: "vi" }, ({ uiLanguage }) => {
+    document.querySelector(".react-toast")?.remove();
+    const toast = document.createElement("div");
+    toast.className = "react-toast";
+    toast.setAttribute("role", "status");
+    toast.textContent = uiLanguage === "en" ? en : vi;
+    document.body.appendChild(toast);
+    setTimeout(() => toast.remove(), 4000);
+  });
 }
 
 function getFbdtsg() {
