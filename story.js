@@ -127,10 +127,27 @@ function handleUrlChange() {
   }
 }
 
+let emojiFontRequested = false;
+
+// Nạp font từ dữ liệu nhị phân để không bị chính sách font của Facebook chặn.
+async function loadEmojiFont() {
+  if (emojiFontRequested) return;
+  emojiFontRequested = true;
+  try {
+    const response = await fetch(chrome.runtime.getURL("fonts/NotoColorEmoji.ttf"));
+    const font = new FontFace("BundledEmoji", await response.arrayBuffer());
+    document.fonts.add(await font.load());
+  } catch (error) {
+    console.warn("Failed to load bundled emoji font:", error);
+  }
+}
+
 async function init() {
   if (domObserver) {
     return;
   }
+
+  loadEmojiFont();
 
   try {
     const emojiUrl = chrome.runtime.getURL("db/emoji.json");
@@ -232,6 +249,7 @@ function createReactContainer(emojiList) {
     const item = document.createElement("li");
     item.className = "emoji";
     item.textContent = emoji.value;
+    item.title = emoji.name || emoji.value;
     item.addEventListener("click", async () => {
       const storyId = getStoryId();
       const fbDtsg = getFbdtsg();
