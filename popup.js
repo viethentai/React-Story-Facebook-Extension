@@ -1124,8 +1124,8 @@ function filterEmojis(query) {
 
   state.filteredEmojis = state.allEmojis.filter((emoji) => {
     const rawValue = String(emoji?.value || "");
-    const rawUrl = String(emoji?.url || "");
-    return rawValue.includes(normalized) || rawUrl.toLowerCase().includes(normalized.toLowerCase());
+    const name = String(emoji?.name || "");
+    return rawValue.includes(normalized) || name.toLowerCase().includes(normalized.toLowerCase());
   });
 }
 
@@ -1144,7 +1144,7 @@ function renderEmojiGrid() {
     button.type = "button";
     button.className = "emoji-btn";
     button.textContent = emoji.value;
-    button.title = emoji.url || emoji.value;
+    button.title = emoji.name || emoji.value;
     button.disabled = !state.isOnStory || state.isPopupBusy;
     button.addEventListener("click", () => triggerReaction(emoji.value));
     fragment.appendChild(button);
