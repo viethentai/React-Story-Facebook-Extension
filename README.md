@@ -29,7 +29,6 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that r
 | `popup.html`, `popup.js` | Popup interface |
 | `story.js`, `styles.css` | Emoji button on the Story page |
 | `interceptor.js`, `bridge.js` | "Seen" report blocking |
-| `background.js` | Service worker |
 | `db/emoji.json` | Emoji list |
 
 ## Screenshots
