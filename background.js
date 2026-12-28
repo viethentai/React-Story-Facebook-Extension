@@ -1,4 +1,7 @@
 chrome.runtime.onInstalled.addListener(async () => {
+  // Dọn ảnh nền popup của phiên bản cũ.
+  await chrome.storage.local.remove("popupBackground");
+
   const existing = await chrome.storage.local.get({
     showInPageUI: true,
     recentEmojis: []
