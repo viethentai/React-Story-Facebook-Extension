@@ -5,6 +5,7 @@ const AUDIO_DB_NAME = "popup-media-db";
 const AUDIO_STORE_NAME = "tracks";
 const AUDIO_STATE_KEY = "audioPlaybackState";
 const LANGUAGE_KEY = "uiLanguage";
+const ACTIVE_TAB_KEY = "activePopupTab";
 const ENGLISH = {
   "Ẩn danh": "Anonymous", "Chặn báo \"đã xem\" Story": "Block Story \"seen\" reports", "Người đăng sẽ không thấy bạn trong danh sách đã xem.": "The poster will not see you in the viewer list.",
   "Đang bật": "On", "Đã tắt": "Off", "Request đã chặn": "Blocked requests", "Đặt lại": "Reset", "Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)": "Keywords / doc_id to block (one per line)", "Lưu từ khóa": "Save keywords",
@@ -45,32 +46,48 @@ const state = {
   audioTracks: [],
   currentTrackIndex: -1,
   isAudioPlaying: false,
-  currentTrackUrl: "",
   audioVolume: 1,
   audioDuration: 0,
   audioPosition: 0,
-  audioRestoreState: null
-  ,language: "vi"
+  audioRestoreState: null,
+  language: "vi"
 };
 
 const elements = {};
 
-document.addEventListener("DOMContentLoaded", async () => {
+document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("contextmenu", (event) => {
     event.preventDefault();
   });
 
   cacheElements();
-  await loadTheme();
-  await loadLanguage();
+  // Áp giao diện đã lưu ngay để popup tối không nháy nền sáng.
+  const themeReady = loadTheme();
   bindTabs();
+  restoreActiveTab();
   bindActions();
   bindStealth();
   bindThemeSync();
+
+  renderPageState();
+  renderRecentEmojis();
+  renderEmojiGrid();
+  updateControls();
+
+  requestAnimationFrame(() => {
+    setTimeout(() => initializePopupData(themeReady), 0);
+  });
+});
+
+async function initializePopupData(themeReady) {
+  await themeReady;
+  // Dọn ảnh nền popup của phiên bản cũ.
+  await chrome.storage.local.remove("popupBackground");
+  await loadLanguage();
   await Promise.all([loadEmojis(), loadSettings(), refreshActiveTabState()]);
   renderRecentEmojis();
   renderEmojiGrid();
-});
+}
 
 function cacheElements() {
   elements.tabs = document.querySelectorAll(".tab");
@@ -103,6 +120,9 @@ function cacheElements() {
   elements.audioVolume = document.getElementById("audio-volume");
   elements.audioVolumeValue = document.getElementById("audio-volume-value");
   elements.languageSelect = document.getElementById("language-select");
+  elements.languagePicker = document.querySelector(".language-picker");
+  elements.languageMenu = document.getElementById("language-menu");
+  elements.languageOptions = document.querySelectorAll(".language-option");
 }
 
 function t(value) {
@@ -122,7 +142,11 @@ async function loadLanguage() {
   const data = await chrome.storage.local.get({ [LANGUAGE_KEY]: "vi" });
   state.language = data[LANGUAGE_KEY] === "en" ? "en" : "vi";
   document.documentElement.lang = state.language;
-  elements.languageSelect.value = state.language;
+  elements.languageSelect.textContent = state.language === "en" ? "English" : "Tiếng Việt";
+  elements.languageOptions.forEach((option) => {
+    option.classList.toggle("active", option.dataset.language === state.language);
+    option.setAttribute("aria-selected", String(option.dataset.language === state.language));
+  });
   translateStaticContent();
 }
 
@@ -145,16 +169,54 @@ function bindTabs() {
       elements.contents.forEach((item) => item.classList.remove("active"));
       tab.classList.add("active");
       document.getElementById(tab.dataset.target).classList.add("active");
+      sessionStorage.setItem(ACTIVE_TAB_KEY, tab.dataset.target);
     });
   });
 }
 
+function restoreActiveTab() {
+  const savedTabId = sessionStorage.getItem(ACTIVE_TAB_KEY);
+  const savedTab = savedTabId ? document.querySelector(`.tab[data-target="${savedTabId}"]`) : null;
+  const targetTab = savedTab || elements.tabs[0];
+  if (!targetTab) {
+    return;
+  }
+
+  elements.tabs.forEach((tab) => tab.classList.toggle("active", tab === targetTab));
+  elements.contents.forEach((content) => content.classList.toggle("active", content.id === targetTab.dataset.target));
+}
+
 function bindActions() {
-  elements.languageSelect.addEventListener("change", async () => {
-    state.language = elements.languageSelect.value === "en" ? "en" : "vi";
-    await chrome.storage.local.set({ [LANGUAGE_KEY]: state.language });
-    // Reloading restores static Vietnamese source text before applying the selected language.
-    window.location.reload();
+  elements.languageSelect.addEventListener("click", () => {
+    const isOpen = elements.languagePicker.classList.toggle("is-open");
+    elements.languageSelect.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  elements.languageOptions.forEach((option) => {
+    option.addEventListener("click", async () => {
+      const nextLanguage = option.dataset.language === "en" ? "en" : "vi";
+      elements.languagePicker.classList.remove("is-open");
+      elements.languageSelect.setAttribute("aria-expanded", "false");
+
+      if (nextLanguage === state.language) {
+        return;
+      }
+
+      state.language = nextLanguage;
+      await chrome.storage.local.set({ [LANGUAGE_KEY]: state.language });
+      const activeTab = document.querySelector(".tab.active");
+      if (activeTab?.dataset.target) {
+        sessionStorage.setItem(ACTIVE_TAB_KEY, activeTab.dataset.target);
+      }
+      window.location.reload();
+    });
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!elements.languagePicker.contains(event.target)) {
+      elements.languagePicker.classList.remove("is-open");
+      elements.languageSelect.setAttribute("aria-expanded", "false");
+    }
   });
 
   elements.search.addEventListener("input", () => {
@@ -231,7 +293,9 @@ function bindActions() {
     if (state.isAudioPlaying) {
       elements.audioPlayer.pause();
     } else {
-      await elements.audioPlayer.play();
+      await elements.audioPlayer.play().catch(() => {
+        setMessage("File nhạc này không phát được trong Chromium. Hãy thử định dạng khác.", "error");
+      });
     }
   });
 
@@ -455,6 +519,7 @@ async function loadSettings() {
   applyAudioVolume();
   updateAudioUI();
   await restoreAudioPlaybackState();
+  void hydrateMissingArtwork();
 }
 
 async function refreshActiveTabState(showMessage = false) {
@@ -522,7 +587,6 @@ function updateThemeModeUI() {
 
 async function loadAudioTracks() {
   state.audioTracks = await getAllAudioTracks();
-  await hydrateMissingArtwork();
   const restoreTrackId = state.audioRestoreState?.trackId || "";
   const restoredIndex = restoreTrackId
     ? state.audioTracks.findIndex((track) => track.id === restoreTrackId)
@@ -531,7 +595,6 @@ async function loadAudioTracks() {
   state.isAudioPlaying = false;
   state.audioDuration = 0;
   state.audioPosition = 0;
-  releaseCurrentTrackUrl();
 }
 
 async function hydrateMissingArtwork(forceRefresh = false) {
@@ -620,7 +683,6 @@ async function addAudioFiles(files) {
 }
 
 async function clearAudioPlaylist() {
-  releaseCurrentTrackUrl();
   elements.audioPlayer.pause();
   elements.audioPlayer.removeAttribute("src");
   elements.audioPlayer.load();
@@ -643,19 +705,19 @@ async function selectTrack(index, autoplay = false) {
     return;
   }
 
-  releaseCurrentTrackUrl();
   state.currentTrackIndex = index;
-  state.currentTrackUrl = track.data;
   state.audioPosition = 0;
   state.audioDuration = 0;
   state.audioRestoreState = autoplay ? null : state.audioRestoreState;
-  elements.audioPlayer.src = state.currentTrackUrl;
+  elements.audioPlayer.src = track.data;
   elements.audioPlayer.load();
   updateAudioUI();
   await persistAudioPlaybackState();
 
   if (autoplay) {
-    await elements.audioPlayer.play();
+    await elements.audioPlayer.play().catch(() => {
+      setMessage("File nhạc này không phát được trong Chromium. Hãy thử định dạng khác.", "error");
+    });
   }
 }
 
@@ -722,18 +784,6 @@ function renderAudioList() {
   elements.audioList.appendChild(fragment);
 }
 
-function releaseCurrentTrackUrl() {
-  if (!state.currentTrackUrl) {
-    return;
-  }
-
-  if (state.currentTrackUrl.startsWith("blob:")) {
-    URL.revokeObjectURL(state.currentTrackUrl);
-  }
-
-  state.currentTrackUrl = "";
-}
-
 async function restoreAudioPlaybackState() {
   if (state.currentTrackIndex < 0) {
     updateAudioUI();
@@ -746,9 +796,7 @@ async function restoreAudioPlaybackState() {
     return;
   }
 
-  releaseCurrentTrackUrl();
-  state.currentTrackUrl = track.data;
-  elements.audioPlayer.src = state.currentTrackUrl;
+  elements.audioPlayer.src = track.data;
   elements.audioPlayer.load();
   applyAudioVolume();
   updateAudioUI();
