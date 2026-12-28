@@ -1,10 +1,43 @@
-# React-Story-Facebook-Extension
-An extension that allows users to add other emojis instead of the default Facebook emojis to their Stories. Remake version from whoant source code: https://github.com/whoant/react-story-facebook
+# React Story Facebook Extension
+
+A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that reacts to Facebook Stories with any emoji and can view Stories without sending the "seen" report.
+
+## Features
+
+- **Controls:** search the emoji library, reuse recent emojis and send a reaction to the open Story.
+- **Anonymous:** block the Story "seen" report on facebook.com and messenger.com, count blocked requests and edit the blocked keywords / `doc_id`.
+- **Settings:** Vietnamese or English, auto/dark/light theme, on-page emoji button and a local music player.
+
 ## Installation
 
-Download and extract the extension. Navigate to **chrome://extensions/** and turn on developer mode. Click on 'unpacked extension' and then select the path containing the previously unpacked extension. Reload Facebook and go to the Story page. 
+1. Download and extract this repository.
+2. Open `chrome://extensions/` (Cốc Cốc: `coccoc://extensions`) and turn on **Developer mode**.
+3. Click **Load unpacked** and select the extracted folder.
+4. Reload any open Facebook tabs.
 
-## Screenshot
+## Anonymous viewing
+
+- It only blocks the "seen" report. Reactions, replies, polls and stickers are still visible to the poster.
+- Facebook changes its API from time to time. If you show up as a viewer, open DevTools → **Network** → filter `graphql`, then add the new `fb_api_req_friendly_name` or `doc_id` in the **Anonymous** tab.
+- Test with a second account first.
+
+## Project structure
+
+| File | Purpose |
+| --- | --- |
+| `manifest.json` | Extension configuration |
+| `popup.html`, `popup.js` | Popup interface |
+| `story.js`, `styles.css` | Emoji button on the Story page |
+| `interceptor.js`, `bridge.js` | "Seen" report blocking |
+| `db/emoji.json` | Emoji list |
+
+## Screenshots
 
 ![](https://i.pinimg.com/1200x/f4/82/dc/f482dc742008bef770d7930501e4e975.jpg)
 ![](https://i.pinimg.com/736x/ad/37/ae/ad37ae3b3ba5e29312f6c3d05a2b95cc.jpg)
+
+## Credits and license
+
+Remade from [whoant/react-story-facebook](https://github.com/whoant/react-story-facebook).
+
+The changes made in this repository are licensed under the [Apache License 2.0](LICENSE). The original project does not include a license file, so its code remains under its author's copyright.
