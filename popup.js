@@ -6,6 +6,9 @@ const AUDIO_STORE_NAME = "tracks";
 const AUDIO_STATE_KEY = "audioPlaybackState";
 const LANGUAGE_KEY = "uiLanguage";
 const ENGLISH = {
+  "Ẩn danh": "Anonymous", "Chặn báo \"đã xem\" Story": "Block Story \"seen\" reports", "Người đăng sẽ không thấy bạn trong danh sách đã xem.": "The poster will not see you in the viewer list.",
+  "Đang bật": "On", "Đã tắt": "Off", "Request đã chặn": "Blocked requests", "Đặt lại": "Reset", "Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)": "Keywords / doc_id to block (one per line)", "Lưu từ khóa": "Save keywords",
+  "Thả cảm xúc, trả lời hoặc bấm sticker thì chủ story vẫn thấy.": "Reactions, replies and sticker taps are still visible to the poster.",
   "Browser Action Popup": "Browser Action Popup",
   "Thả reaction nhanh cho Facebook Story": "Quick reactions for Facebook Stories",
   "Trạng thái tab hiện tại": "Current tab status", "Đang kiểm tra": "Checking", "Chưa xác định": "Unknown",
@@ -15,18 +18,16 @@ const ENGLISH = {
   "Ngôn ngữ": "Language", "Chọn ngôn ngữ hiển thị cho tiện ích.": "Choose the extension display language.",
   "Hiện nút nổi trên Facebook": "Show floating button on Facebook", "Bật để dùng bảng emoji trực tiếp trong giao diện story.": "Enable the emoji panel directly in the story interface.",
   "Chế độ sáng/tối": "Light/dark mode", "Đang tự động đồng bộ theo giao diện web.": "Automatically follows the website appearance.", "Giao diện: Tự động": "Appearance: Auto",
-  "Nền popup": "Popup background", "Chưa có ảnh nền tùy chỉnh.": "No custom background image.", "Thay nền": "Change background", "Xóa nền": "Remove background",
   "Nhạc nền": "Background music", "Thêm nhiều bài hát và phát các định dạng mà trình duyệt hỗ trợ.": "Add songs and play formats supported by the browser.", "Thêm bài hát": "Add songs", "Xóa playlist": "Clear playlist",
   "Đang phát": "Now playing", "0 bài": "0 tracks", "Chưa có bài hát nào.": "No songs yet.", "Lùi": "Previous", "Phát": "Play", "Tạm dừng": "Pause", "Tới": "Next", "Âm lượng": "Volume", "Playlist đang trống.": "The playlist is empty.", "Mở Facebook Story": "Open Facebook Story",
   "Không thể tải danh sách emoji.": "Could not load the emoji list.", "Tab story đã sẵn sàng. Chọn emoji để gửi reaction.": "Story tab is ready. Choose an emoji to react.", "Bạn đang ở Facebook nhưng chưa mở story.": "You are on Facebook, but no story is open.", "Popup chỉ hoạt động khi tab hiện tại là Facebook Story.": "The popup only works when the current tab is a Facebook Story.",
   "Giao diện: Dark": "Appearance: Dark", "Đang khóa popup ở dark mode.": "Popup is locked to dark mode.", "Giao diện: Light": "Appearance: Light", "Đang khóa popup ở light mode.": "Popup is locked to light mode.",
-  "Ảnh nền đã được cắt theo khung popup và sẽ giữ lại sau khi reload.": "The background is cropped for the popup and retained after reload.",
   "Không tìm thấy tab": "No tab found", "Không có URL hoạt động": "No active URL", "Sẵn sàng gửi reaction": "Ready to react", "Đang ở Facebook": "On Facebook", "Hãy mở một story": "Open a story", "Sai ngữ cảnh": "Wrong context",
   "Không có emoji phù hợp với từ khóa hiện tại.": "No emoji matches the current search.", "Các emoji bạn dùng gần đây sẽ hiện ở đây.": "Your recently used emoji will appear here.",
   "Mở một Facebook Story trước khi gửi reaction.": "Open a Facebook Story before sending a reaction.", "Không tìm thấy tab đang hoạt động.": "Could not find the active tab.", "Không thể kết nối với tab này. Hãy mở Facebook Story và tải lại trang.": "Could not connect to this tab. Open a Facebook Story and reload the page.", "Tab không trả về phản hồi hợp lệ.": "The tab did not return a valid response.",
   "Không tìm thấy dữ liệu story hiện tại. Hãy tải lại trang story rồi thử lại.": "Could not find the current story data. Reload the story page and try again.", "Không thể gửi reaction.": "Could not send the reaction.", "Tab hiện tại chưa sẵn sàng hoặc Facebook từ chối yêu cầu.": "The current tab is not ready or Facebook rejected the request.",
   "File nhạc này không phát được trong Chromium. Hãy thử định dạng khác.": "This audio file cannot be played in Chromium. Try another format.", "Không tìm thấy file nhạc hợp lệ để thêm.": "No valid audio files were found to add.", "Đã xóa toàn bộ playlist nhạc.": "The music playlist has been cleared.", "Playlist và lịch sử phát được lưu cục bộ sau khi reload popup.": "The playlist and playback history are stored locally after the popup reloads.",
-  "Đã lưu ảnh nền cho popup.": "Popup background saved.", "Đã xóa ảnh nền và trở về nền mặc định.": "Background removed; the default background is restored.", "Đã lưu cài đặt. Mở Facebook để áp dụng giao diện nổi.": "Settings saved. Open Facebook to apply the floating interface.", "Đã bật giao diện nổi trên trang Facebook.": "Floating interface enabled on Facebook.", "Đã tắt giao diện nổi trên trang Facebook.": "Floating interface disabled on Facebook.", "Đã lưu cài đặt, nhưng tab hiện tại chưa nhận được lệnh. Hãy tải lại trang Facebook.": "Settings saved, but the current tab did not receive the command. Reload Facebook."
+  "Đã lưu cài đặt. Mở Facebook để áp dụng giao diện nổi.": "Settings saved. Open Facebook to apply the floating interface.", "Đã bật giao diện nổi trên trang Facebook.": "Floating interface enabled on Facebook.", "Đã tắt giao diện nổi trên trang Facebook.": "Floating interface disabled on Facebook.", "Đã lưu cài đặt, nhưng tab hiện tại chưa nhận được lệnh. Hãy tải lại trang Facebook.": "Settings saved, but the current tab did not receive the command. Reload Facebook."
 };
 
 const state = {
@@ -40,7 +41,7 @@ const state = {
   pageTheme: "light",
   effectiveTheme: "light",
   themePreference: "auto",
-  popupBackground: "",
+  lastPageTheme: "",
   audioTracks: [],
   currentTrackIndex: -1,
   isAudioPlaying: false,
@@ -60,9 +61,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   });
 
   cacheElements();
+  await loadTheme();
   await loadLanguage();
   bindTabs();
   bindActions();
+  bindStealth();
   bindThemeSync();
   await Promise.all([loadEmojis(), loadSettings(), refreshActiveTabState()]);
   renderRecentEmojis();
@@ -83,10 +86,6 @@ function cacheElements() {
   elements.openStory = document.getElementById("open-story");
   elements.themeModeToggle = document.getElementById("theme-mode-toggle");
   elements.themeModeHelp = document.getElementById("theme-mode-help");
-  elements.changeBackground = document.getElementById("change-background");
-  elements.resetBackground = document.getElementById("reset-background");
-  elements.backgroundFile = document.getElementById("background-file");
-  elements.backgroundHelp = document.getElementById("background-help");
   elements.audioFile = document.getElementById("audio-file");
   elements.addAudio = document.getElementById("add-audio");
   elements.clearAudio = document.getElementById("clear-audio");
@@ -115,6 +114,7 @@ function t(value) {
     .replace(/^Đã gửi reaction (.+) tới story hiện tại\.$/, "Sent reaction $1 to the current story.")
     .replace(/^Gửi lại (.+)$/, "Send $1 again")
     .replace(/^Đang tự động đồng bộ theo giao diện web \((.+)\)\.$/, "Automatically follows the website appearance ($1).")
+    .replace(/^Đã lưu (\d+) từ khóa\.$/, "Saved $1 keywords.")
     .replace(/^(\d+) bài$/, "$1 tracks");
 }
 
@@ -198,33 +198,6 @@ function bindActions() {
     await refreshPageTheme();
     updateThemeModeUI();
     applyEffectiveTheme();
-  });
-
-  elements.changeBackground.addEventListener("click", () => {
-    elements.backgroundFile.click();
-  });
-
-  elements.backgroundFile.addEventListener("change", async (event) => {
-    const file = event.target.files?.[0];
-    if (!file) {
-      return;
-    }
-
-    const dataUrl = await createPopupBackgroundImage(file);
-    state.popupBackground = dataUrl;
-    await chrome.storage.local.set({ popupBackground: dataUrl });
-    applyPopupBackground();
-    updateBackgroundUI();
-    setMessage("Đã lưu ảnh nền cho popup.", "success");
-    event.target.value = "";
-  });
-
-  elements.resetBackground.addEventListener("click", async () => {
-    state.popupBackground = "";
-    await chrome.storage.local.remove("popupBackground");
-    applyPopupBackground();
-    updateBackgroundUI();
-    setMessage("Đã xóa ảnh nền và trở về nền mặc định.", "success");
   });
 
   elements.addAudio.addEventListener("click", () => {
@@ -368,6 +341,49 @@ function bindActions() {
   });
 }
 
+const STEALTH_DEFAULTS = {
+  stealthEnabled: true,
+  stealthKeywords: ["storiesUpdateSeenStateMutation", "updateStorySeenState", "storySeenState", "StorySeen"],
+  stealthBlockedCount: 0
+};
+
+async function bindStealth() {
+  const toggle = document.getElementById("stealth-toggle");
+  const badge = document.getElementById("stealth-badge");
+  const count = document.getElementById("stealth-count");
+  const keywords = document.getElementById("stealth-keywords");
+  const saved = document.getElementById("stealth-saved");
+  const showEnabled = (enabled) => {
+    badge.textContent = t(enabled ? "Đang bật" : "Đã tắt");
+    badge.className = `status-pill ${enabled ? "ready" : ""}`;
+  };
+
+  toggle.addEventListener("change", () => {
+    chrome.storage.local.set({ stealthEnabled: toggle.checked });
+    showEnabled(toggle.checked);
+  });
+  document.getElementById("stealth-reset").addEventListener("click", () => {
+    chrome.storage.local.set({ stealthBlockedCount: 0 });
+  });
+  document.getElementById("stealth-save").addEventListener("click", async () => {
+    const list = keywords.value.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+    await chrome.storage.local.set({ stealthKeywords: list });
+    saved.textContent = t(`Đã lưu ${list.length} từ khóa.`);
+    setTimeout(() => { saved.textContent = ""; }, 2000);
+  });
+  chrome.storage.onChanged.addListener((changes, area) => {
+    if (area === "local" && changes.stealthBlockedCount) {
+      count.textContent = String(changes.stealthBlockedCount.newValue || 0);
+    }
+  });
+
+  const data = await chrome.storage.local.get(STEALTH_DEFAULTS);
+  toggle.checked = Boolean(data.stealthEnabled);
+  count.textContent = String(data.stealthBlockedCount || 0);
+  keywords.value = data.stealthKeywords.join("\n");
+  showEnabled(toggle.checked);
+}
+
 function bindThemeSync() {
   chrome.tabs.onActivated.addListener(() => {
     refreshActiveTabState();
@@ -409,23 +425,32 @@ async function loadEmojis() {
   }
 }
 
+async function loadTheme() {
+  // Phải đọc xong trước mọi lần áp giao diện, nếu không lựa chọn "Dark" bị bỏ qua.
+  const data = await chrome.storage.local.get({ themePreference: "auto", lastPageTheme: "" });
+  state.themePreference = normalizeThemePreference(data.themePreference);
+  state.lastPageTheme = data.lastPageTheme;
+  state.pageTheme = getFallbackTheme();
+  state.effectiveTheme = state.themePreference === "auto" ? state.pageTheme : state.themePreference;
+  applyEffectiveTheme();
+  updateThemeModeUI();
+}
+
+function getFallbackTheme() {
+  if (state.lastPageTheme) return state.lastPageTheme;
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
 async function loadSettings() {
   const data = await chrome.storage.local.get({
     showInPageUI: true,
     recentEmojis: [],
-    themePreference: "auto",
-    popupBackground: "",
     [AUDIO_STATE_KEY]: null
   });
   elements.toggle.checked = Boolean(data.showInPageUI);
   state.recentEmojis = Array.isArray(data.recentEmojis) ? data.recentEmojis.slice(0, RECENT_EMOJIS_LIMIT) : [];
-  state.themePreference = normalizeThemePreference(data.themePreference);
-  state.popupBackground = typeof data.popupBackground === "string" ? data.popupBackground : "";
   state.audioRestoreState = normalizeAudioPlaybackState(data[AUDIO_STATE_KEY]);
   state.audioVolume = state.audioRestoreState?.volume ?? 1;
-  updateThemeModeUI();
-  applyPopupBackground();
-  updateBackgroundUI();
   await loadAudioTracks();
   applyAudioVolume();
   updateAudioUI();
@@ -456,11 +481,13 @@ async function refreshActiveTabState(showMessage = false) {
 }
 
 async function refreshPageTheme() {
-  if (!state.isOnFacebook) {
-    state.pageTheme = "light";
+  const context = state.isOnFacebook ? await sendCommand("GET_PAGE_CONTEXT") : null;
+  if (context?.theme === "dark" || context?.theme === "light") {
+    state.pageTheme = context.theme;
+    state.lastPageTheme = context.theme;
+    await chrome.storage.local.set({ lastPageTheme: context.theme });
   } else {
-    const context = await sendCommand("GET_PAGE_CONTEXT");
-    state.pageTheme = context?.theme === "dark" ? "dark" : "light";
+    state.pageTheme = getFallbackTheme();
   }
 
   state.effectiveTheme = state.themePreference === "auto" ? state.pageTheme : state.themePreference;
@@ -468,17 +495,6 @@ async function refreshPageTheme() {
 
 function applyEffectiveTheme() {
   document.body.dataset.pageTheme = state.effectiveTheme;
-}
-
-function applyPopupBackground() {
-  if (!state.popupBackground) {
-    document.body.classList.remove("has-custom-bg");
-    document.body.style.removeProperty("--popup-bg-image");
-    return;
-  }
-
-  document.body.classList.add("has-custom-bg");
-  document.body.style.setProperty("--popup-bg-image", `url("${state.popupBackground}")`);
 }
 
 function updateThemeModeUI() {
@@ -502,14 +518,6 @@ function updateThemeModeUI() {
   elements.themeModeHelp.textContent = state.themePreference === "auto"
     ? t(`Đang tự động đồng bộ theo giao diện web (${state.pageTheme}).`)
     : t(current.help);
-}
-
-function updateBackgroundUI() {
-  const hasBackground = Boolean(state.popupBackground);
-  elements.backgroundHelp.textContent = t(hasBackground
-    ? "Ảnh nền đã được cắt theo khung popup và sẽ giữ lại sau khi reload."
-    : "Chưa có ảnh nền tùy chỉnh.");
-  elements.resetBackground.disabled = !hasBackground;
 }
 
 async function loadAudioTracks() {
@@ -855,69 +863,6 @@ async function clearAllAudioTracks() {
       reject(request.error || new Error("Không thể xóa playlist."));
       db.close();
     };
-  });
-}
-
-async function createPopupBackgroundImage(file) {
-  const source = await readFileAsDataUrl(file);
-  const image = await loadImage(source);
-
-  const fallbackWidth = 384;
-  const fallbackHeight = 620;
-  const targetWidth = Math.max(window.innerWidth || fallbackWidth, fallbackWidth);
-  const targetHeight = Math.max(window.innerHeight || fallbackHeight, fallbackHeight);
-
-  const outputWidth = Math.min(targetWidth * 2, 900);
-  const outputHeight = Math.min(targetHeight * 2, 1400);
-
-  const sourceRatio = image.width / image.height;
-  const targetRatio = outputWidth / outputHeight;
-
-  let cropWidth = image.width;
-  let cropHeight = image.height;
-  let cropX = 0;
-  let cropY = 0;
-
-  if (sourceRatio > targetRatio) {
-    cropWidth = image.height * targetRatio;
-    cropX = (image.width - cropWidth) / 2;
-  } else {
-    cropHeight = image.width / targetRatio;
-    cropY = (image.height - cropHeight) / 2;
-  }
-
-  const canvas = document.createElement("canvas");
-  canvas.width = outputWidth;
-  canvas.height = outputHeight;
-
-  const context = canvas.getContext("2d");
-  if (!context) {
-    return source;
-  }
-
-  context.imageSmoothingEnabled = true;
-  context.imageSmoothingQuality = "high";
-  context.drawImage(
-    image,
-    cropX,
-    cropY,
-    cropWidth,
-    cropHeight,
-    0,
-    0,
-    outputWidth,
-    outputHeight
-  );
-
-  return canvas.toDataURL("image/jpeg", 0.92);
-}
-
-function loadImage(src) {
-  return new Promise((resolve, reject) => {
-    const image = new Image();
-    image.onload = () => resolve(image);
-    image.onerror = () => reject(new Error("Không thể tải ảnh nền."));
-    image.src = src;
   });
 }
 
