@@ -1,752 +1,7594 @@
 [
-  {
-    "url": "https://emojipedia.org/grinning-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/grinning-face_1f600.png",
-    "value": "😀"
-  },
-  {
-    "url": "https://emojipedia.org/grinning-face-with-big-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/grinning-face-with-big-eyes_1f603.png",
-    "value": "😃"
-  },
-  {
-    "url": "https://emojipedia.org/grinning-face-with-smiling-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/grinning-face-with-smiling-eyes_1f604.png",
-    "value": "😄"
-  },
-  {
-    "url": "https://emojipedia.org/beaming-face-with-smiling-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/beaming-face-with-smiling-eyes_1f601.png",
-    "value": "😁"
-  },
-  {
-    "url": "https://emojipedia.org/grinning-squinting-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/grinning-squinting-face_1f606.png",
-    "value": "😆"
-  },
-  {
-    "url": "https://emojipedia.org/grinning-face-with-sweat/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/grinning-face-with-sweat_1f605.png",
-    "value": "😅"
-  },
-  {
-    "url": "https://emojipedia.org/rolling-on-the-floor-laughing/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/rolling-on-the-floor-laughing_1f923.png",
-    "value": "🤣"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-tears-of-joy/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-tears-of-joy_1f602.png",
-    "value": "😂"
-  },
-  {
-    "url": "https://emojipedia.org/slightly-smiling-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/slightly-smiling-face_1f642.png",
-    "value": "🙂"
-  },
-  {
-    "url": "https://emojipedia.org/upside-down-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/upside-down-face_1f643.png",
-    "value": "🙃"
-  },
-  {
-    "url": "https://emojipedia.org/winking-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/winking-face_1f609.png",
-    "value": "😉"
-  },
-  {
-    "url": "https://emojipedia.org/smiling-face-with-smiling-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/smiling-face-with-smiling-eyes_1f60a.png",
-    "value": "😊"
-  },
-  {
-    "url": "https://emojipedia.org/smiling-face-with-halo/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/smiling-face-with-halo_1f607.png",
-    "value": "😇"
-  },
-  {
-    "url": "https://emojipedia.org/smiling-face-with-hearts/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/smiling-face-with-hearts_1f970.png",
-    "value": "🥰"
-  },
-  {
-    "url": "https://emojipedia.org/smiling-face-with-heart-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/smiling-face-with-heart-eyes_1f60d.png",
-    "value": "😍"
-  },
-  {
-    "url": "https://emojipedia.org/star-struck/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/star-struck_1f929.png",
-    "value": "🤩"
-  },
-  {
-    "url": "https://emojipedia.org/face-blowing-a-kiss/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-blowing-a-kiss_1f618.png",
-    "value": "😘"
-  },
-  {
-    "url": "https://emojipedia.org/kissing-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/kissing-face_1f617.png",
-    "value": "😗"
-  },
-  {
-    "url": "https://emojipedia.org/kissing-face-with-closed-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/kissing-face-with-closed-eyes_1f61a.png",
-    "value": "😚"
-  },
-  {
-    "url": "https://emojipedia.org/kissing-face-with-smiling-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/kissing-face-with-smiling-eyes_1f619.png",
-    "value": "😙"
-  },
-  {
-    "url": "https://emojipedia.org/smiling-face-with-tear/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/smiling-face-with-tear_1f972.png",
-    "value": "🥲"
-  },
-  {
-    "url": "https://emojipedia.org/face-savoring-food/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-savoring-food_1f60b.png",
-    "value": "😋"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-tongue/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-tongue_1f61b.png",
-    "value": "😛"
-  },
-  {
-    "url": "https://emojipedia.org/winking-face-with-tongue/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/winking-face-with-tongue_1f61c.png",
-    "value": "😜"
-  },
-  {
-    "url": "https://emojipedia.org/zany-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/zany-face_1f92a.png",
-    "value": "🤪"
-  },
-  {
-    "url": "https://emojipedia.org/squinting-face-with-tongue/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/squinting-face-with-tongue_1f61d.png",
-    "value": "😝"
-  },
-  {
-    "url": "https://emojipedia.org/money-mouth-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/money-mouth-face_1f911.png",
-    "value": "🤑"
-  },
-  {
-    "url": "https://emojipedia.org/hugging-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/hugging-face_1f917.png",
-    "value": "🤗"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-hand-over-mouth/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-hand-over-mouth_1f92d.png",
-    "value": "🤭"
-  },
-  {
-    "url": "https://emojipedia.org/shushing-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/shushing-face_1f92b.png",
-    "value": "🤫"
-  },
-  {
-    "url": "https://emojipedia.org/thinking-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/thinking-face_1f914.png",
-    "value": "🤔"
-  },
-  {
-    "url": "https://emojipedia.org/zipper-mouth-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/zipper-mouth-face_1f910.png",
-    "value": "🤐"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-raised-eyebrow/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-raised-eyebrow_1f928.png",
-    "value": "🤨"
-  },
-  {
-    "url": "https://emojipedia.org/neutral-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/neutral-face_1f610.png",
-    "value": "😐"
-  },
-  {
-    "url": "https://emojipedia.org/expressionless-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/expressionless-face_1f611.png",
-    "value": "😑"
-  },
-  {
-    "url": "https://emojipedia.org/face-without-mouth/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-without-mouth_1f636.png",
-    "value": "😶"
-  },
-  {
-    "url": "https://emojipedia.org/face-in-clouds/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-in-clouds_1f636-200d-1f32b-fe0f.png",
-    "value": "😶‍🌫️"
-  },
-  {
-    "url": "https://emojipedia.org/smirking-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/smirking-face_1f60f.png",
-    "value": "😏"
-  },
-  {
-    "url": "https://emojipedia.org/unamused-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/unamused-face_1f612.png",
-    "value": "😒"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-rolling-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-rolling-eyes_1f644.png",
-    "value": "🙄"
-  },
-  {
-    "url": "https://emojipedia.org/grimacing-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/grimacing-face_1f62c.png",
-    "value": "😬"
-  },
-  {
-    "url": "https://emojipedia.org/face-exhaling/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-exhaling_1f62e-200d-1f4a8.png",
-    "value": "😮‍💨"
-  },
-  {
-    "url": "https://emojipedia.org/lying-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/lying-face_1f925.png",
-    "value": "🤥"
-  },
-  {
-    "url": "https://emojipedia.org/relieved-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/relieved-face_1f60c.png",
-    "value": "😌"
-  },
-  {
-    "url": "https://emojipedia.org/pensive-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/pensive-face_1f614.png",
-    "value": "😔"
-  },
-  {
-    "url": "https://emojipedia.org/sleepy-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/sleepy-face_1f62a.png",
-    "value": "😪"
-  },
-  {
-    "url": "https://emojipedia.org/drooling-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/drooling-face_1f924.png",
-    "value": "🤤"
-  },
-  {
-    "url": "https://emojipedia.org/sleeping-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/sleeping-face_1f634.png",
-    "value": "😴"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-medical-mask/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-medical-mask_1f637.png",
-    "value": "😷"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-thermometer/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-thermometer_1f912.png",
-    "value": "🤒"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-head-bandage/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-head-bandage_1f915.png",
-    "value": "🤕"
-  },
-  {
-    "url": "https://emojipedia.org/nauseated-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/nauseated-face_1f922.png",
-    "value": "🤢"
-  },
-  {
-    "url": "https://emojipedia.org/face-vomiting/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-vomiting_1f92e.png",
-    "value": "🤮"
-  },
-  {
-    "url": "https://emojipedia.org/sneezing-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/sneezing-face_1f927.png",
-    "value": "🤧"
-  },
-  {
-    "url": "https://emojipedia.org/hot-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/hot-face_1f975.png",
-    "value": "🥵"
-  },
-  {
-    "url": "https://emojipedia.org/cold-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/cold-face_1f976.png",
-    "value": "🥶"
-  },
-  {
-    "url": "https://emojipedia.org/woozy-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/woozy-face_1f974.png",
-    "value": "🥴"
-  },
-  {
-    "url": "https://emojipedia.org/dizzy-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/dizzy-face_1f635.png",
-    "value": "😵"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-spiral-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-spiral-eyes_1f635-200d-1f4ab.png",
-    "value": "😵‍💫"
-  },
-  {
-    "url": "https://emojipedia.org/exploding-head/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/exploding-head_1f92f.png",
-    "value": "🤯"
-  },
-  {
-    "url": "https://emojipedia.org/cowboy-hat-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/cowboy-hat-face_1f920.png",
-    "value": "🤠"
-  },
-  {
-    "url": "https://emojipedia.org/partying-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/partying-face_1f973.png",
-    "value": "🥳"
-  },
-  {
-    "url": "https://emojipedia.org/disguised-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/disguised-face_1f978.png",
-    "value": "🥸"
-  },
-  {
-    "url": "https://emojipedia.org/smiling-face-with-sunglasses/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/smiling-face-with-sunglasses_1f60e.png",
-    "value": "😎"
-  },
-  {
-    "url": "https://emojipedia.org/nerd-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/nerd-face_1f913.png",
-    "value": "🤓"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-monocle/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-monocle_1f9d0.png",
-    "value": "🧐"
-  },
-  {
-    "url": "https://emojipedia.org/confused-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/confused-face_1f615.png",
-    "value": "😕"
-  },
-  {
-    "url": "https://emojipedia.org/worried-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/worried-face_1f61f.png",
-    "value": "😟"
-  },
-  {
-    "url": "https://emojipedia.org/slightly-frowning-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/slightly-frowning-face_1f641.png",
-    "value": "🙁"
-  },
-  {
-    "url": "https://emojipedia.org/frowning-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/frowning-face_2639-fe0f.png",
-    "value": "☹️"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-open-mouth/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-open-mouth_1f62e.png",
-    "value": "😮"
-  },
-  {
-    "url": "https://emojipedia.org/hushed-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/hushed-face_1f62f.png",
-    "value": "😯"
-  },
-  {
-    "url": "https://emojipedia.org/astonished-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/astonished-face_1f632.png",
-    "value": "😲"
-  },
-  {
-    "url": "https://emojipedia.org/flushed-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/flushed-face_1f633.png",
-    "value": "😳"
-  },
-  {
-    "url": "https://emojipedia.org/pleading-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/pleading-face_1f97a.png",
-    "value": "🥺"
-  },
-  {
-    "url": "https://emojipedia.org/frowning-face-with-open-mouth/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/frowning-face-with-open-mouth_1f626.png",
-    "value": "😦"
-  },
-  {
-    "url": "https://emojipedia.org/anguished-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/anguished-face_1f627.png",
-    "value": "😧"
-  },
-  {
-    "url": "https://emojipedia.org/fearful-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/fearful-face_1f628.png",
-    "value": "😨"
-  },
-  {
-    "url": "https://emojipedia.org/anxious-face-with-sweat/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/anxious-face-with-sweat_1f630.png",
-    "value": "😰"
-  },
-  {
-    "url": "https://emojipedia.org/sad-but-relieved-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/sad-but-relieved-face_1f625.png",
-    "value": "😥"
-  },
-  {
-    "url": "https://emojipedia.org/crying-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/crying-face_1f622.png",
-    "value": "😢"
-  },
-  {
-    "url": "https://emojipedia.org/loudly-crying-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/loudly-crying-face_1f62d.png",
-    "value": "😭"
-  },
-  {
-    "url": "https://emojipedia.org/face-screaming-in-fear/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-screaming-in-fear_1f631.png",
-    "value": "😱"
-  },
-  {
-    "url": "https://emojipedia.org/confounded-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/confounded-face_1f616.png",
-    "value": "😖"
-  },
-  {
-    "url": "https://emojipedia.org/persevering-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/persevering-face_1f623.png",
-    "value": "😣"
-  },
-  {
-    "url": "https://emojipedia.org/disappointed-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/disappointed-face_1f61e.png",
-    "value": "😞"
-  },
-  {
-    "url": "https://emojipedia.org/downcast-face-with-sweat/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/downcast-face-with-sweat_1f613.png",
-    "value": "😓"
-  },
-  {
-    "url": "https://emojipedia.org/weary-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/weary-face_1f629.png",
-    "value": "😩"
-  },
-  {
-    "url": "https://emojipedia.org/tired-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/tired-face_1f62b.png",
-    "value": "😫"
-  },
-  {
-    "url": "https://emojipedia.org/yawning-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/yawning-face_1f971.png",
-    "value": "🥱"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-steam-from-nose/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-steam-from-nose_1f624.png",
-    "value": "😤"
-  },
-  {
-    "url": "https://emojipedia.org/pouting-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/pouting-face_1f621.png",
-    "value": "😡"
-  },
-  {
-    "url": "https://emojipedia.org/angry-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/angry-face_1f620.png",
-    "value": "😠"
-  },
-  {
-    "url": "https://emojipedia.org/face-with-symbols-on-mouth/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/face-with-symbols-on-mouth_1f92c.png",
-    "value": "🤬"
-  },
-  {
-    "url": "https://emojipedia.org/smiling-face-with-horns/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/smiling-face-with-horns_1f608.png",
-    "value": "😈"
-  },
-  {
-    "url": "https://emojipedia.org/angry-face-with-horns/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/angry-face-with-horns_1f47f.png",
-    "value": "👿"
-  },
-  {
-    "url": "https://emojipedia.org/skull/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/skull_1f480.png",
-    "value": "💀"
-  },
-  {
-    "url": "https://emojipedia.org/skull-and-crossbones/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/skull-and-crossbones_2620-fe0f.png",
-    "value": "☠️"
-  },
-  {
-    "url": "https://emojipedia.org/pile-of-poo/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/pile-of-poo_1f4a9.png",
-    "value": "💩"
-  },
-  {
-    "url": "https://emojipedia.org/clown-face/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/clown-face_1f921.png",
-    "value": "🤡"
-  },
-  {
-    "url": "https://emojipedia.org/ogre/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/ogre_1f479.png",
-    "value": "👹"
-  },
-  {
-    "url": "https://emojipedia.org/goblin/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/goblin_1f47a.png",
-    "value": "👺"
-  },
-  {
-    "url": "https://emojipedia.org/ghost/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/ghost_1f47b.png",
-    "value": "👻"
-  },
-  {
-    "url": "https://emojipedia.org/alien/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/alien_1f47d.png",
-    "value": "👽"
-  },
-  {
-    "url": "https://emojipedia.org/alien-monster/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/alien-monster_1f47e.png",
-    "value": "👾"
-  },
-  {
-    "url": "https://emojipedia.org/robot/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/robot_1f916.png",
-    "value": "🤖"
-  },
-  {
-    "url": "https://emojipedia.org/grinning-cat/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/grinning-cat_1f63a.png",
-    "value": "😺"
-  },
-  {
-    "url": "https://emojipedia.org/grinning-cat-with-smiling-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/grinning-cat-with-smiling-eyes_1f638.png",
-    "value": "😸"
-  },
-  {
-    "url": "https://emojipedia.org/cat-with-tears-of-joy/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/cat-with-tears-of-joy_1f639.png",
-    "value": "😹"
-  },
-  {
-    "url": "https://emojipedia.org/smiling-cat-with-heart-eyes/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/smiling-cat-with-heart-eyes_1f63b.png",
-    "value": "😻"
-  },
-  {
-    "url": "https://emojipedia.org/cat-with-wry-smile/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/cat-with-wry-smile_1f63c.png",
-    "value": "😼"
-  },
-  {
-    "url": "https://emojipedia.org/kissing-cat/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/kissing-cat_1f63d.png",
-    "value": "😽"
-  },
-  {
-    "url": "https://emojipedia.org/weary-cat/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/weary-cat_1f640.png",
-    "value": "🙀"
-  },
-  {
-    "url": "https://emojipedia.org/crying-cat/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/crying-cat_1f63f.png",
-    "value": "😿"
-  },
-  {
-    "url": "https://emojipedia.org/pouting-cat/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/pouting-cat_1f63e.png",
-    "value": "😾"
-  },
-  {
-    "url": "https://emojipedia.org/see-no-evil-monkey/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/see-no-evil-monkey_1f648.png",
-    "value": "🙈"
-  },
-  {
-    "url": "https://emojipedia.org/hear-no-evil-monkey/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/hear-no-evil-monkey_1f649.png",
-    "value": "🙉"
-  },
-  {
-    "url": "https://emojipedia.org/speak-no-evil-monkey/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/speak-no-evil-monkey_1f64a.png",
-    "value": "🙊"
-  },
-  {
-    "url": "https://emojipedia.org/kiss-mark/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/kiss-mark_1f48b.png",
-    "value": "💋"
-  },
-  {
-    "url": "https://emojipedia.org/love-letter/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/love-letter_1f48c.png",
-    "value": "💌"
-  },
-  {
-    "url": "https://emojipedia.org/heart-with-arrow/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/heart-with-arrow_1f498.png",
-    "value": "💘"
-  },
-  {
-    "url": "https://emojipedia.org/heart-with-ribbon/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/heart-with-ribbon_1f49d.png",
-    "value": "💝"
-  },
-  {
-    "url": "https://emojipedia.org/sparkling-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/sparkling-heart_1f496.png",
-    "value": "💖"
-  },
-  {
-    "url": "https://emojipedia.org/growing-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/growing-heart_1f497.png",
-    "value": "💗"
-  },
-  {
-    "url": "https://emojipedia.org/beating-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/beating-heart_1f493.png",
-    "value": "💓"
-  },
-  {
-    "url": "https://emojipedia.org/revolving-hearts/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/revolving-hearts_1f49e.png",
-    "value": "💞"
-  },
-  {
-    "url": "https://emojipedia.org/two-hearts/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/two-hearts_1f495.png",
-    "value": "💕"
-  },
-  {
-    "url": "https://emojipedia.org/heart-decoration/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/heart-decoration_1f49f.png",
-    "value": "💟"
-  },
-  {
-    "url": "https://emojipedia.org/heart-exclamation/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/heart-exclamation_2763-fe0f.png",
-    "value": "❣️"
-  },
-  {
-    "url": "https://emojipedia.org/broken-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/broken-heart_1f494.png",
-    "value": "💔"
-  },
-  {
-    "url": "https://emojipedia.org/heart-on-fire/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/heart-on-fire_2764-fe0f-200d-1f525.png",
-    "value": "❤️‍🔥"
-  },
-  {
-    "url": "https://emojipedia.org/mending-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/mending-heart_2764-fe0f-200d-1fa79.png",
-    "value": "❤️‍🩹"
-  },
-  {
-    "url": "https://emojipedia.org/red-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/red-heart_2764-fe0f.png",
-    "value": "❤️"
-  },
-  {
-    "url": "https://emojipedia.org/orange-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/orange-heart_1f9e1.png",
-    "value": "🧡"
-  },
-  {
-    "url": "https://emojipedia.org/yellow-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/yellow-heart_1f49b.png",
-    "value": "💛"
-  },
-  {
-    "url": "https://emojipedia.org/green-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/green-heart_1f49a.png",
-    "value": "💚"
-  },
-  {
-    "url": "https://emojipedia.org/blue-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/blue-heart_1f499.png",
-    "value": "💙"
-  },
-  {
-    "url": "https://emojipedia.org/purple-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/purple-heart_1f49c.png",
-    "value": "💜"
-  },
-  {
-    "url": "https://emojipedia.org/brown-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/brown-heart_1f90e.png",
-    "value": "🤎"
-  },
-  {
-    "url": "https://emojipedia.org/black-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/black-heart_1f5a4.png",
-    "value": "🖤"
-  },
-  {
-    "url": "https://emojipedia.org/white-heart/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/white-heart_1f90d.png",
-    "value": "🤍"
-  },
-  {
-    "url": "https://emojipedia.org/hundred-points/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/hundred-points_1f4af.png",
-    "value": "💯"
-  },
-  {
-    "url": "https://emojipedia.org/anger-symbol/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/anger-symbol_1f4a2.png",
-    "value": "💢"
-  },
-  {
-    "url": "https://emojipedia.org/collision/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/collision_1f4a5.png",
-    "value": "💥"
-  },
-  {
-    "url": "https://emojipedia.org/dizzy/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/dizzy_1f4ab.png",
-    "value": "💫"
-  },
-  {
-    "url": "https://emojipedia.org/sweat-droplets/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/sweat-droplets_1f4a6.png",
-    "value": "💦"
-  },
-  {
-    "url": "https://emojipedia.org/dashing-away/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/dashing-away_1f4a8.png",
-    "value": "💨"
-  },
-  {
-    "url": "https://emojipedia.org/hole/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/hole_1f573-fe0f.png",
-    "value": "🕳️"
-  },
-  {
-    "url": "https://emojiterra.com/",
-    "image_url": "https://images.emojiterra.com/google/noto-emoji/unicode-16.0/color/svg/1f517.svg",
-    "value": "🔗"
-  },
-  {
-    "url": "https://emojipedia.org/bomb/",
-    "image_url": "https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/72/apple/285/bomb_1f4a3.png",
-    "value": "💣"
-  }
+{
+"value": "😀",
+"name": "grinning face | mặt cười toe toét"
+},
+{
+"value": "😃",
+"name": "grinning face with big eyes | mặt cười miệng há với mắt to"
+},
+{
+"value": "😄",
+"name": "grinning face with smiling eyes | mặt cười miệng há mắt cười"
+},
+{
+"value": "😁",
+"name": "beaming face with smiling eyes | mặt cười nhe răng và mắt cười"
+},
+{
+"value": "😆",
+"name": "grinning squinting face | mặt cười miệng há mắt nhắm chặt"
+},
+{
+"value": "😅",
+"name": "grinning face with sweat | mặt cười toát mồ hôi"
+},
+{
+"value": "🤣",
+"name": "rolling on the floor laughing | mặt cười lăn cười bò"
+},
+{
+"value": "😂",
+"name": "face with tears of joy | mặt cười với nước mắt vui sướng"
+},
+{
+"value": "🙂",
+"name": "slightly smiling face | mặt cười mỉm"
+},
+{
+"value": "🙃",
+"name": "upside-down face | mặt lộn ngược"
+},
+{
+"value": "🫠",
+"name": "melting face | mặt tan chảy"
+},
+{
+"value": "😉",
+"name": "winking face | mặt nháy mắt"
+},
+{
+"value": "😊",
+"name": "smiling face with smiling eyes | mặt cười híp mắt"
+},
+{
+"value": "😇",
+"name": "smiling face with halo | mặt cười có hào quang"
+},
+{
+"value": "🥰",
+"name": "smiling face with hearts | mặt cười với 3 trái tim"
+},
+{
+"value": "😍",
+"name": "smiling face with heart-eyes | mặt cười mắt hình trái tim"
+},
+{
+"value": "🤩",
+"name": "star-struck | ngưỡng mộ"
+},
+{
+"value": "😘",
+"name": "face blowing a kiss | mặt đang hôn gió"
+},
+{
+"value": "😗",
+"name": "kissing face | mặt hôn"
+},
+{
+"value": "☺️",
+"name": "smiling face | mặt cười"
+},
+{
+"value": "😚",
+"name": "kissing face with closed eyes | mặt hôn mắt nhắm"
+},
+{
+"value": "😙",
+"name": "kissing face with smiling eyes | mặt hôn mắt cười"
+},
+{
+"value": "🥲",
+"name": "smiling face with tear | mặt cười với nước mắt"
+},
+{
+"value": "😋",
+"name": "face savoring food | mặt thưởng thức món ngon"
+},
+{
+"value": "😛",
+"name": "face with tongue | mặt lè lưỡi"
+},
+{
+"value": "😜",
+"name": "winking face with tongue | mặt lè lưỡi nháy mắt"
+},
+{
+"value": "🤪",
+"name": "zany face | mặt làm trò hề"
+},
+{
+"value": "😝",
+"name": "squinting face with tongue | mặt thè lưỡi mắt nhắm chặt"
+},
+{
+"value": "🤑",
+"name": "money-mouth face | mặt có tiền ở miệng"
+},
+{
+"value": "🤗",
+"name": "smiling face with open hands | mặt ôm"
+},
+{
+"value": "🤭",
+"name": "face with hand over mouth | mặt với tay che miệng"
+},
+{
+"value": "🫢",
+"name": "face with open eyes and hand over mouth | mặt với cặp mắt mở to và tay che miệng"
+},
+{
+"value": "🫣",
+"name": "face with peeking eye | mặt hé mắt nhìn trộm"
+},
+{
+"value": "🤫",
+"name": "shushing face | mặt ra dấu suỵt"
+},
+{
+"value": "🤔",
+"name": "thinking face | mặt suy nghĩ"
+},
+{
+"value": "🫡",
+"name": "saluting face | mặt chào"
+},
+{
+"value": "🤐",
+"name": "zipper-mouth face | mặt có miệng bị kéo khóa"
+},
+{
+"value": "🤨",
+"name": "face with raised eyebrow | mặt với lông mày rướn lên"
+},
+{
+"value": "😐",
+"name": "neutral face | mặt trung lập"
+},
+{
+"value": "😑",
+"name": "expressionless face | mặt vô cảm"
+},
+{
+"value": "😶",
+"name": "face without mouth | mặt không có miệng"
+},
+{
+"value": "🫥",
+"name": "dotted line face | mặt có đường viền chấm chấm"
+},
+{
+"value": "😶‍🌫️",
+"name": "face in clouds | mặt trong đám mây"
+},
+{
+"value": "😏",
+"name": "smirking face | mặt cười khẩy"
+},
+{
+"value": "😒",
+"name": "unamused face | mặt buồn"
+},
+{
+"value": "🙄",
+"name": "face with rolling eyes | mặt có mắt đu đưa"
+},
+{
+"value": "😬",
+"name": "grimacing face | mặt nhăn nhó"
+},
+{
+"value": "😮‍💨",
+"name": "face exhaling | mặt thở ra"
+},
+{
+"value": "🤥",
+"name": "lying face | mặt nói dối"
+},
+{
+"value": "🫨",
+"name": "shaking face | mặt lắc"
+},
+{
+"value": "🙂‍↔️",
+"name": "head shaking horizontally | lắc đầu"
+},
+{
+"value": "🙂‍↕️",
+"name": "head shaking vertically | gật đầu"
+},
+{
+"value": "😌",
+"name": "relieved face | mặt nhẹ nhõm"
+},
+{
+"value": "😔",
+"name": "pensive face | mặt trầm ngâm"
+},
+{
+"value": "😪",
+"name": "sleepy face | mặt buồn ngủ"
+},
+{
+"value": "🤤",
+"name": "drooling face | mặt chảy dãi"
+},
+{
+"value": "😴",
+"name": "sleeping face | mặt đang ngủ"
+},
+{
+"value": "😷",
+"name": "face with medical mask | mặt đeo khẩu trang y tế"
+},
+{
+"value": "🤒",
+"name": "face with thermometer | mặt có miệng ngậm nhiệt kế"
+},
+{
+"value": "🤕",
+"name": "face with head-bandage | mặt đeo băng đầu"
+},
+{
+"value": "🤢",
+"name": "nauseated face | mặt buồn nôn"
+},
+{
+"value": "🤮",
+"name": "face vomiting | mặt nôn mửa"
+},
+{
+"value": "🤧",
+"name": "sneezing face | mặt hắt hơi"
+},
+{
+"value": "🥵",
+"name": "hot face | mặt nóng"
+},
+{
+"value": "🥶",
+"name": "cold face | mặt lạnh"
+},
+{
+"value": "🥴",
+"name": "woozy face | mặt choáng váng"
+},
+{
+"value": "😵",
+"name": "face with crossed-out eyes | mặt chóng mặt"
+},
+{
+"value": "😵‍💫",
+"name": "face with spiral eyes | mặt có đôi mắt xoắn ốc"
+},
+{
+"value": "🤯",
+"name": "exploding head | đầu nổ tung"
+},
+{
+"value": "🤠",
+"name": "cowboy hat face | mặt đội mũ cao bồi"
+},
+{
+"value": "🥳",
+"name": "partying face | mặt tiệc tùng"
+},
+{
+"value": "🥸",
+"name": "disguised face | mặt trá hình"
+},
+{
+"value": "😎",
+"name": "smiling face with sunglasses | mặt cười đeo kính"
+},
+{
+"value": "🤓",
+"name": "nerd face | mặt mọt sách"
+},
+{
+"value": "🧐",
+"name": "face with monocle | mặt với kính một mắt"
+},
+{
+"value": "😕",
+"name": "confused face | mặt bối rối"
+},
+{
+"value": "🫤",
+"name": "face with diagonal mouth | mặt có miệng xiên"
+},
+{
+"value": "😟",
+"name": "worried face | mặt lo lắng"
+},
+{
+"value": "🙁",
+"name": "slightly frowning face | mặt hơi cau mày"
+},
+{
+"value": "☹️",
+"name": "frowning face | mặt cau mày"
+},
+{
+"value": "😮",
+"name": "face with open mouth | mặt có miệng há"
+},
+{
+"value": "😯",
+"name": "hushed face | mặt làm thinh"
+},
+{
+"value": "😲",
+"name": "astonished face | mặt kinh ngạc"
+},
+{
+"value": "😳",
+"name": "flushed face | mặt đỏ ửng"
+},
+{
+"value": "🥺",
+"name": "pleading face | mặt cầu xin"
+},
+{
+"value": "🥹",
+"name": "face holding back tears | mặt kìm nén nước mắt"
+},
+{
+"value": "😦",
+"name": "frowning face with open mouth | mặt cau miệng há"
+},
+{
+"value": "😧",
+"name": "anguished face | mặt đau khổ"
+},
+{
+"value": "😨",
+"name": "fearful face | mặt sợ hãi"
+},
+{
+"value": "😰",
+"name": "anxious face with sweat | mặt lo lắng và toát mồ hôi"
+},
+{
+"value": "😥",
+"name": "sad but relieved face | mặt thất vọng nhưng nhẹ nhõm"
+},
+{
+"value": "😢",
+"name": "crying face | mặt khóc"
+},
+{
+"value": "😭",
+"name": "loudly crying face | mặt khóc to"
+},
+{
+"value": "😱",
+"name": "face screaming in fear | mặt la hét kinh hãi"
+},
+{
+"value": "😖",
+"name": "confounded face | mặt xấu hổ"
+},
+{
+"value": "😣",
+"name": "persevering face | mặt kiên nhẫn"
+},
+{
+"value": "😞",
+"name": "disappointed face | mặt thất vọng"
+},
+{
+"value": "😓",
+"name": "downcast face with sweat | mặt chán nản với mồ hôi"
+},
+{
+"value": "😩",
+"name": "weary face | mặt kiệt sức"
+},
+{
+"value": "😫",
+"name": "tired face | mặt mệt mỏi"
+},
+{
+"value": "🥱",
+"name": "yawning face | mặt đang ngáp"
+},
+{
+"value": "😤",
+"name": "face with steam from nose | mặt có mũi đang phì hơi"
+},
+{
+"value": "😡",
+"name": "enraged face | mặt hờn dỗi"
+},
+{
+"value": "😠",
+"name": "angry face | mặt giận giữ"
+},
+{
+"value": "🤬",
+"name": "face with symbols on mouth | mặt có các ký hiệu trên miệng"
+},
+{
+"value": "😈",
+"name": "smiling face with horns | mặt cười có sừng"
+},
+{
+"value": "👿",
+"name": "angry face with horns | mặt giận giữ có sừng"
+},
+{
+"value": "💀",
+"name": "skull | đầu lâu"
+},
+{
+"value": "☠️",
+"name": "skull and crossbones | đầu lâu xương chéo"
+},
+{
+"value": "💩",
+"name": "pile of poo | đống phân"
+},
+{
+"value": "🤡",
+"name": "clown face | mặt hề"
+},
+{
+"value": "👹",
+"name": "ogre | mặt quỷ"
+},
+{
+"value": "👺",
+"name": "goblin | yêu tinh"
+},
+{
+"value": "👻",
+"name": "ghost | ma"
+},
+{
+"value": "👽",
+"name": "alien | người ngoài hành tinh"
+},
+{
+"value": "👾",
+"name": "alien monster | quái vật ngoài hành tinh"
+},
+{
+"value": "🤖",
+"name": "robot | mặt rô-bốt"
+},
+{
+"value": "😺",
+"name": "grinning cat | mặt mèo cười tươi"
+},
+{
+"value": "😸",
+"name": "grinning cat with smiling eyes | mặt mèo cười tươi với hai mắt híp lại"
+},
+{
+"value": "😹",
+"name": "cat with tears of joy | mặt mèo có nước mắt vui sướng"
+},
+{
+"value": "😻",
+"name": "smiling cat with heart-eyes | mặt mèo cười mắt hình trái tim"
+},
+{
+"value": "😼",
+"name": "cat with wry smile | mặt mèo cười gượng"
+},
+{
+"value": "😽",
+"name": "kissing cat | mặt mèo hôn mắt nhắm"
+},
+{
+"value": "🙀",
+"name": "weary cat | mặt mèo mệt lử"
+},
+{
+"value": "😿",
+"name": "crying cat | mặt mèo đang khóc"
+},
+{
+"value": "😾",
+"name": "pouting cat | mặt mèo hờn dỗi"
+},
+{
+"value": "🙈",
+"name": "see-no-evil monkey | khỉ không nhìn điều xấu"
+},
+{
+"value": "🙉",
+"name": "hear-no-evil monkey | khỉ không nghe điều xấu"
+},
+{
+"value": "🙊",
+"name": "speak-no-evil monkey | khỉ không nói điều xấu"
+},
+{
+"value": "💌",
+"name": "love letter | thư tình"
+},
+{
+"value": "💘",
+"name": "heart with arrow | trái tim với mũi tên"
+},
+{
+"value": "💝",
+"name": "heart with ribbon | trái tim với ruy băng"
+},
+{
+"value": "💖",
+"name": "sparkling heart | trái tim lấp lánh"
+},
+{
+"value": "💗",
+"name": "growing heart | trái tim lớn dần"
+},
+{
+"value": "💓",
+"name": "beating heart | trái tim đang đập"
+},
+{
+"value": "💞",
+"name": "revolving hearts | trái tim xoay vòng"
+},
+{
+"value": "💕",
+"name": "two hearts | hai trái tim"
+},
+{
+"value": "💟",
+"name": "heart decoration | hình trang trí trái tim"
+},
+{
+"value": "❣️",
+"name": "heart exclamation | dấu chấm than hình trái tim đậm"
+},
+{
+"value": "💔",
+"name": "broken heart | trái tim tan vỡ"
+},
+{
+"value": "❤️‍🔥",
+"name": "heart on fire | trái tim bốc lửa"
+},
+{
+"value": "❤️‍🩹",
+"name": "mending heart | trái tim đang lành"
+},
+{
+"value": "❤️",
+"name": "red heart | trái tim màu đỏ"
+},
+{
+"value": "🩷",
+"name": "pink heart | trái tim màu hồng"
+},
+{
+"value": "🧡",
+"name": "orange heart | trái tim màu cam"
+},
+{
+"value": "💛",
+"name": "yellow heart | trái tim màu vàng"
+},
+{
+"value": "💚",
+"name": "green heart | trái tim màu lục"
+},
+{
+"value": "💙",
+"name": "blue heart | trái tim màu lam"
+},
+{
+"value": "🩵",
+"name": "light blue heart | trái tim màu xanh dương nhạt"
+},
+{
+"value": "💜",
+"name": "purple heart | trái tim màu tím"
+},
+{
+"value": "🤎",
+"name": "brown heart | trái tim màu nâu"
+},
+{
+"value": "🖤",
+"name": "black heart | trái tim màu đen"
+},
+{
+"value": "🩶",
+"name": "grey heart | trái tim màu xám"
+},
+{
+"value": "🤍",
+"name": "white heart | trái tim màu trắng"
+},
+{
+"value": "💋",
+"name": "kiss mark | dấu nụ hôn"
+},
+{
+"value": "💯",
+"name": "hundred points | 100 điểm"
+},
+{
+"value": "💢",
+"name": "anger symbol | biểu tượng giận giữ"
+},
+{
+"value": "💥",
+"name": "collision | va chạm"
+},
+{
+"value": "💫",
+"name": "dizzy | choáng váng"
+},
+{
+"value": "💦",
+"name": "sweat droplets | giọt mồ hôi"
+},
+{
+"value": "💨",
+"name": "dashing away | lao đi"
+},
+{
+"value": "🕳️",
+"name": "hole | lỗ"
+},
+{
+"value": "💬",
+"name": "speech balloon | bong bóng lời nói"
+},
+{
+"value": "👁️‍🗨️",
+"name": "eye in speech bubble | mắt trong bong bóng lời nói"
+},
+{
+"value": "🗨️",
+"name": "left speech bubble | bong bóng lời nói trái"
+},
+{
+"value": "🗯️",
+"name": "right anger bubble | bong bóng góc phải"
+},
+{
+"value": "💭",
+"name": "thought balloon | bong bóng suy nghĩ"
+},
+{
+"value": "💤",
+"name": "ZZZ | buồn ngủ"
+},
+{
+"value": "👋",
+"name": "waving hand | vẫy tay"
+},
+{
+"value": "🤚",
+"name": "raised back of hand | mu bàn tay giơ lên"
+},
+{
+"value": "🖐️",
+"name": "hand with fingers splayed | tay xòe ngón giơ lên"
+},
+{
+"value": "✋",
+"name": "raised hand | bàn tay giơ lên"
+},
+{
+"value": "🖖",
+"name": "vulcan salute | tay thần lửa"
+},
+{
+"value": "🫱",
+"name": "rightwards hand | bàn tay hướng sang bên phải"
+},
+{
+"value": "🫲",
+"name": "leftwards hand | bàn tay hướng sang bên trái"
+},
+{
+"value": "🫳",
+"name": "palm down hand | bàn tay có lòng bàn tay hướng xuống"
+},
+{
+"value": "🫴",
+"name": "palm up hand | bàn tay có lòng bàn tay hướng lên"
+},
+{
+"value": "🫷",
+"name": "leftwards pushing hand | bàn tay đẩy sang trái"
+},
+{
+"value": "🫸",
+"name": "rightwards pushing hand | bàn tay đẩy sang phải"
+},
+{
+"value": "👌",
+"name": "OK hand | bàn tay làm dấu OK"
+},
+{
+"value": "🤌",
+"name": "pinched fingers | ngón tay khum lại"
+},
+{
+"value": "🤏",
+"name": "pinching hand | tay chụm"
+},
+{
+"value": "✌️",
+"name": "victory hand | tay chiến thắng"
+},
+{
+"value": "🤞",
+"name": "crossed fingers | hai ngón tay bắt chéo"
+},
+{
+"value": "🫰",
+"name": "hand with index finger and thumb crossed | bàn tay với ngón trỏ và ngón cái bắt chéo"
+},
+{
+"value": "🤟",
+"name": "love-you gesture | cử chỉ yêu nhau"
+},
+{
+"value": "🤘",
+"name": "sign of the horns | ký hiệu cặp sừng"
+},
+{
+"value": "🤙",
+"name": "call me hand | bàn tay gọi cho tôi"
+},
+{
+"value": "👈",
+"name": "backhand index pointing left | ngón trỏ trái chỉ sang trái"
+},
+{
+"value": "👉",
+"name": "backhand index pointing right | ngón trỏ trái chỉ sang phải"
+},
+{
+"value": "👆",
+"name": "backhand index pointing up | ngón trỏ trái chỉ lên"
+},
+{
+"value": "🖕",
+"name": "middle finger | ngón giữa"
+},
+{
+"value": "👇",
+"name": "backhand index pointing down | ngón trỏ trái chỉ xuống"
+},
+{
+"value": "☝️",
+"name": "index pointing up | ngón trỏ chỉ lên trên"
+},
+{
+"value": "🫵",
+"name": "index pointing at the viewer | ngón trỏ chỉ vào người xem"
+},
+{
+"value": "👍",
+"name": "thumbs up | dấu ra hiệu đồng ý"
+},
+{
+"value": "👎",
+"name": "thumbs down | dấu ra hiệu từ chối"
+},
+{
+"value": "✊",
+"name": "raised fist | nắm đấm giơ lên"
+},
+{
+"value": "👊",
+"name": "oncoming fist | nắm đấm"
+},
+{
+"value": "🤛",
+"name": "left-facing fist | nắm đấm hướng phía trái"
+},
+{
+"value": "🤜",
+"name": "right-facing fist | nắm đấm hướng sang phải"
+},
+{
+"value": "👏",
+"name": "clapping hands | vỗ tay"
+},
+{
+"value": "🙌",
+"name": "raising hands | hai bàn tay giơ lên"
+},
+{
+"value": "🫶",
+"name": "heart hands | hai bàn tay tạo hình trái tim"
+},
+{
+"value": "👐",
+"name": "open hands | hai bàn tay đang xòe"
+},
+{
+"value": "🤲",
+"name": "palms up together | hai bàn tay chạm vào nhau"
+},
+{
+"value": "🤝",
+"name": "handshake | bắt tay"
+},
+{
+"value": "🙏",
+"name": "folded hands | chắp tay"
+},
+{
+"value": "✍️",
+"name": "writing hand | bàn tay đang viết"
+},
+{
+"value": "💅",
+"name": "nail polish | sơn móng tay"
+},
+{
+"value": "🤳",
+"name": "selfie | tự sướng"
+},
+{
+"value": "💪",
+"name": "flexed biceps | bắp tay gập lại"
+},
+{
+"value": "🦾",
+"name": "mechanical arm | cánh tay giả"
+},
+{
+"value": "🦿",
+"name": "mechanical leg | chân giả"
+},
+{
+"value": "🦵",
+"name": "leg | Chân"
+},
+{
+"value": "🦶",
+"name": "foot | bàn chân"
+},
+{
+"value": "👂",
+"name": "ear | tai"
+},
+{
+"value": "🦻",
+"name": "ear with hearing aid | tai đeo thiết bị trợ thính"
+},
+{
+"value": "👃",
+"name": "nose | mũi"
+},
+{
+"value": "🧠",
+"name": "brain | não"
+},
+{
+"value": "🫀",
+"name": "anatomical heart | cơ quan tim"
+},
+{
+"value": "🫁",
+"name": "lungs | phổi"
+},
+{
+"value": "🦷",
+"name": "tooth | răng"
+},
+{
+"value": "🦴",
+"name": "bone | xương"
+},
+{
+"value": "👀",
+"name": "eyes | đôi mắt"
+},
+{
+"value": "👁️",
+"name": "eye | mắt"
+},
+{
+"value": "👅",
+"name": "tongue | lưỡi"
+},
+{
+"value": "👄",
+"name": "mouth | miệng"
+},
+{
+"value": "🫦",
+"name": "biting lip | cắn môi"
+},
+{
+"value": "👶",
+"name": "baby | trẻ con"
+},
+{
+"value": "🧒",
+"name": "child | trẻ em"
+},
+{
+"value": "👦",
+"name": "boy | con trai"
+},
+{
+"value": "👧",
+"name": "girl | con gái"
+},
+{
+"value": "🧑",
+"name": "person | người"
+},
+{
+"value": "👱",
+"name": "person: blond hair | người tóc vàng hoe"
+},
+{
+"value": "👨",
+"name": "man | đàn ông"
+},
+{
+"value": "🧔",
+"name": "person: beard | người có râu"
+},
+{
+"value": "🧔‍♂️",
+"name": "man: beard | người đàn ông có râu"
+},
+{
+"value": "🧔‍♀️",
+"name": "woman: beard | người phụ nữ có râu"
+},
+{
+"value": "👨‍🦰",
+"name": "man: red hair | đàn ông: tóc đỏ"
+},
+{
+"value": "👨‍🦱",
+"name": "man: curly hair | đàn ông: tóc xoăn"
+},
+{
+"value": "👨‍🦳",
+"name": "man: white hair | đàn ông: tóc trắng"
+},
+{
+"value": "👨‍🦲",
+"name": "man: bald | đàn ông: hói"
+},
+{
+"value": "👩",
+"name": "woman | phụ nữ"
+},
+{
+"value": "👩‍🦰",
+"name": "woman: red hair | phụ nữ: tóc đỏ"
+},
+{
+"value": "🧑‍🦰",
+"name": "person: red hair | người: tóc đỏ"
+},
+{
+"value": "👩‍🦱",
+"name": "woman: curly hair | phụ nữ: tóc xoăn"
+},
+{
+"value": "🧑‍🦱",
+"name": "person: curly hair | người: tóc xoăn"
+},
+{
+"value": "👩‍🦳",
+"name": "woman: white hair | phụ nữ: tóc trắng"
+},
+{
+"value": "🧑‍🦳",
+"name": "person: white hair | người: tóc trắng"
+},
+{
+"value": "👩‍🦲",
+"name": "woman: bald | phụ nữ: hói"
+},
+{
+"value": "🧑‍🦲",
+"name": "person: bald | người: hói"
+},
+{
+"value": "👱‍♀️",
+"name": "woman: blond hair | người phụ nữ tóc vàng hoe"
+},
+{
+"value": "👱‍♂️",
+"name": "man: blond hair | người đàn ông tóc vàng hoe"
+},
+{
+"value": "🧓",
+"name": "older person | người lớn tuổi"
+},
+{
+"value": "👴",
+"name": "old man | cụ ông"
+},
+{
+"value": "👵",
+"name": "old woman | cụ bà"
+},
+{
+"value": "🙍",
+"name": "person frowning | người đang cau mày"
+},
+{
+"value": "🙍‍♂️",
+"name": "man frowning | người đàn ông cau mày"
+},
+{
+"value": "🙍‍♀️",
+"name": "woman frowning | người phụ nữ cau mày"
+},
+{
+"value": "🙎",
+"name": "person pouting | người đang bĩu môi"
+},
+{
+"value": "🙎‍♂️",
+"name": "man pouting | người đàn ông bĩu môi"
+},
+{
+"value": "🙎‍♀️",
+"name": "woman pouting | người phụ nữ bĩu môi"
+},
+{
+"value": "🙅",
+"name": "person gesturing NO | người ra hiệu phản đối"
+},
+{
+"value": "🙅‍♂️",
+"name": "man gesturing NO | người đàn ông ra hiệu phản đối"
+},
+{
+"value": "🙅‍♀️",
+"name": "woman gesturing NO | người phụ nữ ra hiệu phản đối"
+},
+{
+"value": "🙆",
+"name": "person gesturing OK | người ra hiệu đồng ý"
+},
+{
+"value": "🙆‍♂️",
+"name": "man gesturing OK | người đàn ông ra hiệu đồng ý"
+},
+{
+"value": "🙆‍♀️",
+"name": "woman gesturing OK | người phụ nữ ra hiệu đồng ý"
+},
+{
+"value": "💁",
+"name": "person tipping hand | người ra hiệu trợ giúp"
+},
+{
+"value": "💁‍♂️",
+"name": "man tipping hand | người đàn ông ra hiệu trợ giúp"
+},
+{
+"value": "💁‍♀️",
+"name": "woman tipping hand | người phụ nữ ra hiệu trợ giúp"
+},
+{
+"value": "🙋",
+"name": "person raising hand | người giơ cao tay"
+},
+{
+"value": "🙋‍♂️",
+"name": "man raising hand | người đàn ông giơ cao tay"
+},
+{
+"value": "🙋‍♀️",
+"name": "woman raising hand | người phụ nữ giơ cao tay"
+},
+{
+"value": "🧏",
+"name": "deaf person | người khiếm thính"
+},
+{
+"value": "🧏‍♂️",
+"name": "deaf man | người đàn ông khiếm thính"
+},
+{
+"value": "🧏‍♀️",
+"name": "deaf woman | người phụ nữ khiếm thính"
+},
+{
+"value": "🙇",
+"name": "person bowing | người đang cúi đầu"
+},
+{
+"value": "🙇‍♂️",
+"name": "man bowing | người đàn ông cúi đầu"
+},
+{
+"value": "🙇‍♀️",
+"name": "woman bowing | người phụ nữ cúi đầu"
+},
+{
+"value": "🤦",
+"name": "person facepalming | người lấy tay che mặt"
+},
+{
+"value": "🤦‍♂️",
+"name": "man facepalming | người đàn ông lấy tay che mặt"
+},
+{
+"value": "🤦‍♀️",
+"name": "woman facepalming | người phụ nữ lấy tay che mặt"
+},
+{
+"value": "🤷",
+"name": "person shrugging | người nhún vai"
+},
+{
+"value": "🤷‍♂️",
+"name": "man shrugging | người đàn ông nhún vai"
+},
+{
+"value": "🤷‍♀️",
+"name": "woman shrugging | người phụ nữ nhún vai"
+},
+{
+"value": "🧑‍⚕️",
+"name": "health worker | nhân viên y tế"
+},
+{
+"value": "👨‍⚕️",
+"name": "man health worker | nhân viên y tế nam"
+},
+{
+"value": "👩‍⚕️",
+"name": "woman health worker | nhân viên y tế nữ"
+},
+{
+"value": "🧑‍🎓",
+"name": "student | sinh viên"
+},
+{
+"value": "👨‍🎓",
+"name": "man student | sinh viên nam"
+},
+{
+"value": "👩‍🎓",
+"name": "woman student | sinh viên nữ"
+},
+{
+"value": "🧑‍🏫",
+"name": "teacher | giáo viên"
+},
+{
+"value": "👨‍🏫",
+"name": "man teacher | giáo viên nam"
+},
+{
+"value": "👩‍🏫",
+"name": "woman teacher | giáo viên nữ"
+},
+{
+"value": "🧑‍⚖️",
+"name": "judge | thẩm phán"
+},
+{
+"value": "👨‍⚖️",
+"name": "man judge | thẩm phán nam"
+},
+{
+"value": "👩‍⚖️",
+"name": "woman judge | thẩm phán nữ"
+},
+{
+"value": "🧑‍🌾",
+"name": "farmer | nông dân"
+},
+{
+"value": "👨‍🌾",
+"name": "man farmer | nông dân nam"
+},
+{
+"value": "👩‍🌾",
+"name": "woman farmer | nông dân nữ"
+},
+{
+"value": "🧑‍🍳",
+"name": "cook | đầu bếp"
+},
+{
+"value": "👨‍🍳",
+"name": "man cook | đầu bếp nam"
+},
+{
+"value": "👩‍🍳",
+"name": "woman cook | đầu bếp nữ"
+},
+{
+"value": "🧑‍🔧",
+"name": "mechanic | thợ máy"
+},
+{
+"value": "👨‍🔧",
+"name": "man mechanic | thợ máy nam"
+},
+{
+"value": "👩‍🔧",
+"name": "woman mechanic | thợ máy nữ"
+},
+{
+"value": "🧑‍🏭",
+"name": "factory worker | công nhân nhà máy"
+},
+{
+"value": "👨‍🏭",
+"name": "man factory worker | công nhân nhà máy nam"
+},
+{
+"value": "👩‍🏭",
+"name": "woman factory worker | công nhân nhà máy nữ"
+},
+{
+"value": "🧑‍💼",
+"name": "office worker | nhân viên văn phòng"
+},
+{
+"value": "👨‍💼",
+"name": "man office worker | nhân viên văn phòng nam"
+},
+{
+"value": "👩‍💼",
+"name": "woman office worker | nhân viên văn phòng nữ"
+},
+{
+"value": "🧑‍🔬",
+"name": "scientist | nhà khoa học"
+},
+{
+"value": "👨‍🔬",
+"name": "man scientist | nhà khoa học nam"
+},
+{
+"value": "👩‍🔬",
+"name": "woman scientist | nhà khoa học nữ"
+},
+{
+"value": "🧑‍💻",
+"name": "technologist | kỹ sư công nghệ"
+},
+{
+"value": "👨‍💻",
+"name": "man technologist | kỹ sư công nghệ nam"
+},
+{
+"value": "👩‍💻",
+"name": "woman technologist | kỹ sư công nghệ nữ"
+},
+{
+"value": "🧑‍🎤",
+"name": "singer | ca sĩ"
+},
+{
+"value": "👨‍🎤",
+"name": "man singer | nam ca sĩ"
+},
+{
+"value": "👩‍🎤",
+"name": "woman singer | nữ ca sĩ"
+},
+{
+"value": "🧑‍🎨",
+"name": "artist | họa sĩ"
+},
+{
+"value": "👨‍🎨",
+"name": "man artist | họa sĩ nam"
+},
+{
+"value": "👩‍🎨",
+"name": "woman artist | họa sĩ nữ"
+},
+{
+"value": "🧑‍✈️",
+"name": "pilot | phi công"
+},
+{
+"value": "👨‍✈️",
+"name": "man pilot | phi công nam"
+},
+{
+"value": "👩‍✈️",
+"name": "woman pilot | phi công nữ"
+},
+{
+"value": "🧑‍🚀",
+"name": "astronaut | phi hành gia"
+},
+{
+"value": "👨‍🚀",
+"name": "man astronaut | phi hành gia nam"
+},
+{
+"value": "👩‍🚀",
+"name": "woman astronaut | phi hành gia nữ"
+},
+{
+"value": "🧑‍🚒",
+"name": "firefighter | lính cứu hỏa"
+},
+{
+"value": "👨‍🚒",
+"name": "man firefighter | lính cứu hỏa nam"
+},
+{
+"value": "👩‍🚒",
+"name": "woman firefighter | lính cứu hỏa nữ"
+},
+{
+"value": "👮",
+"name": "police officer | cảnh sát"
+},
+{
+"value": "👮‍♂️",
+"name": "man police officer | cảnh sát nam"
+},
+{
+"value": "👮‍♀️",
+"name": "woman police officer | cảnh sát nữ"
+},
+{
+"value": "🕵️",
+"name": "detective | thám tử"
+},
+{
+"value": "🕵️‍♂️",
+"name": "man detective | thám tử nam"
+},
+{
+"value": "🕵️‍♀️",
+"name": "woman detective | thám tử nữ"
+},
+{
+"value": "💂",
+"name": "guard | bảo vệ"
+},
+{
+"value": "💂‍♂️",
+"name": "man guard | bảo vệ nam"
+},
+{
+"value": "💂‍♀️",
+"name": "woman guard | bảo vệ nữ"
+},
+{
+"value": "🥷",
+"name": "ninja | ninja"
+},
+{
+"value": "👷",
+"name": "construction worker | công nhân xây dựng"
+},
+{
+"value": "👷‍♂️",
+"name": "man construction worker | công nhân xây dựng nam"
+},
+{
+"value": "👷‍♀️",
+"name": "woman construction worker | công nhân xây dựng nữ"
+},
+{
+"value": "🫅",
+"name": "person with crown | người đội vương miện"
+},
+{
+"value": "🤴",
+"name": "prince | hoàng tử"
+},
+{
+"value": "👸",
+"name": "princess | công chúa"
+},
+{
+"value": "👳",
+"name": "person wearing turban | người đội khăn xếp"
+},
+{
+"value": "👳‍♂️",
+"name": "man wearing turban | người đàn ông đội khăn xếp"
+},
+{
+"value": "👳‍♀️",
+"name": "woman wearing turban | người phụ nữ đội khăn xếp"
+},
+{
+"value": "👲",
+"name": "person with skullcap | người đàn ông đội mũ Trung Quốc"
+},
+{
+"value": "🧕",
+"name": "woman with headscarf | người phụ nữ quàng khăn trùm đầu"
+},
+{
+"value": "🤵",
+"name": "person in tuxedo | người mặc bộ vest"
+},
+{
+"value": "🤵‍♂️",
+"name": "man in tuxedo | người đàn ông mặc bộ vest"
+},
+{
+"value": "🤵‍♀️",
+"name": "woman in tuxedo | người phụ nữ mặc bộ vest"
+},
+{
+"value": "👰",
+"name": "person with veil | người đội khăn voan"
+},
+{
+"value": "👰‍♂️",
+"name": "man with veil | người đàn ông đội khăn voan"
+},
+{
+"value": "👰‍♀️",
+"name": "woman with veil | người phụ nữ đội khăn voan"
+},
+{
+"value": "🤰",
+"name": "pregnant woman | người phụ nữ có thai"
+},
+{
+"value": "🫃",
+"name": "pregnant man | người đàn ông mang bầu"
+},
+{
+"value": "🫄",
+"name": "pregnant person | người mang bầu"
+},
+{
+"value": "🤱",
+"name": "breast-feeding | cho con bú"
+},
+{
+"value": "👩‍🍼",
+"name": "woman feeding baby | người phụ nữ cho con bú"
+},
+{
+"value": "👨‍🍼",
+"name": "man feeding baby | người cho con bú"
+},
+{
+"value": "🧑‍🍼",
+"name": "person feeding baby | người cho em bé bú"
+},
+{
+"value": "👼",
+"name": "baby angel | thiên thần nhỏ"
+},
+{
+"value": "🎅",
+"name": "Santa Claus | Ông già Noel"
+},
+{
+"value": "🤶",
+"name": "Mrs. Claus | mẹ giáng sinh"
+},
+{
+"value": "🧑‍🎄",
+"name": "Mx Claus | bà già Noel"
+},
+{
+"value": "🦸",
+"name": "superhero | siêu anh hùng"
+},
+{
+"value": "🦸‍♂️",
+"name": "man superhero | nam siêu anh hùng"
+},
+{
+"value": "🦸‍♀️",
+"name": "woman superhero | nữ siêu anh hùng"
+},
+{
+"value": "🦹",
+"name": "supervillain | nhân vật siêu phản diện"
+},
+{
+"value": "🦹‍♂️",
+"name": "man supervillain | nam siêu phản diện"
+},
+{
+"value": "🦹‍♀️",
+"name": "woman supervillain | nữ siêu phản diện"
+},
+{
+"value": "🧙",
+"name": "mage | pháp sư"
+},
+{
+"value": "🧙‍♂️",
+"name": "man mage | pháp sư nam"
+},
+{
+"value": "🧙‍♀️",
+"name": "woman mage | pháp sư nữ"
+},
+{
+"value": "🧚",
+"name": "fairy | tiên"
+},
+{
+"value": "🧚‍♂️",
+"name": "man fairy | ông tiên"
+},
+{
+"value": "🧚‍♀️",
+"name": "woman fairy | bà tiên"
+},
+{
+"value": "🧛",
+"name": "vampire | ma cà rồng"
+},
+{
+"value": "🧛‍♂️",
+"name": "man vampire | ma cà rồng nam"
+},
+{
+"value": "🧛‍♀️",
+"name": "woman vampire | ma cà rồng nữ"
+},
+{
+"value": "🧜",
+"name": "merperson | người cá"
+},
+{
+"value": "🧜‍♂️",
+"name": "merman | chàng tiên cá"
+},
+{
+"value": "🧜‍♀️",
+"name": "mermaid | nàng tiên cá"
+},
+{
+"value": "🧝",
+"name": "elf | yêu ma"
+},
+{
+"value": "🧝‍♂️",
+"name": "man elf | nam quỷ"
+},
+{
+"value": "🧝‍♀️",
+"name": "woman elf | nữ quỷ"
+},
+{
+"value": "🧞",
+"name": "genie | thần"
+},
+{
+"value": "🧞‍♂️",
+"name": "man genie | nam thần"
+},
+{
+"value": "🧞‍♀️",
+"name": "woman genie | nữ thần"
+},
+{
+"value": "🧟",
+"name": "zombie | xác chết sống lại"
+},
+{
+"value": "🧟‍♂️",
+"name": "man zombie | xác chết nam sống lại"
+},
+{
+"value": "🧟‍♀️",
+"name": "woman zombie | xác chết nữ sống lại"
+},
+{
+"value": "🧌",
+"name": "troll | người khổng lồ độc ác"
+},
+{
+"value": "💆",
+"name": "person getting massage | người được xoa bóp mặt"
+},
+{
+"value": "💆‍♂️",
+"name": "man getting massage | người đàn ông được xoa bóp mặt"
+},
+{
+"value": "💆‍♀️",
+"name": "woman getting massage | người phụ nữ được xoa bóp mặt"
+},
+{
+"value": "💇",
+"name": "person getting haircut | người được cắt tóc"
+},
+{
+"value": "💇‍♂️",
+"name": "man getting haircut | người đàn ông được cắt tóc"
+},
+{
+"value": "💇‍♀️",
+"name": "woman getting haircut | người phụ nữ được cắt tóc"
+},
+{
+"value": "🚶",
+"name": "person walking | người đi bộ"
+},
+{
+"value": "🚶‍♂️",
+"name": "man walking | người đàn ông đi bộ"
+},
+{
+"value": "🚶‍♀️",
+"name": "woman walking | người phụ nữ đi bộ"
+},
+{
+"value": "🚶‍➡️",
+"name": "person walking: facing right | người đi bộ: hướng sang phải"
+},
+{
+"value": "🚶‍♀️‍➡️",
+"name": "woman walking: facing right | người phụ nữ đi bộ: hướng sang phải"
+},
+{
+"value": "🚶‍♂️‍➡️",
+"name": "man walking: facing right | người đàn ông đi bộ: hướng sang phải"
+},
+{
+"value": "🧍",
+"name": "person standing | người đứng"
+},
+{
+"value": "🧍‍♂️",
+"name": "man standing | người đàn ông đứng"
+},
+{
+"value": "🧍‍♀️",
+"name": "woman standing | người phụ nữ đứng"
+},
+{
+"value": "🧎",
+"name": "person kneeling | người quỳ"
+},
+{
+"value": "🧎‍♂️",
+"name": "man kneeling | người đàn ông quỳ"
+},
+{
+"value": "🧎‍♀️",
+"name": "woman kneeling | người phụ nữ quỳ"
+},
+{
+"value": "🧎‍➡️",
+"name": "person kneeling: facing right | người quỳ: hướng sang phải"
+},
+{
+"value": "🧎‍♀️‍➡️",
+"name": "woman kneeling: facing right | người phụ nữ quỳ: hướng sang phải"
+},
+{
+"value": "🧎‍♂️‍➡️",
+"name": "man kneeling: facing right | người đàn ông quỳ: hướng sang phải"
+},
+{
+"value": "🧑‍🦯",
+"name": "person with white cane | người với gậy dò đường"
+},
+{
+"value": "🧑‍🦯‍➡️",
+"name": "person with white cane: facing right | người với gậy dò đường: hướng sang phải"
+},
+{
+"value": "👨‍🦯",
+"name": "man with white cane | người đàn ông với gậy dò đường"
+},
+{
+"value": "👨‍🦯‍➡️",
+"name": "man with white cane: facing right | người đàn ông với gậy dò đường: hướng sang phải"
+},
+{
+"value": "👩‍🦯",
+"name": "woman with white cane | người phụ nữ với gậy dò đường"
+},
+{
+"value": "👩‍🦯‍➡️",
+"name": "woman with white cane: facing right | người phụ nữ với gậy dò đường: hướng sang phải"
+},
+{
+"value": "🧑‍🦼",
+"name": "person in motorized wheelchair | người trên xe lăn điện"
+},
+{
+"value": "🧑‍🦼‍➡️",
+"name": "person in motorized wheelchair: facing right | người trên xe lăn điện: hướng sang phải"
+},
+{
+"value": "👨‍🦼",
+"name": "man in motorized wheelchair | người đàn ông trên xe lăn điện"
+},
+{
+"value": "👨‍🦼‍➡️",
+"name": "man in motorized wheelchair: facing right | người đàn ông trên xe lăn điện: hướng sang phải"
+},
+{
+"value": "👩‍🦼",
+"name": "woman in motorized wheelchair | người phụ nữ trên xe lăn điện"
+},
+{
+"value": "👩‍🦼‍➡️",
+"name": "woman in motorized wheelchair: facing right | người phụ nữ trên xe lăn điện: hướng sang phải"
+},
+{
+"value": "🧑‍🦽",
+"name": "person in manual wheelchair | người trên xe lăn tay"
+},
+{
+"value": "🧑‍🦽‍➡️",
+"name": "person in manual wheelchair: facing right | người trên xe lăn tay: hướng sang phải"
+},
+{
+"value": "👨‍🦽",
+"name": "man in manual wheelchair | người đàn ông trên xe lăn tay"
+},
+{
+"value": "👨‍🦽‍➡️",
+"name": "man in manual wheelchair: facing right | người đàn ông trên xe lăn tay: hướng sang phải"
+},
+{
+"value": "👩‍🦽",
+"name": "woman in manual wheelchair | người phụ nữ trên xe lăn tay"
+},
+{
+"value": "👩‍🦽‍➡️",
+"name": "woman in manual wheelchair: facing right | người phụ nữ trên xe lăn tay: hướng sang phải"
+},
+{
+"value": "🏃",
+"name": "person running | người chạy"
+},
+{
+"value": "🏃‍♂️",
+"name": "man running | người đàn ông đang chạy"
+},
+{
+"value": "🏃‍♀️",
+"name": "woman running | người phụ nữ đang chạy"
+},
+{
+"value": "🏃‍➡️",
+"name": "person running: facing right | người chạy: hướng sang phải"
+},
+{
+"value": "🏃‍♀️‍➡️",
+"name": "woman running: facing right | người phụ nữ đang chạy: hướng sang phải"
+},
+{
+"value": "🏃‍♂️‍➡️",
+"name": "man running: facing right | người đàn ông đang chạy: hướng sang phải"
+},
+{
+"value": "💃",
+"name": "woman dancing | người phụ nữ đang khiêu vũ"
+},
+{
+"value": "🕺",
+"name": "man dancing | người đàn ông đang khiêu vũ"
+},
+{
+"value": "🕴️",
+"name": "person in suit levitating | người đàn ông mặc vest đang bay lên"
+},
+{
+"value": "👯",
+"name": "people with bunny ears | những người đeo tai thỏ"
+},
+{
+"value": "👯‍♂️",
+"name": "men with bunny ears | những người đàn ông đeo tai thỏ"
+},
+{
+"value": "👯‍♀️",
+"name": "women with bunny ears | những người phụ nữ đeo tai thỏ"
+},
+{
+"value": "🧖",
+"name": "person in steamy room | người ở trong phòng xông hơi"
+},
+{
+"value": "🧖‍♂️",
+"name": "man in steamy room | người đàn ông ở trong phòng xông hơi"
+},
+{
+"value": "🧖‍♀️",
+"name": "woman in steamy room | người phụ nữ ở trong phòng xông hơi"
+},
+{
+"value": "🧗",
+"name": "person climbing | người đang leo núi"
+},
+{
+"value": "🧗‍♂️",
+"name": "man climbing | người đàn ông đang leo núi"
+},
+{
+"value": "🧗‍♀️",
+"name": "woman climbing | người phụ nữ đang leo núi"
+},
+{
+"value": "🤺",
+"name": "person fencing | người đấu kiếm"
+},
+{
+"value": "🏇",
+"name": "horse racing | đua ngựa"
+},
+{
+"value": "⛷️",
+"name": "skier | người trượt tuyết"
+},
+{
+"value": "🏂",
+"name": "snowboarder | người trượt ván tuyết"
+},
+{
+"value": "🏌️",
+"name": "person golfing | người chơi gôn"
+},
+{
+"value": "🏌️‍♂️",
+"name": "man golfing | người đàn ông chơi gôn"
+},
+{
+"value": "🏌️‍♀️",
+"name": "woman golfing | người phụ nữ chơi gôn"
+},
+{
+"value": "🏄",
+"name": "person surfing | người lướt sóng"
+},
+{
+"value": "🏄‍♂️",
+"name": "man surfing | người đàn ông lướt sóng"
+},
+{
+"value": "🏄‍♀️",
+"name": "woman surfing | người phụ nữ lướt sóng"
+},
+{
+"value": "🚣",
+"name": "person rowing boat | người chèo thuyền"
+},
+{
+"value": "🚣‍♂️",
+"name": "man rowing boat | người đàn ông chèo thuyền"
+},
+{
+"value": "🚣‍♀️",
+"name": "woman rowing boat | người phụ nữ chèo thuyền"
+},
+{
+"value": "🏊",
+"name": "person swimming | người bơi"
+},
+{
+"value": "🏊‍♂️",
+"name": "man swimming | người đàn ông đang bơi"
+},
+{
+"value": "🏊‍♀️",
+"name": "woman swimming | người phụ nữ đang bơi"
+},
+{
+"value": "⛹️",
+"name": "person bouncing ball | người chơi bóng"
+},
+{
+"value": "⛹️‍♂️",
+"name": "man bouncing ball | người đàn ông chơi bóng"
+},
+{
+"value": "⛹️‍♀️",
+"name": "woman bouncing ball | người phụ nữ chơi bóng"
+},
+{
+"value": "🏋️",
+"name": "person lifting weights | người cử tạ"
+},
+{
+"value": "🏋️‍♂️",
+"name": "man lifting weights | người đàn ông cử tạ"
+},
+{
+"value": "🏋️‍♀️",
+"name": "woman lifting weights | người phụ nữ cử tạ"
+},
+{
+"value": "🚴",
+"name": "person biking | người đi xe đạp"
+},
+{
+"value": "🚴‍♂️",
+"name": "man biking | người đàn ông đi xe đạp"
+},
+{
+"value": "🚴‍♀️",
+"name": "woman biking | người phụ nữ đi xe đạp"
+},
+{
+"value": "🚵",
+"name": "person mountain biking | người đi xe đạp leo núi"
+},
+{
+"value": "🚵‍♂️",
+"name": "man mountain biking | người đàn ông đi xe đạp leo núi"
+},
+{
+"value": "🚵‍♀️",
+"name": "woman mountain biking | người phụ nữ đi xe đạp leo núi"
+},
+{
+"value": "🤸",
+"name": "person cartwheeling | người nhào lộn"
+},
+{
+"value": "🤸‍♂️",
+"name": "man cartwheeling | người đàn ông nhào lộn"
+},
+{
+"value": "🤸‍♀️",
+"name": "woman cartwheeling | người phụ nữ nhào lộn"
+},
+{
+"value": "🤼",
+"name": "people wrestling | người chơi vật"
+},
+{
+"value": "🤼‍♂️",
+"name": "men wrestling | những người đàn ông chơi vật"
+},
+{
+"value": "🤼‍♀️",
+"name": "women wrestling | những người phụ nữ chơi vật"
+},
+{
+"value": "🤽",
+"name": "person playing water polo | người chơi bóng nước"
+},
+{
+"value": "🤽‍♂️",
+"name": "man playing water polo | người đàn ông chơi bóng nước"
+},
+{
+"value": "🤽‍♀️",
+"name": "woman playing water polo | người phụ nữ chơi bóng nước"
+},
+{
+"value": "🤾",
+"name": "person playing handball | người chơi bóng ném"
+},
+{
+"value": "🤾‍♂️",
+"name": "man playing handball | người đàn ông chơi bóng ném"
+},
+{
+"value": "🤾‍♀️",
+"name": "woman playing handball | người phụ nữ chơi bóng ném"
+},
+{
+"value": "🤹",
+"name": "person juggling | người tung hứng"
+},
+{
+"value": "🤹‍♂️",
+"name": "man juggling | người đàn ông tung hứng"
+},
+{
+"value": "🤹‍♀️",
+"name": "woman juggling | người phụ nữ tung hứng"
+},
+{
+"value": "🧘",
+"name": "person in lotus position | người ngồi kiết già"
+},
+{
+"value": "🧘‍♂️",
+"name": "man in lotus position | người đàn ông ngồi kiết già"
+},
+{
+"value": "🧘‍♀️",
+"name": "woman in lotus position | người phụ nữ ngồi kiết già"
+},
+{
+"value": "🛀",
+"name": "person taking bath | người đang tắm bồn"
+},
+{
+"value": "🛌",
+"name": "person in bed | người trên giường"
+},
+{
+"value": "🧑‍🤝‍🧑",
+"name": "people holding hands | hai người nắm tay"
+},
+{
+"value": "👭",
+"name": "women holding hands | hai người phụ nữ nắm tay"
+},
+{
+"value": "👫",
+"name": "woman and man holding hands | người đàn ông và phụ nữ nắm tay"
+},
+{
+"value": "👬",
+"name": "men holding hands | hai người đàn ông nắm tay"
+},
+{
+"value": "💏",
+"name": "kiss | nụ hôn"
+},
+{
+"value": "👩‍❤️‍💋‍👨",
+"name": "kiss: woman, man | nụ hôn: phụ nữ, đàn ông"
+},
+{
+"value": "👨‍❤️‍💋‍👨",
+"name": "kiss: man, man | nụ hôn: đàn ông, đàn ông"
+},
+{
+"value": "👩‍❤️‍💋‍👩",
+"name": "kiss: woman, woman | nụ hôn: phụ nữ, phụ nữ"
+},
+{
+"value": "💑",
+"name": "couple with heart | cặp đôi với trái tim"
+},
+{
+"value": "👩‍❤️‍👨",
+"name": "couple with heart: woman, man | cặp đôi với trái tim: phụ nữ, đàn ông"
+},
+{
+"value": "👨‍❤️‍👨",
+"name": "couple with heart: man, man | cặp đôi với trái tim: đàn ông, đàn ông"
+},
+{
+"value": "👩‍❤️‍👩",
+"name": "couple with heart: woman, woman | cặp đôi với trái tim: phụ nữ, phụ nữ"
+},
+{
+"value": "👨‍👩‍👦",
+"name": "family: man, woman, boy | gia đình: đàn ông, phụ nữ, con trai"
+},
+{
+"value": "👨‍👩‍👧",
+"name": "family: man, woman, girl | gia đình: đàn ông, phụ nữ, con gái"
+},
+{
+"value": "👨‍👩‍👧‍👦",
+"name": "family: man, woman, girl, boy | gia đình: đàn ông, phụ nữ, con gái, con trai"
+},
+{
+"value": "👨‍👩‍👦‍👦",
+"name": "family: man, woman, boy, boy | gia đình: đàn ông, phụ nữ, con trai, con trai"
+},
+{
+"value": "👨‍👩‍👧‍👧",
+"name": "family: man, woman, girl, girl | gia đình: đàn ông, phụ nữ, con gái, con gái"
+},
+{
+"value": "👨‍👨‍👦",
+"name": "family: man, man, boy | gia đình: đàn ông, đàn ông, con trai"
+},
+{
+"value": "👨‍👨‍👧",
+"name": "family: man, man, girl | gia đình: đàn ông, đàn ông, con gái"
+},
+{
+"value": "👨‍👨‍👧‍👦",
+"name": "family: man, man, girl, boy | gia đình: đàn ông, đàn ông, con gái, con trai"
+},
+{
+"value": "👨‍👨‍👦‍👦",
+"name": "family: man, man, boy, boy | gia đình: đàn ông, đàn ông, con trai, con trai"
+},
+{
+"value": "👨‍👨‍👧‍👧",
+"name": "family: man, man, girl, girl | gia đình: đàn ông, đàn ông, con gái, con gái"
+},
+{
+"value": "👩‍👩‍👦",
+"name": "family: woman, woman, boy | gia đình: phụ nữ, phụ nữ, con trai"
+},
+{
+"value": "👩‍👩‍👧",
+"name": "family: woman, woman, girl | gia đình: phụ nữ, phụ nữ, con gái"
+},
+{
+"value": "👩‍👩‍👧‍👦",
+"name": "family: woman, woman, girl, boy | gia đình: phụ nữ, phụ nữ, con gái, con trai"
+},
+{
+"value": "👩‍👩‍👦‍👦",
+"name": "family: woman, woman, boy, boy | gia đình: phụ nữ, phụ nữ, con trai, con trai"
+},
+{
+"value": "👩‍👩‍👧‍👧",
+"name": "family: woman, woman, girl, girl | gia đình: phụ nữ, phụ nữ, con gái, con gái"
+},
+{
+"value": "👨‍👦",
+"name": "family: man, boy | gia đình: đàn ông, con trai"
+},
+{
+"value": "👨‍👦‍👦",
+"name": "family: man, boy, boy | gia đình: đàn ông, con trai, con trai"
+},
+{
+"value": "👨‍👧",
+"name": "family: man, girl | gia đình: đàn ông, con gái"
+},
+{
+"value": "👨‍👧‍👦",
+"name": "family: man, girl, boy | gia đình: đàn ông, con gái, con trai"
+},
+{
+"value": "👨‍👧‍👧",
+"name": "family: man, girl, girl | gia đình: đàn ông, con gái, con gái"
+},
+{
+"value": "👩‍👦",
+"name": "family: woman, boy | gia đình: phụ nữ, con trai"
+},
+{
+"value": "👩‍👦‍👦",
+"name": "family: woman, boy, boy | gia đình: phụ nữ, con trai, con trai"
+},
+{
+"value": "👩‍👧",
+"name": "family: woman, girl | gia đình: phụ nữ, con gái"
+},
+{
+"value": "👩‍👧‍👦",
+"name": "family: woman, girl, boy | gia đình: phụ nữ, con gái, con trai"
+},
+{
+"value": "👩‍👧‍👧",
+"name": "family: woman, girl, girl | gia đình: phụ nữ, con gái, con gái"
+},
+{
+"value": "🗣️",
+"name": "speaking head | đầu người đang nói"
+},
+{
+"value": "👤",
+"name": "bust in silhouette | bóng tượng bán thân"
+},
+{
+"value": "👥",
+"name": "busts in silhouette | các bóng tượng bán thân"
+},
+{
+"value": "🫂",
+"name": "people hugging | hai người ôm nhau"
+},
+{
+"value": "👪",
+"name": "family | gia đình"
+},
+{
+"value": "🧑‍🧑‍🧒",
+"name": "family: adult, adult, child | gia đình: người lớn, người lớn, trẻ em"
+},
+{
+"value": "🧑‍🧑‍🧒‍🧒",
+"name": "family: adult, adult, child, child | gia đình: người lớn, người lớn, trẻ em, trẻ em"
+},
+{
+"value": "🧑‍🧒",
+"name": "family: adult, child | gia đình: người lớn, trẻ em"
+},
+{
+"value": "🧑‍🧒‍🧒",
+"name": "family: adult, child, child | gia đình: người lớn, trẻ em, trẻ em"
+},
+{
+"value": "👣",
+"name": "footprints | dấu chân"
+},
+{
+"value": "🐵",
+"name": "monkey face | mặt khỉ"
+},
+{
+"value": "🐒",
+"name": "monkey | khỉ"
+},
+{
+"value": "🦍",
+"name": "gorilla | khỉ đột"
+},
+{
+"value": "🦧",
+"name": "orangutan | đười ươi"
+},
+{
+"value": "🐶",
+"name": "dog face | mặt cún"
+},
+{
+"value": "🐕",
+"name": "dog | chó"
+},
+{
+"value": "🦮",
+"name": "guide dog | chó dẫn đường"
+},
+{
+"value": "🐕‍🦺",
+"name": "service dog | chó hỗ trợ"
+},
+{
+"value": "🐩",
+"name": "poodle | chó xù"
+},
+{
+"value": "🐺",
+"name": "wolf | chó sói"
+},
+{
+"value": "🦊",
+"name": "fox | cáo"
+},
+{
+"value": "🦝",
+"name": "raccoon | gấu trúc"
+},
+{
+"value": "🐱",
+"name": "cat face | mặt mèo"
+},
+{
+"value": "🐈",
+"name": "cat | mèo"
+},
+{
+"value": "🐈‍⬛",
+"name": "black cat | mèo đen"
+},
+{
+"value": "🦁",
+"name": "lion | sư tử"
+},
+{
+"value": "🐯",
+"name": "tiger face | mặt hổ"
+},
+{
+"value": "🐅",
+"name": "tiger | hổ"
+},
+{
+"value": "🐆",
+"name": "leopard | báo hoa mai"
+},
+{
+"value": "🐴",
+"name": "horse face | mặt ngựa"
+},
+{
+"value": "🫎",
+"name": "moose | nai sừng tấm Bắc Mỹ"
+},
+{
+"value": "🫏",
+"name": "donkey | con lừa"
+},
+{
+"value": "🐎",
+"name": "horse | ngựa"
+},
+{
+"value": "🦄",
+"name": "unicorn | kỳ lân"
+},
+{
+"value": "🦓",
+"name": "zebra | ngựa vằn"
+},
+{
+"value": "🦌",
+"name": "deer | hươu"
+},
+{
+"value": "🦬",
+"name": "bison | bò rừng"
+},
+{
+"value": "🐮",
+"name": "cow face | mặt bò"
+},
+{
+"value": "🐂",
+"name": "ox | bò đực"
+},
+{
+"value": "🐃",
+"name": "water buffalo | trâu nước"
+},
+{
+"value": "🐄",
+"name": "cow | bò cái"
+},
+{
+"value": "🐷",
+"name": "pig face | mặt lợn"
+},
+{
+"value": "🐖",
+"name": "pig | lợn"
+},
+{
+"value": "🐗",
+"name": "boar | lợn rừng"
+},
+{
+"value": "🐽",
+"name": "pig nose | mũi lợn"
+},
+{
+"value": "🐏",
+"name": "ram | cừu đực"
+},
+{
+"value": "🐑",
+"name": "ewe | cừu cái"
+},
+{
+"value": "🐐",
+"name": "goat | dê"
+},
+{
+"value": "🐪",
+"name": "camel | lạc đà"
+},
+{
+"value": "🐫",
+"name": "two-hump camel | lạc đà hai bướu"
+},
+{
+"value": "🦙",
+"name": "llama | lạc đà không bướu"
+},
+{
+"value": "🦒",
+"name": "giraffe | hươu cao cổ"
+},
+{
+"value": "🐘",
+"name": "elephant | voi"
+},
+{
+"value": "🦣",
+"name": "mammoth | voi ma mút"
+},
+{
+"value": "🦏",
+"name": "rhinoceros | tê giác"
+},
+{
+"value": "🦛",
+"name": "hippopotamus | hà mã"
+},
+{
+"value": "🐭",
+"name": "mouse face | mặt chuột"
+},
+{
+"value": "🐁",
+"name": "mouse | chuột"
+},
+{
+"value": "🐀",
+"name": "rat | chuột cống"
+},
+{
+"value": "🐹",
+"name": "hamster | mặt hamster"
+},
+{
+"value": "🐰",
+"name": "rabbit face | mặt thỏ"
+},
+{
+"value": "🐇",
+"name": "rabbit | thỏ"
+},
+{
+"value": "🐿️",
+"name": "chipmunk | sóc chuột"
+},
+{
+"value": "🦫",
+"name": "beaver | hải ly"
+},
+{
+"value": "🦔",
+"name": "hedgehog | nhím"
+},
+{
+"value": "🦇",
+"name": "bat | dơi"
+},
+{
+"value": "🐻",
+"name": "bear | gấu"
+},
+{
+"value": "🐻‍❄️",
+"name": "polar bear | Gấu trắng Bắc Cực"
+},
+{
+"value": "🐨",
+"name": "koala | gấu túi"
+},
+{
+"value": "🐼",
+"name": "panda | mặt gấu trúc"
+},
+{
+"value": "🦥",
+"name": "sloth | con lười"
+},
+{
+"value": "🦦",
+"name": "otter | rái cá"
+},
+{
+"value": "🦨",
+"name": "skunk | chồn hôi Mỹ"
+},
+{
+"value": "🦘",
+"name": "kangaroo | chuột túi"
+},
+{
+"value": "🦡",
+"name": "badger | con lửng"
+},
+{
+"value": "🐾",
+"name": "paw prints | dấu chân móng vuốt"
+},
+{
+"value": "🦃",
+"name": "turkey | gà tây"
+},
+{
+"value": "🐔",
+"name": "chicken | gà"
+},
+{
+"value": "🐓",
+"name": "rooster | gà trống"
+},
+{
+"value": "🐣",
+"name": "hatching chick | gà mới nở"
+},
+{
+"value": "🐤",
+"name": "baby chick | gà con"
+},
+{
+"value": "🐥",
+"name": "front-facing baby chick | mặt trước gà con"
+},
+{
+"value": "🐦",
+"name": "bird | chim"
+},
+{
+"value": "🐧",
+"name": "penguin | chim cánh cụt"
+},
+{
+"value": "🕊️",
+"name": "dove | bồ câu"
+},
+{
+"value": "🦅",
+"name": "eagle | đại bàng"
+},
+{
+"value": "🦆",
+"name": "duck | vịt"
+},
+{
+"value": "🦢",
+"name": "swan | thiên nga"
+},
+{
+"value": "🦉",
+"name": "owl | cú"
+},
+{
+"value": "🦤",
+"name": "dodo | chim cưu"
+},
+{
+"value": "🪶",
+"name": "feather | lông chim"
+},
+{
+"value": "🦩",
+"name": "flamingo | hồng hạc"
+},
+{
+"value": "🦚",
+"name": "peacock | con công"
+},
+{
+"value": "🦜",
+"name": "parrot | con vẹt"
+},
+{
+"value": "🪽",
+"name": "wing | cánh"
+},
+{
+"value": "🐦‍⬛",
+"name": "black bird | chim hoét đen"
+},
+{
+"value": "🪿",
+"name": "goose | con ngỗng"
+},
+{
+"value": "🐦‍🔥",
+"name": "phoenix | phượng hoàng"
+},
+{
+"value": "🐸",
+"name": "frog | ếch"
+},
+{
+"value": "🐊",
+"name": "crocodile | cá sấu"
+},
+{
+"value": "🐢",
+"name": "turtle | rùa"
+},
+{
+"value": "🦎",
+"name": "lizard | thằn lằn"
+},
+{
+"value": "🐍",
+"name": "snake | rắn"
+},
+{
+"value": "🐲",
+"name": "dragon face | mặt rồng"
+},
+{
+"value": "🐉",
+"name": "dragon | rồng"
+},
+{
+"value": "🦕",
+"name": "sauropod | khủng long chân thằn lằn"
+},
+{
+"value": "🦖",
+"name": "T-Rex | khủng long bạo chúa"
+},
+{
+"value": "🐳",
+"name": "spouting whale | cá voi đang phun nước"
+},
+{
+"value": "🐋",
+"name": "whale | cá voi"
+},
+{
+"value": "🐬",
+"name": "dolphin | cá heo"
+},
+{
+"value": "🦭",
+"name": "seal | chó biển"
+},
+{
+"value": "🐟",
+"name": "fish | cá"
+},
+{
+"value": "🐠",
+"name": "tropical fish | cá nhiệt đới"
+},
+{
+"value": "🐡",
+"name": "blowfish | cá nóc"
+},
+{
+"value": "🦈",
+"name": "shark | cá mập"
+},
+{
+"value": "🐙",
+"name": "octopus | bạch tuộc"
+},
+{
+"value": "🐚",
+"name": "spiral shell | vỏ xoắn ốc"
+},
+{
+"value": "🪸",
+"name": "coral | san hô"
+},
+{
+"value": "🪼",
+"name": "jellyfish | sứa"
+},
+{
+"value": "🦀",
+"name": "crab | cua"
+},
+{
+"value": "🦞",
+"name": "lobster | tôm hùm"
+},
+{
+"value": "🦐",
+"name": "shrimp | tôm"
+},
+{
+"value": "🦑",
+"name": "squid | mực ống"
+},
+{
+"value": "🦪",
+"name": "oyster | hàu"
+},
+{
+"value": "🐌",
+"name": "snail | ốc sên"
+},
+{
+"value": "🦋",
+"name": "butterfly | bướm"
+},
+{
+"value": "🐛",
+"name": "bug | con bọ"
+},
+{
+"value": "🐜",
+"name": "ant | kiến"
+},
+{
+"value": "🐝",
+"name": "honeybee | ong mật"
+},
+{
+"value": "🪲",
+"name": "beetle | bọ cánh cứng"
+},
+{
+"value": "🐞",
+"name": "lady beetle | bọ rùa"
+},
+{
+"value": "🦗",
+"name": "cricket | dế"
+},
+{
+"value": "🪳",
+"name": "cockroach | con gián"
+},
+{
+"value": "🕷️",
+"name": "spider | nhện"
+},
+{
+"value": "🕸️",
+"name": "spider web | mạng nhện"
+},
+{
+"value": "🦂",
+"name": "scorpion | bọ cạp"
+},
+{
+"value": "🦟",
+"name": "mosquito | con muỗi"
+},
+{
+"value": "🪰",
+"name": "fly | con ruồi"
+},
+{
+"value": "🪱",
+"name": "worm | giun"
+},
+{
+"value": "🦠",
+"name": "microbe | vi trùng"
+},
+{
+"value": "💐",
+"name": "bouquet | bó hoa"
+},
+{
+"value": "🌸",
+"name": "cherry blossom | hoa anh đào"
+},
+{
+"value": "💮",
+"name": "white flower | hoa trắng"
+},
+{
+"value": "🪷",
+"name": "lotus | hoa sen"
+},
+{
+"value": "🏵️",
+"name": "rosette | nơ hoa hồng"
+},
+{
+"value": "🌹",
+"name": "rose | hoa hồng"
+},
+{
+"value": "🥀",
+"name": "wilted flower | hoa héo"
+},
+{
+"value": "🌺",
+"name": "hibiscus | hoa dâm bụt"
+},
+{
+"value": "🌻",
+"name": "sunflower | hoa hướng dương"
+},
+{
+"value": "🌼",
+"name": "blossom | hoa"
+},
+{
+"value": "🌷",
+"name": "tulip | hoa tulip"
+},
+{
+"value": "🪻",
+"name": "hyacinth | lục bình"
+},
+{
+"value": "🌱",
+"name": "seedling | cây non"
+},
+{
+"value": "🪴",
+"name": "potted plant | cây trồng trong chậu"
+},
+{
+"value": "🌲",
+"name": "evergreen tree | cây thường xanh"
+},
+{
+"value": "🌳",
+"name": "deciduous tree | cây rụng lá"
+},
+{
+"value": "🌴",
+"name": "palm tree | cây cọ"
+},
+{
+"value": "🌵",
+"name": "cactus | cây xương rồng"
+},
+{
+"value": "🌾",
+"name": "sheaf of rice | bó lúa"
+},
+{
+"value": "🌿",
+"name": "herb | thảo mộc"
+},
+{
+"value": "☘️",
+"name": "shamrock | cỏ ba lá"
+},
+{
+"value": "🍀",
+"name": "four leaf clover | cỏ bốn lá"
+},
+{
+"value": "🍁",
+"name": "maple leaf | lá phong"
+},
+{
+"value": "🍂",
+"name": "fallen leaf | lá rụng"
+},
+{
+"value": "🍃",
+"name": "leaf fluttering in wind | lá rung rinh trong gió"
+},
+{
+"value": "🪹",
+"name": "empty nest | tổ trống rỗng"
+},
+{
+"value": "🪺",
+"name": "nest with eggs | tổ có trứng"
+},
+{
+"value": "🍄",
+"name": "mushroom | nấm"
+},
+{
+"value": "🍇",
+"name": "grapes | chùm nho"
+},
+{
+"value": "🍈",
+"name": "melon | dưa"
+},
+{
+"value": "🍉",
+"name": "watermelon | dưa hấu"
+},
+{
+"value": "🍊",
+"name": "tangerine | quýt"
+},
+{
+"value": "🍋",
+"name": "lemon | chanh tây"
+},
+{
+"value": "🍋‍🟩",
+"name": "lime | chanh ta"
+},
+{
+"value": "🍌",
+"name": "banana | chuối"
+},
+{
+"value": "🍍",
+"name": "pineapple | dứa"
+},
+{
+"value": "🥭",
+"name": "mango | xoài"
+},
+{
+"value": "🍎",
+"name": "red apple | táo đỏ"
+},
+{
+"value": "🍏",
+"name": "green apple | táo xanh"
+},
+{
+"value": "🍐",
+"name": "pear | lê"
+},
+{
+"value": "🍑",
+"name": "peach | đào"
+},
+{
+"value": "🍒",
+"name": "cherries | anh đào"
+},
+{
+"value": "🍓",
+"name": "strawberry | dâu tây"
+},
+{
+"value": "🫐",
+"name": "blueberries | quả việt quất"
+},
+{
+"value": "🥝",
+"name": "kiwi fruit | quả kiwi"
+},
+{
+"value": "🍅",
+"name": "tomato | cà chua"
+},
+{
+"value": "🫒",
+"name": "olive | ôliu"
+},
+{
+"value": "🥥",
+"name": "coconut | dừa"
+},
+{
+"value": "🥑",
+"name": "avocado | quả bơ"
+},
+{
+"value": "🍆",
+"name": "eggplant | cà tím"
+},
+{
+"value": "🥔",
+"name": "potato | khoai tây"
+},
+{
+"value": "🥕",
+"name": "carrot | cà rốt"
+},
+{
+"value": "🌽",
+"name": "ear of corn | bắp ngô"
+},
+{
+"value": "🌶️",
+"name": "hot pepper | quả ớt"
+},
+{
+"value": "🫑",
+"name": "bell pepper | ớt chuông"
+},
+{
+"value": "🥒",
+"name": "cucumber | dưa chuột"
+},
+{
+"value": "🥬",
+"name": "leafy green | xanh lá"
+},
+{
+"value": "🥦",
+"name": "broccoli | xúp lơ xanh"
+},
+{
+"value": "🧄",
+"name": "garlic | tỏi"
+},
+{
+"value": "🧅",
+"name": "onion | hành"
+},
+{
+"value": "🥜",
+"name": "peanuts | đậu phộng"
+},
+{
+"value": "🫘",
+"name": "beans | hạt đậu"
+},
+{
+"value": "🌰",
+"name": "chestnut | hạt dẻ"
+},
+{
+"value": "🫚",
+"name": "ginger root | củ gừng"
+},
+{
+"value": "🫛",
+"name": "pea pod | đậu Hà Lan"
+},
+{
+"value": "🍄‍🟫",
+"name": "brown mushroom | nấm màu nâu"
+},
+{
+"value": "🍞",
+"name": "bread | bánh mì"
+},
+{
+"value": "🥐",
+"name": "croissant | bánh sừng bò"
+},
+{
+"value": "🥖",
+"name": "baguette bread | bánh mì que"
+},
+{
+"value": "🫓",
+"name": "flatbread | bánh mỳ cắt lát"
+},
+{
+"value": "🥨",
+"name": "pretzel | bánh quy xoắn"
+},
+{
+"value": "🥯",
+"name": "bagel | bánh mỳ vòng"
+},
+{
+"value": "🥞",
+"name": "pancakes | bánh kếp"
+},
+{
+"value": "🧇",
+"name": "waffle | bánh quế"
+},
+{
+"value": "🧀",
+"name": "cheese wedge | miếng pho mát"
+},
+{
+"value": "🍖",
+"name": "meat on bone | thịt bám xương"
+},
+{
+"value": "🍗",
+"name": "poultry leg | đùi gia cầm"
+},
+{
+"value": "🥩",
+"name": "cut of meat | tảng thịt"
+},
+{
+"value": "🥓",
+"name": "bacon | thịt xông khói"
+},
+{
+"value": "🍔",
+"name": "hamburger | bánh hamburger"
+},
+{
+"value": "🍟",
+"name": "french fries | khoai tây chiên"
+},
+{
+"value": "🍕",
+"name": "pizza | bánh pizza"
+},
+{
+"value": "🌭",
+"name": "hot dog | bánh mì xúc xích"
+},
+{
+"value": "🥪",
+"name": "sandwich | bánh mỳ kẹp"
+},
+{
+"value": "🌮",
+"name": "taco | bánh taco"
+},
+{
+"value": "🌯",
+"name": "burrito | bánh burrito"
+},
+{
+"value": "🫔",
+"name": "tamale | bánh tamale"
+},
+{
+"value": "🥙",
+"name": "stuffed flatbread | bánh mì kẹp thịt"
+},
+{
+"value": "🧆",
+"name": "falafel | bánh rán nhân gà"
+},
+{
+"value": "🥚",
+"name": "egg | trứng"
+},
+{
+"value": "🍳",
+"name": "cooking | nấu ăn"
+},
+{
+"value": "🥘",
+"name": "shallow pan of food | chảo thức ăn nông"
+},
+{
+"value": "🍲",
+"name": "pot of food | nồi thức ăn"
+},
+{
+"value": "🫕",
+"name": "fondue | lẩu pho mai"
+},
+{
+"value": "🥣",
+"name": "bowl with spoon | bát và thìa"
+},
+{
+"value": "🥗",
+"name": "green salad | salad rau xanh"
+},
+{
+"value": "🍿",
+"name": "popcorn | bỏng ngô"
+},
+{
+"value": "🧈",
+"name": "butter | bơ"
+},
+{
+"value": "🧂",
+"name": "salt | muối"
+},
+{
+"value": "🥫",
+"name": "canned food | thực phẩm đóng hộp"
+},
+{
+"value": "🍱",
+"name": "bento box | hộp cơm bento"
+},
+{
+"value": "🍘",
+"name": "rice cracker | bánh gạo"
+},
+{
+"value": "🍙",
+"name": "rice ball | cơm nắm"
+},
+{
+"value": "🍚",
+"name": "cooked rice | cơm"
+},
+{
+"value": "🍛",
+"name": "curry rice | cơm cà ri"
+},
+{
+"value": "🍜",
+"name": "steaming bowl | bát mì"
+},
+{
+"value": "🍝",
+"name": "spaghetti | spaghetti"
+},
+{
+"value": "🍠",
+"name": "roasted sweet potato | khoai lang nướng"
+},
+{
+"value": "🍢",
+"name": "oden | món oden"
+},
+{
+"value": "🍣",
+"name": "sushi | sushi"
+},
+{
+"value": "🍤",
+"name": "fried shrimp | tôm chiên"
+},
+{
+"value": "🍥",
+"name": "fish cake with swirl | bánh cá có hình xoắn"
+},
+{
+"value": "🥮",
+"name": "moon cake | bánh trung thu"
+},
+{
+"value": "🍡",
+"name": "dango | bánh trôi Nhật Bản"
+},
+{
+"value": "🥟",
+"name": "dumpling | bánh bao"
+},
+{
+"value": "🥠",
+"name": "fortune cookie | bánh quy may mắn"
+},
+{
+"value": "🥡",
+"name": "takeout box | hộp đựng đồ ăn mang đi"
+},
+{
+"value": "🍦",
+"name": "soft ice cream | kem mềm"
+},
+{
+"value": "🍧",
+"name": "shaved ice | đá bào"
+},
+{
+"value": "🍨",
+"name": "ice cream | kem"
+},
+{
+"value": "🍩",
+"name": "doughnut | bánh rán vòng"
+},
+{
+"value": "🍪",
+"name": "cookie | bánh quy"
+},
+{
+"value": "🎂",
+"name": "birthday cake | bánh sinh nhật"
+},
+{
+"value": "🍰",
+"name": "shortcake | bánh ngọt"
+},
+{
+"value": "🧁",
+"name": "cupcake | bánh nướng nhỏ"
+},
+{
+"value": "🥧",
+"name": "pie | bánh nướng"
+},
+{
+"value": "🍫",
+"name": "chocolate bar | thanh sô cô la"
+},
+{
+"value": "🍬",
+"name": "candy | kẹo"
+},
+{
+"value": "🍭",
+"name": "lollipop | kẹo mút"
+},
+{
+"value": "🍮",
+"name": "custard | bánh trứng"
+},
+{
+"value": "🍯",
+"name": "honey pot | hũ mật ong"
+},
+{
+"value": "🍼",
+"name": "baby bottle | bình sữa trẻ em"
+},
+{
+"value": "🥛",
+"name": "glass of milk | cốc sữa"
+},
+{
+"value": "☕",
+"name": "hot beverage | đồ uống nóng"
+},
+{
+"value": "🫖",
+"name": "teapot | ấm trà"
+},
+{
+"value": "🍵",
+"name": "teacup without handle | tách trà không có quai"
+},
+{
+"value": "🍶",
+"name": "sake | rượu sake"
+},
+{
+"value": "🍾",
+"name": "bottle with popping cork | chai rượu với nút gỗ bật ra"
+},
+{
+"value": "🍷",
+"name": "wine glass | ly rượu vang"
+},
+{
+"value": "🍸",
+"name": "cocktail glass | ly cocktail"
+},
+{
+"value": "🍹",
+"name": "tropical drink | đồ uống nhiệt đới"
+},
+{
+"value": "🍺",
+"name": "beer mug | cốc bia"
+},
+{
+"value": "🍻",
+"name": "clinking beer mugs | chạm cốc bia"
+},
+{
+"value": "🥂",
+"name": "clinking glasses | chạm cốc"
+},
+{
+"value": "🥃",
+"name": "tumbler glass | ly đáy phẳng"
+},
+{
+"value": "🫗",
+"name": "pouring liquid | đổ chất lỏng"
+},
+{
+"value": "🥤",
+"name": "cup with straw | cốc và ống hút"
+},
+{
+"value": "🧋",
+"name": "bubble tea | trà sữa trân châu"
+},
+{
+"value": "🧃",
+"name": "beverage box | hộp đồ uống"
+},
+{
+"value": "🧉",
+"name": "mate | trà nhựa ruồi"
+},
+{
+"value": "🧊",
+"name": "ice | viên đá"
+},
+{
+"value": "🥢",
+"name": "chopsticks | đũa"
+},
+{
+"value": "🍽️",
+"name": "fork and knife with plate | dĩa và dao với đĩa"
+},
+{
+"value": "🍴",
+"name": "fork and knife | dĩa và dao"
+},
+{
+"value": "🥄",
+"name": "spoon | thìa"
+},
+{
+"value": "🔪",
+"name": "kitchen knife | dao làm bếp"
+},
+{
+"value": "🫙",
+"name": "jar | bình đựng"
+},
+{
+"value": "🏺",
+"name": "amphora | vò hai quai"
+},
+{
+"value": "🌍",
+"name": "globe showing Europe-Africa | địa cầu thể hiện Châu Âu-Châu Phi"
+},
+{
+"value": "🌎",
+"name": "globe showing Americas | địa cầu thể hiện Châu Mỹ"
+},
+{
+"value": "🌏",
+"name": "globe showing Asia-Australia | địa cầu thể hiện Châu Á-Châu Úc"
+},
+{
+"value": "🌐",
+"name": "globe with meridians | địa cầu có đường kinh tuyến"
+},
+{
+"value": "🗺️",
+"name": "world map | bản đồ thế giới"
+},
+{
+"value": "🗾",
+"name": "map of Japan | bản đồ Nhật Bản"
+},
+{
+"value": "🧭",
+"name": "compass | la bàn"
+},
+{
+"value": "🏔️",
+"name": "snow-capped mountain | đỉnh núi phủ tuyết"
+},
+{
+"value": "⛰️",
+"name": "mountain | núi"
+},
+{
+"value": "🌋",
+"name": "volcano | núi lửa"
+},
+{
+"value": "🗻",
+"name": "mount fuji | núi Phú Sĩ"
+},
+{
+"value": "🏕️",
+"name": "camping | cắm trại"
+},
+{
+"value": "🏖️",
+"name": "beach with umbrella | bãi biển với chiếc ô"
+},
+{
+"value": "🏜️",
+"name": "desert | sa mạc"
+},
+{
+"value": "🏝️",
+"name": "desert island | đảo hoang"
+},
+{
+"value": "🏞️",
+"name": "national park | công viên quốc gia"
+},
+{
+"value": "🏟️",
+"name": "stadium | sân vận động"
+},
+{
+"value": "🏛️",
+"name": "classical building | tòa nhà cổ điển"
+},
+{
+"value": "🏗️",
+"name": "building construction | công trường xây dựng"
+},
+{
+"value": "🧱",
+"name": "brick | gạch"
+},
+{
+"value": "🪨",
+"name": "rock | đá"
+},
+{
+"value": "🪵",
+"name": "wood | gỗ"
+},
+{
+"value": "🛖",
+"name": "hut | túp lều"
+},
+{
+"value": "🏘️",
+"name": "houses | những ngôi nhà"
+},
+{
+"value": "🏚️",
+"name": "derelict house | ngôi nhà bỏ hoang"
+},
+{
+"value": "🏠",
+"name": "house | ngôi nhà"
+},
+{
+"value": "🏡",
+"name": "house with garden | nhà có vườn"
+},
+{
+"value": "🏢",
+"name": "office building | tòa nhà văn phòng"
+},
+{
+"value": "🏣",
+"name": "Japanese post office | bưu điện Nhật Bản"
+},
+{
+"value": "🏤",
+"name": "post office | bưu điện"
+},
+{
+"value": "🏥",
+"name": "hospital | bệnh viện"
+},
+{
+"value": "🏦",
+"name": "bank | ngân hàng"
+},
+{
+"value": "🏨",
+"name": "hotel | khách sạn"
+},
+{
+"value": "🏩",
+"name": "love hotel | khách sạn tình yêu"
+},
+{
+"value": "🏪",
+"name": "convenience store | cửa hàng tiện lợi"
+},
+{
+"value": "🏫",
+"name": "school | trường học"
+},
+{
+"value": "🏬",
+"name": "department store | cửa hàng bách hóa"
+},
+{
+"value": "🏭",
+"name": "factory | nhà máy"
+},
+{
+"value": "🏯",
+"name": "Japanese castle | lâu đài Nhật Bản"
+},
+{
+"value": "🏰",
+"name": "castle | lâu đài"
+},
+{
+"value": "💒",
+"name": "wedding | đám cưới"
+},
+{
+"value": "🗼",
+"name": "Tokyo tower | tháp Tokyo"
+},
+{
+"value": "🗽",
+"name": "Statue of Liberty | Tượng Nữ thần Tự do"
+},
+{
+"value": "⛪",
+"name": "church | nhà thờ"
+},
+{
+"value": "🕌",
+"name": "mosque | nhà thờ hồi giáo"
+},
+{
+"value": "🛕",
+"name": "hindu temple | đền hindu"
+},
+{
+"value": "🕍",
+"name": "synagogue | giáo đường Do thái"
+},
+{
+"value": "⛩️",
+"name": "shinto shrine | đền thờ Nhật Bản"
+},
+{
+"value": "🕋",
+"name": "kaaba | kaaba"
+},
+{
+"value": "⛲",
+"name": "fountain | đài phun nước"
+},
+{
+"value": "⛺",
+"name": "tent | lều"
+},
+{
+"value": "🌁",
+"name": "foggy | có sương"
+},
+{
+"value": "🌃",
+"name": "night with stars | đêm có sao"
+},
+{
+"value": "🏙️",
+"name": "cityscape | khung cảnh thành phố"
+},
+{
+"value": "🌄",
+"name": "sunrise over mountains | bình minh trên núi"
+},
+{
+"value": "🌅",
+"name": "sunrise | bình minh"
+},
+{
+"value": "🌆",
+"name": "cityscape at dusk | khung cảnh thành phố lúc chạng vạng"
+},
+{
+"value": "🌇",
+"name": "sunset | hoàng hôn"
+},
+{
+"value": "🌉",
+"name": "bridge at night | cây cầu về đêm"
+},
+{
+"value": "♨️",
+"name": "hot springs | suối nước nóng"
+},
+{
+"value": "🎠",
+"name": "carousel horse | ngựa đu quay"
+},
+{
+"value": "🛝",
+"name": "playground slide | cầu trượt"
+},
+{
+"value": "🎡",
+"name": "ferris wheel | vòng đu quay"
+},
+{
+"value": "🎢",
+"name": "roller coaster | tàu lượn siêu tốc"
+},
+{
+"value": "💈",
+"name": "barber pole | biển hiệu của thợ cắt tóc"
+},
+{
+"value": "🎪",
+"name": "circus tent | lều rạp xiếc"
+},
+{
+"value": "🚂",
+"name": "locomotive | đầu máy xe lửa"
+},
+{
+"value": "🚃",
+"name": "railway car | toa tàu"
+},
+{
+"value": "🚄",
+"name": "high-speed train | tàu cao tốc"
+},
+{
+"value": "🚅",
+"name": "bullet train | tàu viên đạn"
+},
+{
+"value": "🚆",
+"name": "train | tàu hỏa"
+},
+{
+"value": "🚇",
+"name": "metro | tàu điện ngầm"
+},
+{
+"value": "🚈",
+"name": "light rail | tàu điện nhẹ"
+},
+{
+"value": "🚉",
+"name": "station | ga tàu"
+},
+{
+"value": "🚊",
+"name": "tram | xe điện"
+},
+{
+"value": "🚝",
+"name": "monorail | đường một ray"
+},
+{
+"value": "🚞",
+"name": "mountain railway | đường ray leo núi"
+},
+{
+"value": "🚋",
+"name": "tram car | tàu điện"
+},
+{
+"value": "🚌",
+"name": "bus | xe buýt"
+},
+{
+"value": "🚍",
+"name": "oncoming bus | xe buýt đang tới"
+},
+{
+"value": "🚎",
+"name": "trolleybus | ô tô điện"
+},
+{
+"value": "🚐",
+"name": "minibus | xe buýt nhỏ"
+},
+{
+"value": "🚑",
+"name": "ambulance | xe cứu thương"
+},
+{
+"value": "🚒",
+"name": "fire engine | xe cứu hỏa"
+},
+{
+"value": "🚓",
+"name": "police car | xe cảnh sát"
+},
+{
+"value": "🚔",
+"name": "oncoming police car | xe cảnh sát đang tới"
+},
+{
+"value": "🚕",
+"name": "taxi | taxi"
+},
+{
+"value": "🚖",
+"name": "oncoming taxi | taxi đang tới"
+},
+{
+"value": "🚗",
+"name": "automobile | ô tô"
+},
+{
+"value": "🚘",
+"name": "oncoming automobile | ô tô đang tới"
+},
+{
+"value": "🚙",
+"name": "sport utility vehicle | xe thể thao đa dụng"
+},
+{
+"value": "🛻",
+"name": "pickup truck | xe bán tải"
+},
+{
+"value": "🚚",
+"name": "delivery truck | xe tải giao hàng"
+},
+{
+"value": "🚛",
+"name": "articulated lorry | đầu kéo rơ-moóc"
+},
+{
+"value": "🚜",
+"name": "tractor | máy kéo"
+},
+{
+"value": "🏎️",
+"name": "racing car | xe đua"
+},
+{
+"value": "🏍️",
+"name": "motorcycle | xe máy"
+},
+{
+"value": "🛵",
+"name": "motor scooter | xe tay ga"
+},
+{
+"value": "🦽",
+"name": "manual wheelchair | xe lăn tay"
+},
+{
+"value": "🦼",
+"name": "motorized wheelchair | xe lăn tự động"
+},
+{
+"value": "🛺",
+"name": "auto rickshaw | xe lam"
+},
+{
+"value": "🚲",
+"name": "bicycle | xe đạp"
+},
+{
+"value": "🛴",
+"name": "kick scooter | xe hẩy"
+},
+{
+"value": "🛹",
+"name": "skateboard | ván trượt"
+},
+{
+"value": "🛼",
+"name": "roller skate | giày trượt patin"
+},
+{
+"value": "🚏",
+"name": "bus stop | điểm dừng xe buýt"
+},
+{
+"value": "🛣️",
+"name": "motorway | đường cao tốc"
+},
+{
+"value": "🛤️",
+"name": "railway track | đường ray"
+},
+{
+"value": "🛢️",
+"name": "oil drum | thùng dầu"
+},
+{
+"value": "⛽",
+"name": "fuel pump | bơm nhiên liệu"
+},
+{
+"value": "🛞",
+"name": "wheel | bánh xe"
+},
+{
+"value": "🚨",
+"name": "police car light | đèn xe cảnh sát"
+},
+{
+"value": "🚥",
+"name": "horizontal traffic light | đèn giao thông ngang"
+},
+{
+"value": "🚦",
+"name": "vertical traffic light | đèn giao thông dọc"
+},
+{
+"value": "🛑",
+"name": "stop sign | ký hiệu dừng"
+},
+{
+"value": "🚧",
+"name": "construction | công trường"
+},
+{
+"value": "⚓",
+"name": "anchor | mỏ neo"
+},
+{
+"value": "🛟",
+"name": "ring buoy | phao cứu sinh"
+},
+{
+"value": "⛵",
+"name": "sailboat | thuyền buồm"
+},
+{
+"value": "🛶",
+"name": "canoe | xuồng"
+},
+{
+"value": "🚤",
+"name": "speedboat | xuồng cao tốc"
+},
+{
+"value": "🛳️",
+"name": "passenger ship | tàu chở khách"
+},
+{
+"value": "⛴️",
+"name": "ferry | phà"
+},
+{
+"value": "🛥️",
+"name": "motor boat | thuyền máy"
+},
+{
+"value": "🚢",
+"name": "ship | tàu thủy"
+},
+{
+"value": "✈️",
+"name": "airplane | máy bay"
+},
+{
+"value": "🛩️",
+"name": "small airplane | máy bay nhỏ"
+},
+{
+"value": "🛫",
+"name": "airplane departure | máy bay khởi hành"
+},
+{
+"value": "🛬",
+"name": "airplane arrival | máy bay đến nơi"
+},
+{
+"value": "🪂",
+"name": "parachute | dù"
+},
+{
+"value": "💺",
+"name": "seat | cái ghế"
+},
+{
+"value": "🚁",
+"name": "helicopter | máy bay trực thăng"
+},
+{
+"value": "🚟",
+"name": "suspension railway | đường sắt trên cao"
+},
+{
+"value": "🚠",
+"name": "mountain cableway | cáp treo trên núi"
+},
+{
+"value": "🚡",
+"name": "aerial tramway | cáp treo"
+},
+{
+"value": "🛰️",
+"name": "satellite | vệ tinh"
+},
+{
+"value": "🚀",
+"name": "rocket | tên lửa"
+},
+{
+"value": "🛸",
+"name": "flying saucer | đĩa bay"
+},
+{
+"value": "🛎️",
+"name": "bellhop bell | chuông gọi phục vụ"
+},
+{
+"value": "🧳",
+"name": "luggage | hành lý"
+},
+{
+"value": "⌛",
+"name": "hourglass done | đồng hồ cát đã chảy hết"
+},
+{
+"value": "⏳",
+"name": "hourglass not done | đồng hồ cát đang chảy"
+},
+{
+"value": "⌚",
+"name": "watch | đồng hồ đeo tay"
+},
+{
+"value": "⏰",
+"name": "alarm clock | đồng hồ báo thức"
+},
+{
+"value": "⏱️",
+"name": "stopwatch | đồng hồ bấm giờ"
+},
+{
+"value": "⏲️",
+"name": "timer clock | đồng hồ hẹn giờ"
+},
+{
+"value": "🕰️",
+"name": "mantelpiece clock | đồng hồ để bàn"
+},
+{
+"value": "🕛",
+"name": "twelve o’clock | mười hai giờ"
+},
+{
+"value": "🕧",
+"name": "twelve-thirty | mười hai giờ ba mươi phút"
+},
+{
+"value": "🕐",
+"name": "one o’clock | một giờ"
+},
+{
+"value": "🕜",
+"name": "one-thirty | một giờ ba mươi phút"
+},
+{
+"value": "🕑",
+"name": "two o’clock | hai giờ"
+},
+{
+"value": "🕝",
+"name": "two-thirty | hai giờ ba mươi phút"
+},
+{
+"value": "🕒",
+"name": "three o’clock | ba giờ"
+},
+{
+"value": "🕞",
+"name": "three-thirty | ba giờ ba mươi phút"
+},
+{
+"value": "🕓",
+"name": "four o’clock | bốn giờ"
+},
+{
+"value": "🕟",
+"name": "four-thirty | bốn giờ ba mươi phút"
+},
+{
+"value": "🕔",
+"name": "five o’clock | năm giờ"
+},
+{
+"value": "🕠",
+"name": "five-thirty | năm giờ ba mươi phút"
+},
+{
+"value": "🕕",
+"name": "six o’clock | sáu giờ"
+},
+{
+"value": "🕡",
+"name": "six-thirty | sáu giờ ba mươi phút"
+},
+{
+"value": "🕖",
+"name": "seven o’clock | bảy giờ"
+},
+{
+"value": "🕢",
+"name": "seven-thirty | bảy giờ ba mươi phút"
+},
+{
+"value": "🕗",
+"name": "eight o’clock | tám giờ"
+},
+{
+"value": "🕣",
+"name": "eight-thirty | tám giờ ba mươi phút"
+},
+{
+"value": "🕘",
+"name": "nine o’clock | chín giờ"
+},
+{
+"value": "🕤",
+"name": "nine-thirty | chín giờ ba mươi phút"
+},
+{
+"value": "🕙",
+"name": "ten o’clock | mười giờ"
+},
+{
+"value": "🕥",
+"name": "ten-thirty | mười giờ ba mươi phút"
+},
+{
+"value": "🕚",
+"name": "eleven o’clock | mười một giờ"
+},
+{
+"value": "🕦",
+"name": "eleven-thirty | mười một giờ ba mươi phút"
+},
+{
+"value": "🌑",
+"name": "new moon | trăng non"
+},
+{
+"value": "🌒",
+"name": "waxing crescent moon | trăng lưỡi liềm đầu tháng"
+},
+{
+"value": "🌓",
+"name": "first quarter moon | trăng thượng huyền"
+},
+{
+"value": "🌔",
+"name": "waxing gibbous moon | trăng khuyết"
+},
+{
+"value": "🌕",
+"name": "full moon | trăng tròn"
+},
+{
+"value": "🌖",
+"name": "waning gibbous moon | trăng khuyết cuối tháng"
+},
+{
+"value": "🌗",
+"name": "last quarter moon | trăng hạ huyền"
+},
+{
+"value": "🌘",
+"name": "waning crescent moon | trăng lưỡi liềm cuối tháng"
+},
+{
+"value": "🌙",
+"name": "crescent moon | trăng lưỡi liềm"
+},
+{
+"value": "🌚",
+"name": "new moon face | mặt trăng non"
+},
+{
+"value": "🌛",
+"name": "first quarter moon face | trăng thượng huyền hình mặt người"
+},
+{
+"value": "🌜",
+"name": "last quarter moon face | trăng hạ huyền hình mặt người"
+},
+{
+"value": "🌡️",
+"name": "thermometer | nhiệt kế"
+},
+{
+"value": "☀️",
+"name": "sun | mặt trời"
+},
+{
+"value": "🌝",
+"name": "full moon face | khuôn mặt trăng tròn"
+},
+{
+"value": "🌞",
+"name": "sun with face | mặt trời có hình mặt người"
+},
+{
+"value": "🪐",
+"name": "ringed planet | hành tinh có vành đai bao quanh"
+},
+{
+"value": "⭐",
+"name": "star | ngôi sao"
+},
+{
+"value": "🌟",
+"name": "glowing star | ngôi sao lấp lánh"
+},
+{
+"value": "🌠",
+"name": "shooting star | sao băng"
+},
+{
+"value": "🌌",
+"name": "milky way | dải ngân hà"
+},
+{
+"value": "☁️",
+"name": "cloud | đám mây"
+},
+{
+"value": "⛅",
+"name": "sun behind cloud | mặt trời sau đám mây"
+},
+{
+"value": "⛈️",
+"name": "cloud with lightning and rain | đám mây kèm chớp và mưa"
+},
+{
+"value": "🌤️",
+"name": "sun behind small cloud | mặt trời sau đám mây nhỏ"
+},
+{
+"value": "🌥️",
+"name": "sun behind large cloud | mặt trời sau đám mây lớn"
+},
+{
+"value": "🌦️",
+"name": "sun behind rain cloud | mặt trời sau đám mây mưa"
+},
+{
+"value": "🌧️",
+"name": "cloud with rain | mây và mưa"
+},
+{
+"value": "🌨️",
+"name": "cloud with snow | đám mây với tuyết"
+},
+{
+"value": "🌩️",
+"name": "cloud with lightning | đám mây với tia chớp"
+},
+{
+"value": "🌪️",
+"name": "tornado | lốc xoáy"
+},
+{
+"value": "🌫️",
+"name": "fog | sương mù"
+},
+{
+"value": "🌬️",
+"name": "wind face | khuôn mặt gió"
+},
+{
+"value": "🌀",
+"name": "cyclone | hình lốc xoáy"
+},
+{
+"value": "🌈",
+"name": "rainbow | cầu vồng"
+},
+{
+"value": "🌂",
+"name": "closed umbrella | ô đã đóng"
+},
+{
+"value": "☂️",
+"name": "umbrella | cái ô"
+},
+{
+"value": "☔",
+"name": "umbrella with rain drops | cái ô với những giọt nước mưa"
+},
+{
+"value": "⛱️",
+"name": "umbrella on ground | cái ô trên mặt đất"
+},
+{
+"value": "⚡",
+"name": "high voltage | điện cao thế"
+},
+{
+"value": "❄️",
+"name": "snowflake | bông tuyết"
+},
+{
+"value": "☃️",
+"name": "snowman | người tuyết"
+},
+{
+"value": "⛄",
+"name": "snowman without snow | người tuyết không có tuyết"
+},
+{
+"value": "☄️",
+"name": "comet | sao chổi"
+},
+{
+"value": "🔥",
+"name": "fire | lửa"
+},
+{
+"value": "💧",
+"name": "droplet | giọt nước"
+},
+{
+"value": "🌊",
+"name": "water wave | sóng nước"
+},
+{
+"value": "🎃",
+"name": "jack-o-lantern | đèn lồng bí ngô"
+},
+{
+"value": "🎄",
+"name": "Christmas tree | cây thông noel"
+},
+{
+"value": "🎆",
+"name": "fireworks | pháo hoa"
+},
+{
+"value": "🎇",
+"name": "sparkler | pháo bông"
+},
+{
+"value": "🧨",
+"name": "firecracker | pháo"
+},
+{
+"value": "✨",
+"name": "sparkles | ánh lấp lánh"
+},
+{
+"value": "🎈",
+"name": "balloon | bóng bay"
+},
+{
+"value": "🎉",
+"name": "party popper | pháo giấy buổi tiệc"
+},
+{
+"value": "🎊",
+"name": "confetti ball | bóng hoa giấy"
+},
+{
+"value": "🎋",
+"name": "tanabata tree | cây tanabata"
+},
+{
+"value": "🎍",
+"name": "pine decoration | trang trí cây thông"
+},
+{
+"value": "🎎",
+"name": "Japanese dolls | búp bê Nhật Bản"
+},
+{
+"value": "🎏",
+"name": "carp streamer | cờ cá chép"
+},
+{
+"value": "🎐",
+"name": "wind chime | chuông gió"
+},
+{
+"value": "🎑",
+"name": "moon viewing ceremony | lễ ngắm trăng"
+},
+{
+"value": "🧧",
+"name": "red envelope | bao lì xì"
+},
+{
+"value": "🎀",
+"name": "ribbon | ruy băng"
+},
+{
+"value": "🎁",
+"name": "wrapped gift | gói quà"
+},
+{
+"value": "🎗️",
+"name": "reminder ribbon | ruy băng nhắc nhở"
+},
+{
+"value": "🎟️",
+"name": "admission tickets | vé vào cửa"
+},
+{
+"value": "🎫",
+"name": "ticket | vé"
+},
+{
+"value": "🎖️",
+"name": "military medal | huân chương quân đội"
+},
+{
+"value": "🏆",
+"name": "trophy | cúp"
+},
+{
+"value": "🏅",
+"name": "sports medal | huy chương thể thao"
+},
+{
+"value": "🥇",
+"name": "1st place medal | huy chương vàng"
+},
+{
+"value": "🥈",
+"name": "2nd place medal | huy chương bạc"
+},
+{
+"value": "🥉",
+"name": "3rd place medal | huy chương đồng"
+},
+{
+"value": "⚽",
+"name": "soccer ball | bóng đá"
+},
+{
+"value": "⚾",
+"name": "baseball | bóng chày"
+},
+{
+"value": "🥎",
+"name": "softball | bóng mềm"
+},
+{
+"value": "🏀",
+"name": "basketball | bóng rổ"
+},
+{
+"value": "🏐",
+"name": "volleyball | bóng chuyền"
+},
+{
+"value": "🏈",
+"name": "american football | bóng bầu dục Mỹ"
+},
+{
+"value": "🏉",
+"name": "rugby football | bóng bầu dục"
+},
+{
+"value": "🎾",
+"name": "tennis | quần vợt"
+},
+{
+"value": "🥏",
+"name": "flying disc | đĩa bay trò chơi"
+},
+{
+"value": "🎳",
+"name": "bowling | bowling"
+},
+{
+"value": "🏏",
+"name": "cricket game | trò chơi cricket"
+},
+{
+"value": "🏑",
+"name": "field hockey | khúc côn cầu trên cỏ"
+},
+{
+"value": "🏒",
+"name": "ice hockey | khúc côn cầu trên băng"
+},
+{
+"value": "🥍",
+"name": "lacrosse | bóng vợt"
+},
+{
+"value": "🏓",
+"name": "ping pong | bóng bàn"
+},
+{
+"value": "🏸",
+"name": "badminton | cầu lông"
+},
+{
+"value": "🥊",
+"name": "boxing glove | găng tay quyền anh"
+},
+{
+"value": "🥋",
+"name": "martial arts uniform | đồng phục võ thuật"
+},
+{
+"value": "🥅",
+"name": "goal net | khung thành"
+},
+{
+"value": "⛳",
+"name": "flag in hole | cờ trong lỗ"
+},
+{
+"value": "⛸️",
+"name": "ice skate | giày trượt băng"
+},
+{
+"value": "🎣",
+"name": "fishing pole | cần câu cá"
+},
+{
+"value": "🤿",
+"name": "diving mask | mặt nạ lặn"
+},
+{
+"value": "🎽",
+"name": "running shirt | áo chạy bộ"
+},
+{
+"value": "🎿",
+"name": "skis | ván trượt tuyết"
+},
+{
+"value": "🛷",
+"name": "sled | xe trượt tuyết"
+},
+{
+"value": "🥌",
+"name": "curling stone | bi đá trên băng"
+},
+{
+"value": "🎯",
+"name": "bullseye | trúng đích"
+},
+{
+"value": "🪀",
+"name": "yo-yo | yo-yo"
+},
+{
+"value": "🪁",
+"name": "kite | diều"
+},
+{
+"value": "🔫",
+"name": "water pistol | súng nước"
+},
+{
+"value": "🎱",
+"name": "pool 8 ball | bi-a 8 bóng"
+},
+{
+"value": "🔮",
+"name": "crystal ball | quả cầu pha lê"
+},
+{
+"value": "🪄",
+"name": "magic wand | gậy thần"
+},
+{
+"value": "🎮",
+"name": "video game | trò chơi điện tử"
+},
+{
+"value": "🕹️",
+"name": "joystick | cần điều khiển"
+},
+{
+"value": "🎰",
+"name": "slot machine | máy giật xèng"
+},
+{
+"value": "🎲",
+"name": "game die | trò xúc xắc"
+},
+{
+"value": "🧩",
+"name": "puzzle piece | ghép hình"
+},
+{
+"value": "🧸",
+"name": "teddy bear | gấu bông"
+},
+{
+"value": "🪅",
+"name": "piñata | piñata"
+},
+{
+"value": "🪩",
+"name": "mirror ball | quả cầu gương"
+},
+{
+"value": "🪆",
+"name": "nesting dolls | búp bê matryoshka"
+},
+{
+"value": "♠️",
+"name": "spade suit | bộ bích"
+},
+{
+"value": "♥️",
+"name": "heart suit | bộ cơ"
+},
+{
+"value": "♦️",
+"name": "diamond suit | bộ rô"
+},
+{
+"value": "♣️",
+"name": "club suit | bộ nhép"
+},
+{
+"value": "♟️",
+"name": "chess pawn | quân tốt"
+},
+{
+"value": "🃏",
+"name": "joker | quân phăng teo"
+},
+{
+"value": "🀄",
+"name": "mahjong red dragon | mạt chược rồng đỏ"
+},
+{
+"value": "🎴",
+"name": "flower playing cards | quân bài hình hoa"
+},
+{
+"value": "🎭",
+"name": "performing arts | nghệ thuật biểu diễn"
+},
+{
+"value": "🖼️",
+"name": "framed picture | tranh trong khung"
+},
+{
+"value": "🎨",
+"name": "artist palette | bảng màu"
+},
+{
+"value": "🧵",
+"name": "thread | sợi chỉ"
+},
+{
+"value": "🪡",
+"name": "sewing needle | kim may"
+},
+{
+"value": "🧶",
+"name": "yarn | sợi"
+},
+{
+"value": "🪢",
+"name": "knot | nút thắt"
+},
+{
+"value": "👓",
+"name": "glasses | kính mắt"
+},
+{
+"value": "🕶️",
+"name": "sunglasses | kính râm"
+},
+{
+"value": "🥽",
+"name": "goggles | kính bảo hộ"
+},
+{
+"value": "🥼",
+"name": "lab coat | áo phòng thí nghiệm"
+},
+{
+"value": "🦺",
+"name": "safety vest | áo bảo hộ"
+},
+{
+"value": "👔",
+"name": "necktie | cà vạt"
+},
+{
+"value": "👕",
+"name": "t-shirt | áo phông"
+},
+{
+"value": "👖",
+"name": "jeans | quần bò"
+},
+{
+"value": "🧣",
+"name": "scarf | khăn quàng"
+},
+{
+"value": "🧤",
+"name": "gloves | găng tay"
+},
+{
+"value": "🧥",
+"name": "coat | áo khoác"
+},
+{
+"value": "🧦",
+"name": "socks | tất"
+},
+{
+"value": "👗",
+"name": "dress | váy"
+},
+{
+"value": "👘",
+"name": "kimono | kimono"
+},
+{
+"value": "🥻",
+"name": "sari | xari"
+},
+{
+"value": "🩱",
+"name": "one-piece swimsuit | áo tắm một mảnh"
+},
+{
+"value": "🩲",
+"name": "briefs | quần lót"
+},
+{
+"value": "🩳",
+"name": "shorts | quần soóc"
+},
+{
+"value": "👙",
+"name": "bikini | áo tắm hai mảnh"
+},
+{
+"value": "👚",
+"name": "woman’s clothes | quần áo nữ"
+},
+{
+"value": "🪭",
+"name": "folding hand fan | quạt giấy"
+},
+{
+"value": "👛",
+"name": "purse | ví"
+},
+{
+"value": "👜",
+"name": "handbag | túi xách"
+},
+{
+"value": "👝",
+"name": "clutch bag | túi cắp nách"
+},
+{
+"value": "🛍️",
+"name": "shopping bags | túi mua sắm"
+},
+{
+"value": "🎒",
+"name": "backpack | ba lô đi học"
+},
+{
+"value": "🩴",
+"name": "thong sandal | dép xỏ ngón"
+},
+{
+"value": "👞",
+"name": "man’s shoe | giày nam"
+},
+{
+"value": "👟",
+"name": "running shoe | giày chạy"
+},
+{
+"value": "🥾",
+"name": "hiking boot | giày leo núi"
+},
+{
+"value": "🥿",
+"name": "flat shoe | giày bệt"
+},
+{
+"value": "👠",
+"name": "high-heeled shoe | giày cao gót"
+},
+{
+"value": "👡",
+"name": "woman’s sandal | xăng đan nữ"
+},
+{
+"value": "🩰",
+"name": "ballet shoes | giày múa balê"
+},
+{
+"value": "👢",
+"name": "woman’s boot | giày bốt nữ"
+},
+{
+"value": "🪮",
+"name": "hair pick | lược Afro Pick"
+},
+{
+"value": "👑",
+"name": "crown | vương miện"
+},
+{
+"value": "👒",
+"name": "woman’s hat | mũ phụ nữ"
+},
+{
+"value": "🎩",
+"name": "top hat | mũ chóp cao"
+},
+{
+"value": "🎓",
+"name": "graduation cap | mũ tốt nghiệp"
+},
+{
+"value": "🧢",
+"name": "billed cap | mũ lưỡi trai"
+},
+{
+"value": "🪖",
+"name": "military helmet | mũ sắt quân đội"
+},
+{
+"value": "⛑️",
+"name": "rescue worker’s helmet | mũ bảo hiểm của lính cứu hộ"
+},
+{
+"value": "📿",
+"name": "prayer beads | tràng hạt"
+},
+{
+"value": "💄",
+"name": "lipstick | son môi"
+},
+{
+"value": "💍",
+"name": "ring | nhẫn"
+},
+{
+"value": "💎",
+"name": "gem stone | đá quý"
+},
+{
+"value": "🔇",
+"name": "muted speaker | tắt loa"
+},
+{
+"value": "🔈",
+"name": "speaker low volume | âm lượng loa thấp"
+},
+{
+"value": "🔉",
+"name": "speaker medium volume | âm lượng loa trung bình"
+},
+{
+"value": "🔊",
+"name": "speaker high volume | âm lượng loa cao"
+},
+{
+"value": "📢",
+"name": "loudspeaker | loa phát thanh"
+},
+{
+"value": "📣",
+"name": "megaphone | loa phóng thanh"
+},
+{
+"value": "📯",
+"name": "postal horn | kèn bưu chính"
+},
+{
+"value": "🔔",
+"name": "bell | cái chuông"
+},
+{
+"value": "🔕",
+"name": "bell with slash | chuông với dấu gạch chéo"
+},
+{
+"value": "🎼",
+"name": "musical score | khuông nhạc"
+},
+{
+"value": "🎵",
+"name": "musical note | nốt nhạc"
+},
+{
+"value": "🎶",
+"name": "musical notes | các nốt nhạc"
+},
+{
+"value": "🎙️",
+"name": "studio microphone | micrô phòng thu âm"
+},
+{
+"value": "🎚️",
+"name": "level slider | thanh trượt mức"
+},
+{
+"value": "🎛️",
+"name": "control knobs | núm điều khiển"
+},
+{
+"value": "🎤",
+"name": "microphone | micrô"
+},
+{
+"value": "🎧",
+"name": "headphone | tai nghe"
+},
+{
+"value": "📻",
+"name": "radio | radio"
+},
+{
+"value": "🎷",
+"name": "saxophone | kèn saxophone"
+},
+{
+"value": "🎺",
+"name": "trumpet | kèn trumpet"
+},
+{
+"value": "🪗",
+"name": "accordion | phong cầm"
+},
+{
+"value": "🎸",
+"name": "guitar | đàn ghi-ta"
+},
+{
+"value": "🎹",
+"name": "musical keyboard | phím đàn"
+},
+{
+"value": "🎻",
+"name": "violin | đàn violin"
+},
+{
+"value": "🪕",
+"name": "banjo | đàn banjo"
+},
+{
+"value": "🥁",
+"name": "drum | trống"
+},
+{
+"value": "🪘",
+"name": "long drum | trống dài"
+},
+{
+"value": "🪇",
+"name": "maracas | maraca"
+},
+{
+"value": "🪈",
+"name": "flute | sáo"
+},
+{
+"value": "📱",
+"name": "mobile phone | điện thoại di động"
+},
+{
+"value": "📲",
+"name": "mobile phone with arrow | điện thoại di động có mũi tên"
+},
+{
+"value": "☎️",
+"name": "telephone | điện thoại bàn"
+},
+{
+"value": "📞",
+"name": "telephone receiver | ống nghe điện thoại bàn"
+},
+{
+"value": "📟",
+"name": "pager | máy nhắn tin"
+},
+{
+"value": "📠",
+"name": "fax machine | máy fax"
+},
+{
+"value": "🔋",
+"name": "battery | pin"
+},
+{
+"value": "🪫",
+"name": "low battery | pin yếu"
+},
+{
+"value": "🔌",
+"name": "electric plug | phích cắm điện"
+},
+{
+"value": "💻",
+"name": "laptop | máy tính xách tay"
+},
+{
+"value": "🖥️",
+"name": "desktop computer | máy tính để bàn"
+},
+{
+"value": "🖨️",
+"name": "printer | máy in"
+},
+{
+"value": "⌨️",
+"name": "keyboard | bàn phím"
+},
+{
+"value": "🖱️",
+"name": "computer mouse | chuột máy tính"
+},
+{
+"value": "🖲️",
+"name": "trackball | bi xoay"
+},
+{
+"value": "💽",
+"name": "computer disk | đĩa máy tính"
+},
+{
+"value": "💾",
+"name": "floppy disk | đĩa mềm"
+},
+{
+"value": "💿",
+"name": "optical disk | đĩa quang"
+},
+{
+"value": "📀",
+"name": "dvd | dvd"
+},
+{
+"value": "🧮",
+"name": "abacus | bàn tính"
+},
+{
+"value": "🎥",
+"name": "movie camera | máy quay phim"
+},
+{
+"value": "🎞️",
+"name": "film frames | khung hình phim"
+},
+{
+"value": "📽️",
+"name": "film projector | máy chiếu phim"
+},
+{
+"value": "🎬",
+"name": "clapper board | bảng clapper"
+},
+{
+"value": "📺",
+"name": "television | tivi"
+},
+{
+"value": "📷",
+"name": "camera | máy ảnh"
+},
+{
+"value": "📸",
+"name": "camera with flash | máy ảnh có đèn flash"
+},
+{
+"value": "📹",
+"name": "video camera | máy quay video"
+},
+{
+"value": "📼",
+"name": "videocassette | băng video"
+},
+{
+"value": "🔍",
+"name": "magnifying glass tilted left | kính phóng đại nghiêng sang trái"
+},
+{
+"value": "🔎",
+"name": "magnifying glass tilted right | kính lúp nghiêng sang phải"
+},
+{
+"value": "🕯️",
+"name": "candle | nến"
+},
+{
+"value": "💡",
+"name": "light bulb | bóng đèn"
+},
+{
+"value": "🔦",
+"name": "flashlight | đèn pin"
+},
+{
+"value": "🏮",
+"name": "red paper lantern | đèn lồng giấy màu đỏ"
+},
+{
+"value": "🪔",
+"name": "diya lamp | đèn diya"
+},
+{
+"value": "📔",
+"name": "notebook with decorative cover | sổ ghi chép có bìa trang trí"
+},
+{
+"value": "📕",
+"name": "closed book | sách đóng"
+},
+{
+"value": "📖",
+"name": "open book | sách đang mở"
+},
+{
+"value": "📗",
+"name": "green book | sách màu lục"
+},
+{
+"value": "📘",
+"name": "blue book | sách màu lam"
+},
+{
+"value": "📙",
+"name": "orange book | sách màu cam"
+},
+{
+"value": "📚",
+"name": "books | sách"
+},
+{
+"value": "📓",
+"name": "notebook | sổ ghi chép"
+},
+{
+"value": "📒",
+"name": "ledger | sổ cái"
+},
+{
+"value": "📃",
+"name": "page with curl | trang bị quăn"
+},
+{
+"value": "📜",
+"name": "scroll | cuộn sách"
+},
+{
+"value": "📄",
+"name": "page facing up | trang hướng lên trên"
+},
+{
+"value": "📰",
+"name": "newspaper | báo"
+},
+{
+"value": "🗞️",
+"name": "rolled-up newspaper | tờ báo được cuộn tròn"
+},
+{
+"value": "📑",
+"name": "bookmark tabs | tab dấu trang"
+},
+{
+"value": "🔖",
+"name": "bookmark | đánh dấu trang"
+},
+{
+"value": "🏷️",
+"name": "label | nhãn"
+},
+{
+"value": "🪙",
+"name": "coin | đồng tiền"
+},
+{
+"value": "💰",
+"name": "money bag | túi tiền"
+},
+{
+"value": "💴",
+"name": "yen banknote | tiền giấy yên"
+},
+{
+"value": "💵",
+"name": "dollar banknote | tiền giấy đô la"
+},
+{
+"value": "💶",
+"name": "euro banknote | tiền giấy euro"
+},
+{
+"value": "💷",
+"name": "pound banknote | tiền giấy bảng"
+},
+{
+"value": "💸",
+"name": "money with wings | tiền có cánh"
+},
+{
+"value": "💳",
+"name": "credit card | thẻ tín dụng"
+},
+{
+"value": "🧾",
+"name": "receipt | biên nhận"
+},
+{
+"value": "💹",
+"name": "chart increasing with yen | biểu đồ đồng yên tăng"
+},
+{
+"value": "✉️",
+"name": "envelope | phong bì"
+},
+{
+"value": "📧",
+"name": "e-mail | email"
+},
+{
+"value": "📨",
+"name": "incoming envelope | phong bì thư đến"
+},
+{
+"value": "📩",
+"name": "envelope with arrow | phong bì với mũi tên"
+},
+{
+"value": "📤",
+"name": "outbox tray | khay thư đi"
+},
+{
+"value": "📥",
+"name": "inbox tray | khay thư đến"
+},
+{
+"value": "📦",
+"name": "package | gói"
+},
+{
+"value": "📫",
+"name": "closed mailbox with raised flag | hộp thư được đóng với lá cờ đứng"
+},
+{
+"value": "📪",
+"name": "closed mailbox with lowered flag | hộp thư được đóng với lá cờ nằm ngang"
+},
+{
+"value": "📬",
+"name": "open mailbox with raised flag | hộp thư được mở với lá cờ đứng"
+},
+{
+"value": "📭",
+"name": "open mailbox with lowered flag | hộp thư được mở với lá cờ nằm ngang"
+},
+{
+"value": "📮",
+"name": "postbox | hòm thư"
+},
+{
+"value": "🗳️",
+"name": "ballot box with ballot | hòm phiếu với lá phiếu"
+},
+{
+"value": "✏️",
+"name": "pencil | bút chì"
+},
+{
+"value": "✒️",
+"name": "black nib | ngòi bút đen"
+},
+{
+"value": "🖋️",
+"name": "fountain pen | bút máy"
+},
+{
+"value": "🖊️",
+"name": "pen | bút"
+},
+{
+"value": "🖌️",
+"name": "paintbrush | cọ vẽ tranh"
+},
+{
+"value": "🖍️",
+"name": "crayon | bút sáp màu"
+},
+{
+"value": "📝",
+"name": "memo | sổ ghi nhớ"
+},
+{
+"value": "💼",
+"name": "briefcase | cặp tài liệu"
+},
+{
+"value": "📁",
+"name": "file folder | thư mục tệp"
+},
+{
+"value": "📂",
+"name": "open file folder | thư mục tệp mở"
+},
+{
+"value": "🗂️",
+"name": "card index dividers | dụng cụ chia chỉ mục thẻ"
+},
+{
+"value": "📅",
+"name": "calendar | lịch"
+},
+{
+"value": "📆",
+"name": "tear-off calendar | quyển lịch bloc"
+},
+{
+"value": "🗒️",
+"name": "spiral notepad | sổ ghi chú gáy xoắn"
+},
+{
+"value": "🗓️",
+"name": "spiral calendar | lịch gáy xoắn"
+},
+{
+"value": "📇",
+"name": "card index | chỉ mục thẻ"
+},
+{
+"value": "📈",
+"name": "chart increasing | biểu đồ tăng"
+},
+{
+"value": "📉",
+"name": "chart decreasing | biểu đồ giảm"
+},
+{
+"value": "📊",
+"name": "bar chart | biểu đồ thanh"
+},
+{
+"value": "📋",
+"name": "clipboard | bảng ghi nhớ"
+},
+{
+"value": "📌",
+"name": "pushpin | đinh ghim"
+},
+{
+"value": "📍",
+"name": "round pushpin | đinh ghim hình tròn"
+},
+{
+"value": "📎",
+"name": "paperclip | kẹp giấy"
+},
+{
+"value": "🖇️",
+"name": "linked paperclips | kẹp giấy được nối"
+},
+{
+"value": "📏",
+"name": "straight ruler | thước thẳng"
+},
+{
+"value": "📐",
+"name": "triangular ruler | thước tam giác"
+},
+{
+"value": "✂️",
+"name": "scissors | kéo"
+},
+{
+"value": "🗃️",
+"name": "card file box | hộp đựng hồ sơ"
+},
+{
+"value": "🗄️",
+"name": "file cabinet | tủ hồ sơ"
+},
+{
+"value": "🗑️",
+"name": "wastebasket | sọt rác"
+},
+{
+"value": "🔒",
+"name": "locked | khóa"
+},
+{
+"value": "🔓",
+"name": "unlocked | mở khóa"
+},
+{
+"value": "🔏",
+"name": "locked with pen | khóa với bút"
+},
+{
+"value": "🔐",
+"name": "locked with key | khóa với chìa"
+},
+{
+"value": "🔑",
+"name": "key | chìa khóa"
+},
+{
+"value": "🗝️",
+"name": "old key | chìa khóa cũ"
+},
+{
+"value": "🔨",
+"name": "hammer | búa"
+},
+{
+"value": "🪓",
+"name": "axe | rìu"
+},
+{
+"value": "⛏️",
+"name": "pick | búa chim"
+},
+{
+"value": "⚒️",
+"name": "hammer and pick | búa và búa chim"
+},
+{
+"value": "🛠️",
+"name": "hammer and wrench | búa và cờ lê"
+},
+{
+"value": "🗡️",
+"name": "dagger | dao găm"
+},
+{
+"value": "⚔️",
+"name": "crossed swords | kiếm bắt chéo"
+},
+{
+"value": "💣",
+"name": "bomb | bom"
+},
+{
+"value": "🪃",
+"name": "boomerang | bumơrang"
+},
+{
+"value": "🏹",
+"name": "bow and arrow | cung tên"
+},
+{
+"value": "🛡️",
+"name": "shield | cái khiên"
+},
+{
+"value": "🪚",
+"name": "carpentry saw | cưa mộc"
+},
+{
+"value": "🔧",
+"name": "wrench | cờ lê"
+},
+{
+"value": "🪛",
+"name": "screwdriver | tua vít"
+},
+{
+"value": "🔩",
+"name": "nut and bolt | đai ốc và bu lông"
+},
+{
+"value": "⚙️",
+"name": "gear | bánh răng"
+},
+{
+"value": "🗜️",
+"name": "clamp | cái kẹp"
+},
+{
+"value": "⚖️",
+"name": "balance scale | cân thăng bằng"
+},
+{
+"value": "🦯",
+"name": "white cane | gậy dò đường"
+},
+{
+"value": "🔗",
+"name": "link | mắt xích"
+},
+{
+"value": "⛓️‍💥",
+"name": "broken chain | xích bị đứt"
+},
+{
+"value": "⛓️",
+"name": "chains | dây xích"
+},
+{
+"value": "🪝",
+"name": "hook | móc"
+},
+{
+"value": "🧰",
+"name": "toolbox | hộp dụng cụ"
+},
+{
+"value": "🧲",
+"name": "magnet | nam châm"
+},
+{
+"value": "🪜",
+"name": "ladder | thang"
+},
+{
+"value": "⚗️",
+"name": "alembic | bình chưng cất"
+},
+{
+"value": "🧪",
+"name": "test tube | ống nghiệm"
+},
+{
+"value": "🧫",
+"name": "petri dish | đĩa petri"
+},
+{
+"value": "🧬",
+"name": "dna | adn"
+},
+{
+"value": "🔬",
+"name": "microscope | kính hiển vi"
+},
+{
+"value": "🔭",
+"name": "telescope | kính viễn vọng"
+},
+{
+"value": "📡",
+"name": "satellite antenna | ăng-ten vệ tinh"
+},
+{
+"value": "💉",
+"name": "syringe | ống tiêm"
+},
+{
+"value": "🩸",
+"name": "drop of blood | giọt máu"
+},
+{
+"value": "💊",
+"name": "pill | viên thuốc"
+},
+{
+"value": "🩹",
+"name": "adhesive bandage | băng dính"
+},
+{
+"value": "🩼",
+"name": "crutch | nạng"
+},
+{
+"value": "🩺",
+"name": "stethoscope | ống nghe"
+},
+{
+"value": "🩻",
+"name": "x-ray | x-quang"
+},
+{
+"value": "🚪",
+"name": "door | cửa"
+},
+{
+"value": "🛗",
+"name": "elevator | thang máy"
+},
+{
+"value": "🪞",
+"name": "mirror | gương"
+},
+{
+"value": "🪟",
+"name": "window | cửa sổ"
+},
+{
+"value": "🛏️",
+"name": "bed | giường"
+},
+{
+"value": "🛋️",
+"name": "couch and lamp | ghế dài và đèn"
+},
+{
+"value": "🪑",
+"name": "chair | ghế"
+},
+{
+"value": "🚽",
+"name": "toilet | bồn cầu"
+},
+{
+"value": "🪠",
+"name": "plunger | dụng cụ thông tắc"
+},
+{
+"value": "🚿",
+"name": "shower | vòi hoa sen"
+},
+{
+"value": "🛁",
+"name": "bathtub | bồn tắm"
+},
+{
+"value": "🪤",
+"name": "mouse trap | bẫy chuột"
+},
+{
+"value": "🪒",
+"name": "razor | dao cạo"
+},
+{
+"value": "🧴",
+"name": "lotion bottle | chai sữa dưỡng da"
+},
+{
+"value": "🧷",
+"name": "safety pin | ghim băng"
+},
+{
+"value": "🧹",
+"name": "broom | cây chổi"
+},
+{
+"value": "🧺",
+"name": "basket | cái giỏ"
+},
+{
+"value": "🧻",
+"name": "roll of paper | cuộn giấy"
+},
+{
+"value": "🪣",
+"name": "bucket | xô"
+},
+{
+"value": "🧼",
+"name": "soap | xà phòng"
+},
+{
+"value": "🫧",
+"name": "bubbles | bong bóng"
+},
+{
+"value": "🪥",
+"name": "toothbrush | bàn chải răng"
+},
+{
+"value": "🧽",
+"name": "sponge | bọt biển"
+},
+{
+"value": "🧯",
+"name": "fire extinguisher | bình chữa cháy"
+},
+{
+"value": "🛒",
+"name": "shopping cart | xe mua hàng"
+},
+{
+"value": "🚬",
+"name": "cigarette | thuốc lá"
+},
+{
+"value": "⚰️",
+"name": "coffin | quan tài"
+},
+{
+"value": "🪦",
+"name": "headstone | bia mộ"
+},
+{
+"value": "⚱️",
+"name": "funeral urn | bình đựng tro cốt"
+},
+{
+"value": "🧿",
+"name": "nazar amulet | bùa may mắn nazar"
+},
+{
+"value": "🪬",
+"name": "hamsa | hamsa"
+},
+{
+"value": "🗿",
+"name": "moai | tượng moai"
+},
+{
+"value": "🪧",
+"name": "placard | bảng hiệu"
+},
+{
+"value": "🪪",
+"name": "identification card | thẻ nhận dạng"
+},
+{
+"value": "🏧",
+"name": "ATM sign | ký hiệu ATM"
+},
+{
+"value": "🚮",
+"name": "litter in bin sign | ký hiệu bỏ rác vào thùng"
+},
+{
+"value": "🚰",
+"name": "potable water | nước uống"
+},
+{
+"value": "♿",
+"name": "wheelchair symbol | biểu tượng xe lăn"
+},
+{
+"value": "🚹",
+"name": "men’s room | nhà vệ sinh nam"
+},
+{
+"value": "🚺",
+"name": "women’s room | nhà vệ sinh nữ"
+},
+{
+"value": "🚻",
+"name": "restroom | nhà vệ sinh"
+},
+{
+"value": "🚼",
+"name": "baby symbol | biểu tượng trẻ em"
+},
+{
+"value": "🚾",
+"name": "water closet | WC"
+},
+{
+"value": "🛂",
+"name": "passport control | kiểm soát hộ chiếu"
+},
+{
+"value": "🛃",
+"name": "customs | hải quan"
+},
+{
+"value": "🛄",
+"name": "baggage claim | nơi nhận hành lý"
+},
+{
+"value": "🛅",
+"name": "left luggage | hành lý bỏ quên"
+},
+{
+"value": "⚠️",
+"name": "warning | cảnh báo"
+},
+{
+"value": "🚸",
+"name": "children crossing | qua đường cho trẻ em"
+},
+{
+"value": "⛔",
+"name": "no entry | cấm vào"
+},
+{
+"value": "🚫",
+"name": "prohibited | bị cấm"
+},
+{
+"value": "🚳",
+"name": "no bicycles | cấm xe đạp"
+},
+{
+"value": "🚭",
+"name": "no smoking | cấm hút thuốc"
+},
+{
+"value": "🚯",
+"name": "no littering | cấm xả rác"
+},
+{
+"value": "🚱",
+"name": "non-potable water | nước không uống được"
+},
+{
+"value": "🚷",
+"name": "no pedestrians | cấm người đi bộ"
+},
+{
+"value": "📵",
+"name": "no mobile phones | cấm điện thoại di động"
+},
+{
+"value": "🔞",
+"name": "no one under eighteen | cấm người dưới 18 tuổi"
+},
+{
+"value": "☢️",
+"name": "radioactive | phóng xạ"
+},
+{
+"value": "☣️",
+"name": "biohazard | nguy hiểm sinh học"
+},
+{
+"value": "⬆️",
+"name": "up arrow | mũi tên lên"
+},
+{
+"value": "↗️",
+"name": "up-right arrow | mũi tên lên bên phải"
+},
+{
+"value": "➡️",
+"name": "right arrow | mũi tên phải"
+},
+{
+"value": "↘️",
+"name": "down-right arrow | mũi tên xuống bên phải"
+},
+{
+"value": "⬇️",
+"name": "down arrow | mũi tên xuống"
+},
+{
+"value": "↙️",
+"name": "down-left arrow | mũi tên xuống bên trái"
+},
+{
+"value": "⬅️",
+"name": "left arrow | mũi tên trái"
+},
+{
+"value": "↖️",
+"name": "up-left arrow | mũi tên lên bên trái"
+},
+{
+"value": "↕️",
+"name": "up-down arrow | mũi tên lên xuống"
+},
+{
+"value": "↔️",
+"name": "left-right arrow | mũi tên trái phải"
+},
+{
+"value": "↩️",
+"name": "right arrow curving left | mũi tên phải cong sang trái"
+},
+{
+"value": "↪️",
+"name": "left arrow curving right | mũi tên trái cong sang phải"
+},
+{
+"value": "⤴️",
+"name": "right arrow curving up | mũi tên phải cong lên"
+},
+{
+"value": "⤵️",
+"name": "right arrow curving down | mũi tên phải cong xuống"
+},
+{
+"value": "🔃",
+"name": "clockwise vertical arrows | mũi tên thẳng đứng theo chiều kim đồng hồ"
+},
+{
+"value": "🔄",
+"name": "counterclockwise arrows button | nút mũi tên ngược chiều kim đồng hồ"
+},
+{
+"value": "🔙",
+"name": "BACK arrow | mũi tên BACK"
+},
+{
+"value": "🔚",
+"name": "END arrow | mũi tên END"
+},
+{
+"value": "🔛",
+"name": "ON! arrow | mũi tên ON!"
+},
+{
+"value": "🔜",
+"name": "SOON arrow | mũi tên SOON"
+},
+{
+"value": "🔝",
+"name": "TOP arrow | mũi tên TOP"
+},
+{
+"value": "🛐",
+"name": "place of worship | nơi thờ phụng"
+},
+{
+"value": "⚛️",
+"name": "atom symbol | biểu tượng nguyên tử"
+},
+{
+"value": "🕉️",
+"name": "om | om"
+},
+{
+"value": "✡️",
+"name": "star of David | ngôi sao sáu cánh"
+},
+{
+"value": "☸️",
+"name": "wheel of dharma | pháp luân"
+},
+{
+"value": "☯️",
+"name": "yin yang | âm dương"
+},
+{
+"value": "✝️",
+"name": "latin cross | thánh giá la-tinh"
+},
+{
+"value": "☦️",
+"name": "orthodox cross | thập giá chính thống giáo"
+},
+{
+"value": "☪️",
+"name": "star and crescent | sao và trăng lưỡi liềm"
+},
+{
+"value": "☮️",
+"name": "peace symbol | biểu tượng hòa bình"
+},
+{
+"value": "🕎",
+"name": "menorah | cây đèn menorah"
+},
+{
+"value": "🔯",
+"name": "dotted six-pointed star | ngôi sao sáu cánh có dấu chấm"
+},
+{
+"value": "🪯",
+"name": "khanda | biểu tượng khanda"
+},
+{
+"value": "♈",
+"name": "Aries | cung Bạch Dương"
+},
+{
+"value": "♉",
+"name": "Taurus | cung Kim Ngưu"
+},
+{
+"value": "♊",
+"name": "Gemini | cung Song Tử"
+},
+{
+"value": "♋",
+"name": "Cancer | cung Cự Giải"
+},
+{
+"value": "♌",
+"name": "Leo | cung Sư Tử"
+},
+{
+"value": "♍",
+"name": "Virgo | cung Xử Nữ"
+},
+{
+"value": "♎",
+"name": "Libra | cung Thiên Bình"
+},
+{
+"value": "♏",
+"name": "Scorpio | cung Bọ Cạp"
+},
+{
+"value": "♐",
+"name": "Sagittarius | cung Nhân Mã"
+},
+{
+"value": "♑",
+"name": "Capricorn | cung Ma Kết"
+},
+{
+"value": "♒",
+"name": "Aquarius | cung Bảo Bình"
+},
+{
+"value": "♓",
+"name": "Pisces | cung Song Ngư"
+},
+{
+"value": "⛎",
+"name": "Ophiuchus | cung Xà Phu"
+},
+{
+"value": "🔀",
+"name": "shuffle tracks button | nút xáo trộn bài"
+},
+{
+"value": "🔁",
+"name": "repeat button | nút lặp lại"
+},
+{
+"value": "🔂",
+"name": "repeat single button | nút lặp lại một lần"
+},
+{
+"value": "▶️",
+"name": "play button | nút phát"
+},
+{
+"value": "⏩",
+"name": "fast-forward button | nút tua đi nhanh"
+},
+{
+"value": "⏭️",
+"name": "next track button | nút bài tiếp theo"
+},
+{
+"value": "⏯️",
+"name": "play or pause button | nút phát hoặc tạm dừng"
+},
+{
+"value": "◀️",
+"name": "reverse button | nút tua lại"
+},
+{
+"value": "⏪",
+"name": "fast reverse button | nút tua lại nhanh"
+},
+{
+"value": "⏮️",
+"name": "last track button | nút bài trước"
+},
+{
+"value": "🔼",
+"name": "upwards button | nút đi lên"
+},
+{
+"value": "⏫",
+"name": "fast up button | nút lên nhanh"
+},
+{
+"value": "🔽",
+"name": "downwards button | nút đi xuống"
+},
+{
+"value": "⏬",
+"name": "fast down button | nút xuống nhanh"
+},
+{
+"value": "⏸️",
+"name": "pause button | nút tạm dừng"
+},
+{
+"value": "⏹️",
+"name": "stop button | nút dừng"
+},
+{
+"value": "⏺️",
+"name": "record button | nút ghi"
+},
+{
+"value": "⏏️",
+"name": "eject button | nút tháo"
+},
+{
+"value": "🎦",
+"name": "cinema | rạp chiếu phim"
+},
+{
+"value": "🔅",
+"name": "dim button | nút mờ"
+},
+{
+"value": "🔆",
+"name": "bright button | nút sáng"
+},
+{
+"value": "📶",
+"name": "antenna bars | vạch ăng-ten"
+},
+{
+"value": "🛜",
+"name": "wireless | không dây"
+},
+{
+"value": "📳",
+"name": "vibration mode | chế độ rung"
+},
+{
+"value": "📴",
+"name": "mobile phone off | tắt điện thoại di động"
+},
+{
+"value": "♀️",
+"name": "female sign | ký hiệu nữ"
+},
+{
+"value": "♂️",
+"name": "male sign | ký hiệu nam"
+},
+{
+"value": "⚧️",
+"name": "transgender symbol | biểu tượng chuyển giới"
+},
+{
+"value": "✖️",
+"name": "multiply | dấu nhân"
+},
+{
+"value": "➕",
+"name": "plus | cộng"
+},
+{
+"value": "➖",
+"name": "minus | trừ"
+},
+{
+"value": "➗",
+"name": "divide | dấu chia"
+},
+{
+"value": "🟰",
+"name": "heavy equals sign | dấu bằng đậm"
+},
+{
+"value": "♾️",
+"name": "infinity | vô cực"
+},
+{
+"value": "‼️",
+"name": "double exclamation mark | hai dấu chấm than"
+},
+{
+"value": "⁉️",
+"name": "exclamation question mark | dấu chấm than và dấu chấm hỏi"
+},
+{
+"value": "❓",
+"name": "red question mark | dấu chấm hỏi"
+},
+{
+"value": "❔",
+"name": "white question mark | dấu chấm hỏi màu trắng"
+},
+{
+"value": "❕",
+"name": "white exclamation mark | dấu chấm than màu trắng"
+},
+{
+"value": "❗",
+"name": "red exclamation mark | dấu chấm than đỏ"
+},
+{
+"value": "〰️",
+"name": "wavy dash | dấu gạch ngang lượn sóng"
+},
+{
+"value": "💱",
+"name": "currency exchange | đổi tiền"
+},
+{
+"value": "💲",
+"name": "heavy dollar sign | ký hiệu đô la đậm"
+},
+{
+"value": "⚕️",
+"name": "medical symbol | biểu tượng y tế"
+},
+{
+"value": "♻️",
+"name": "recycling symbol | biểu tượng tái chế"
+},
+{
+"value": "⚜️",
+"name": "fleur-de-lis | hoa diên vĩ"
+},
+{
+"value": "🔱",
+"name": "trident emblem | biểu tượng đinh ba"
+},
+{
+"value": "📛",
+"name": "name badge | thẻ tên"
+},
+{
+"value": "🔰",
+"name": "Japanese symbol for beginner | ký hiệu của Nhật cho người mới bắt đầu"
+},
+{
+"value": "⭕",
+"name": "hollow red circle | vòng tròn lớn đậm"
+},
+{
+"value": "✅",
+"name": "check mark button | dấu chọn đậm màu trắng"
+},
+{
+"value": "☑️",
+"name": "check box with check | hộp kiểm có dấu chọn"
+},
+{
+"value": "✔️",
+"name": "check mark | dấu chọn"
+},
+{
+"value": "❌",
+"name": "cross mark | dấu gạch chéo"
+},
+{
+"value": "❎",
+"name": "cross mark button | nút dấu gạch chéo"
+},
+{
+"value": "➰",
+"name": "curly loop | vòng lặp"
+},
+{
+"value": "➿",
+"name": "double curly loop | vòng lặp đôi"
+},
+{
+"value": "〽️",
+"name": "part alternation mark | ký hiệu thay đổi luân phiên"
+},
+{
+"value": "✳️",
+"name": "eight-spoked asterisk | dấu hoa thị tám cánh"
+},
+{
+"value": "✴️",
+"name": "eight-pointed star | ngôi sao tám cánh"
+},
+{
+"value": "❇️",
+"name": "sparkle | lấp lánh"
+},
+{
+"value": "©️",
+"name": "copyright | bản quyền"
+},
+{
+"value": "®️",
+"name": "registered | đã đăng ký"
+},
+{
+"value": "™️",
+"name": "trade mark | nhãn hiệu"
+},
+{
+"value": "#️⃣",
+"name": "keycap: # | mũ phím: #"
+},
+{
+"value": "*️⃣",
+"name": "keycap: * | mũ phím: *"
+},
+{
+"value": "0️⃣",
+"name": "keycap: 0 | mũ phím: 0"
+},
+{
+"value": "1️⃣",
+"name": "keycap: 1 | mũ phím: 1"
+},
+{
+"value": "2️⃣",
+"name": "keycap: 2 | mũ phím: 2"
+},
+{
+"value": "3️⃣",
+"name": "keycap: 3 | mũ phím: 3"
+},
+{
+"value": "4️⃣",
+"name": "keycap: 4 | mũ phím: 4"
+},
+{
+"value": "5️⃣",
+"name": "keycap: 5 | mũ phím: 5"
+},
+{
+"value": "6️⃣",
+"name": "keycap: 6 | mũ phím: 6"
+},
+{
+"value": "7️⃣",
+"name": "keycap: 7 | mũ phím: 7"
+},
+{
+"value": "8️⃣",
+"name": "keycap: 8 | mũ phím: 8"
+},
+{
+"value": "9️⃣",
+"name": "keycap: 9 | mũ phím: 9"
+},
+{
+"value": "🔟",
+"name": "keycap: 10 | mũ phím: 10"
+},
+{
+"value": "🔠",
+"name": "input latin uppercase | nhập chữ hoa la tinh"
+},
+{
+"value": "🔡",
+"name": "input latin lowercase | nhập chữ thường la tinh"
+},
+{
+"value": "🔢",
+"name": "input numbers | nhập số"
+},
+{
+"value": "🔣",
+"name": "input symbols | nhập biểu tượng"
+},
+{
+"value": "🔤",
+"name": "input latin letters | nhập chữ cái la tinh"
+},
+{
+"value": "🅰️",
+"name": "A button (blood type) | nút A (nhóm máu)"
+},
+{
+"value": "🆎",
+"name": "AB button (blood type) | nút AB (nhóm máu)"
+},
+{
+"value": "🅱️",
+"name": "B button (blood type) | nút B (nhóm máu)"
+},
+{
+"value": "🆑",
+"name": "CL button | nút CL"
+},
+{
+"value": "🆒",
+"name": "COOL button | nút COOL"
+},
+{
+"value": "🆓",
+"name": "FREE button | nút FREE"
+},
+{
+"value": "ℹ️",
+"name": "information | thông tin"
+},
+{
+"value": "🆔",
+"name": "ID button | nút ID"
+},
+{
+"value": "Ⓜ️",
+"name": "circled M | chữ M trong vòng tròn"
+},
+{
+"value": "🆕",
+"name": "NEW button | nút NEW"
+},
+{
+"value": "🆖",
+"name": "NG button | nút NG"
+},
+{
+"value": "🅾️",
+"name": "O button (blood type) | nút O (nhóm máu)"
+},
+{
+"value": "🆗",
+"name": "OK button | nút OK"
+},
+{
+"value": "🅿️",
+"name": "P button | nút P"
+},
+{
+"value": "🆘",
+"name": "SOS button | nút SOS"
+},
+{
+"value": "🆙",
+"name": "UP! button | nút UP!"
+},
+{
+"value": "🆚",
+"name": "VS button | nút VS"
+},
+{
+"value": "🈁",
+"name": "Japanese “here” button | nút Tiếng Nhật “tại đây”"
+},
+{
+"value": "🈂️",
+"name": "Japanese “service charge” button | nút Tiếng Nhật “phí dịch vụ”"
+},
+{
+"value": "🈷️",
+"name": "Japanese “monthly amount” button | nút Tiếng Nhật “số tiền hàng tháng”"
+},
+{
+"value": "🈶",
+"name": "Japanese “not free of charge” button | nút Tiếng Nhật “không miễn phí”"
+},
+{
+"value": "🈯",
+"name": "Japanese “reserved” button | nút Tiếng Nhật “đặt trước”"
+},
+{
+"value": "🉐",
+"name": "Japanese “bargain” button | nút Tiếng Nhật “mặc cả”"
+},
+{
+"value": "🈹",
+"name": "Japanese “discount” button | nút Tiếng Nhật “giảm giá”"
+},
+{
+"value": "🈚",
+"name": "Japanese “free of charge” button | nút Tiếng Nhật “miễn phí”"
+},
+{
+"value": "🈲",
+"name": "Japanese “prohibited” button | nút Tiếng Nhật “bị cấm”"
+},
+{
+"value": "🉑",
+"name": "Japanese “acceptable” button | nút Tiếng Nhật “có thể chấp nhận”"
+},
+{
+"value": "🈸",
+"name": "Japanese “application” button | nút Tiếng Nhật “đơn xin”"
+},
+{
+"value": "🈴",
+"name": "Japanese “passing grade” button | nút Tiếng Nhật “vượt cấp”"
+},
+{
+"value": "🈳",
+"name": "Japanese “vacancy” button | nút Tiếng Nhật “còn trống”"
+},
+{
+"value": "㊗️",
+"name": "Japanese “congratulations” button | nút Tiếng Nhật “chúc mừng”"
+},
+{
+"value": "㊙️",
+"name": "Japanese “secret” button | nút Tiếng Nhật “bí mật”"
+},
+{
+"value": "🈺",
+"name": "Japanese “open for business” button | nút Tiếng Nhật “mở cửa kinh doanh”"
+},
+{
+"value": "🈵",
+"name": "Japanese “no vacancy” button | nút \"hết phòng\" bằng tiếng Nhật"
+},
+{
+"value": "🔴",
+"name": "red circle | hình tròn màu đỏ"
+},
+{
+"value": "🟠",
+"name": "orange circle | hình tròn màu cam"
+},
+{
+"value": "🟡",
+"name": "yellow circle | hình tròn màu vàng"
+},
+{
+"value": "🟢",
+"name": "green circle | hình tròn màu xanh lá cây"
+},
+{
+"value": "🔵",
+"name": "blue circle | hình tròn màu lam"
+},
+{
+"value": "🟣",
+"name": "purple circle | hình tròn màu tím"
+},
+{
+"value": "🟤",
+"name": "brown circle | hình tròn màu nâu"
+},
+{
+"value": "⚫",
+"name": "black circle | hình tròn màu đen"
+},
+{
+"value": "⚪",
+"name": "white circle | hình tròn màu trắng"
+},
+{
+"value": "🟥",
+"name": "red square | hình vuông màu đỏ"
+},
+{
+"value": "🟧",
+"name": "orange square | hình vuông màu cam"
+},
+{
+"value": "🟨",
+"name": "yellow square | hình vuông màu vàng"
+},
+{
+"value": "🟩",
+"name": "green square | hình vuông màu xanh lá cây"
+},
+{
+"value": "🟦",
+"name": "blue square | hình vuông màu xanh da trời"
+},
+{
+"value": "🟪",
+"name": "purple square | hình vuông màu tím"
+},
+{
+"value": "🟫",
+"name": "brown square | hình vuông màu nâu"
+},
+{
+"value": "⬛",
+"name": "black large square | hình vuông lớn màu đen"
+},
+{
+"value": "⬜",
+"name": "white large square | hình vuông lớn màu trắng"
+},
+{
+"value": "◼️",
+"name": "black medium square | hình vuông trung bình màu đen"
+},
+{
+"value": "◻️",
+"name": "white medium square | hình vuông trung bình màu trắng"
+},
+{
+"value": "◾",
+"name": "black medium-small square | hình vuông nhỏ vừa màu đen"
+},
+{
+"value": "◽",
+"name": "white medium-small square | hình vuông nhỏ vừa màu trắng"
+},
+{
+"value": "▪️",
+"name": "black small square | hình vuông nhỏ màu đen"
+},
+{
+"value": "▫️",
+"name": "white small square | hình vuông nhỏ màu trắng"
+},
+{
+"value": "🔶",
+"name": "large orange diamond | hình thoi lớn màu cam"
+},
+{
+"value": "🔷",
+"name": "large blue diamond | hình thoi lớn màu lam"
+},
+{
+"value": "🔸",
+"name": "small orange diamond | hình thoi nhỏ màu cam"
+},
+{
+"value": "🔹",
+"name": "small blue diamond | hình thoi nhỏ màu lam"
+},
+{
+"value": "🔺",
+"name": "red triangle pointed up | tam giác màu đỏ trỏ lên trên"
+},
+{
+"value": "🔻",
+"name": "red triangle pointed down | tam giác màu đỏ trỏ xuống dưới"
+},
+{
+"value": "💠",
+"name": "diamond with a dot | hình thoi có dấu chấm"
+},
+{
+"value": "🔘",
+"name": "radio button | nút radio"
+},
+{
+"value": "🔳",
+"name": "white square button | nút hình vuông màu trắng"
+},
+{
+"value": "🔲",
+"name": "black square button | nút hình vuông màu đen"
+},
+{
+"value": "🏁",
+"name": "chequered flag | cờ ô vuông"
+},
+{
+"value": "🚩",
+"name": "triangular flag | cờ tam giác"
+},
+{
+"value": "🎌",
+"name": "crossed flags | cờ bắt chéo"
+},
+{
+"value": "🏴",
+"name": "black flag | cờ đen"
+},
+{
+"value": "🏳️",
+"name": "white flag | cờ trắng"
+},
+{
+"value": "🏳️‍🌈",
+"name": "rainbow flag | cờ cầu vồng"
+},
+{
+"value": "🏳️‍⚧️",
+"name": "transgender flag | cờ màu xanh, hồng và trắng"
+},
+{
+"value": "🏴‍☠️",
+"name": "pirate flag | cờ cướp biển"
+},
+{
+"value": "🇦🇨",
+"name": "flag: Ascension Island | cờ: Đảo Ascension"
+},
+{
+"value": "🇦🇩",
+"name": "flag: Andorra | cờ: Andorra"
+},
+{
+"value": "🇦🇪",
+"name": "flag: United Arab Emirates | cờ: Các Tiểu Vương quốc Ả Rập Thống nhất"
+},
+{
+"value": "🇦🇫",
+"name": "flag: Afghanistan | cờ: Afghanistan"
+},
+{
+"value": "🇦🇬",
+"name": "flag: Antigua & Barbuda | cờ: Antigua và Barbuda"
+},
+{
+"value": "🇦🇮",
+"name": "flag: Anguilla | cờ: Anguilla"
+},
+{
+"value": "🇦🇱",
+"name": "flag: Albania | cờ: Albania"
+},
+{
+"value": "🇦🇲",
+"name": "flag: Armenia | cờ: Armenia"
+},
+{
+"value": "🇦🇴",
+"name": "flag: Angola | cờ: Angola"
+},
+{
+"value": "🇦🇶",
+"name": "flag: Antarctica | cờ: Nam Cực"
+},
+{
+"value": "🇦🇷",
+"name": "flag: Argentina | cờ: Argentina"
+},
+{
+"value": "🇦🇸",
+"name": "flag: American Samoa | cờ: Samoa thuộc Mỹ"
+},
+{
+"value": "🇦🇹",
+"name": "flag: Austria | cờ: Áo"
+},
+{
+"value": "🇦🇺",
+"name": "flag: Australia | cờ: Úc"
+},
+{
+"value": "🇦🇼",
+"name": "flag: Aruba | cờ: Aruba"
+},
+{
+"value": "🇦🇽",
+"name": "flag: Åland Islands | cờ: Quần đảo Åland"
+},
+{
+"value": "🇦🇿",
+"name": "flag: Azerbaijan | cờ: Azerbaijan"
+},
+{
+"value": "🇧🇦",
+"name": "flag: Bosnia & Herzegovina | cờ: Bosnia và Herzegovina"
+},
+{
+"value": "🇧🇧",
+"name": "flag: Barbados | cờ: Barbados"
+},
+{
+"value": "🇧🇩",
+"name": "flag: Bangladesh | cờ: Bangladesh"
+},
+{
+"value": "🇧🇪",
+"name": "flag: Belgium | cờ: Bỉ"
+},
+{
+"value": "🇧🇫",
+"name": "flag: Burkina Faso | cờ: Burkina Faso"
+},
+{
+"value": "🇧🇬",
+"name": "flag: Bulgaria | cờ: Bulgaria"
+},
+{
+"value": "🇧🇭",
+"name": "flag: Bahrain | cờ: Bahrain"
+},
+{
+"value": "🇧🇮",
+"name": "flag: Burundi | cờ: Burundi"
+},
+{
+"value": "🇧🇯",
+"name": "flag: Benin | cờ: Benin"
+},
+{
+"value": "🇧🇱",
+"name": "flag: St. Barthélemy | cờ: St. Barthélemy"
+},
+{
+"value": "🇧🇲",
+"name": "flag: Bermuda | cờ: Bermuda"
+},
+{
+"value": "🇧🇳",
+"name": "flag: Brunei | cờ: Brunei"
+},
+{
+"value": "🇧🇴",
+"name": "flag: Bolivia | cờ: Bolivia"
+},
+{
+"value": "🇧🇶",
+"name": "flag: Caribbean Netherlands | cờ: Ca-ri-bê Hà Lan"
+},
+{
+"value": "🇧🇷",
+"name": "flag: Brazil | cờ: Brazil"
+},
+{
+"value": "🇧🇸",
+"name": "flag: Bahamas | cờ: Bahamas"
+},
+{
+"value": "🇧🇹",
+"name": "flag: Bhutan | cờ: Bhutan"
+},
+{
+"value": "🇧🇻",
+"name": "flag: Bouvet Island | cờ: Đảo Bouvet"
+},
+{
+"value": "🇧🇼",
+"name": "flag: Botswana | cờ: Botswana"
+},
+{
+"value": "🇧🇾",
+"name": "flag: Belarus | cờ: Belarus"
+},
+{
+"value": "🇧🇿",
+"name": "flag: Belize | cờ: Belize"
+},
+{
+"value": "🇨🇦",
+"name": "flag: Canada | cờ: Canada"
+},
+{
+"value": "🇨🇨",
+"name": "flag: Cocos (Keeling) Islands | cờ: Quần đảo Cocos (Keeling)"
+},
+{
+"value": "🇨🇩",
+"name": "flag: Congo - Kinshasa | cờ: Congo - Kinshasa"
+},
+{
+"value": "🇨🇫",
+"name": "flag: Central African Republic | cờ: Cộng hòa Trung Phi"
+},
+{
+"value": "🇨🇬",
+"name": "flag: Congo - Brazzaville | cờ: Congo - Brazzaville"
+},
+{
+"value": "🇨🇭",
+"name": "flag: Switzerland | cờ: Thụy Sĩ"
+},
+{
+"value": "🇨🇮",
+"name": "flag: Côte d’Ivoire | cờ: Côte d’Ivoire"
+},
+{
+"value": "🇨🇰",
+"name": "flag: Cook Islands | cờ: Quần đảo Cook"
+},
+{
+"value": "🇨🇱",
+"name": "flag: Chile | cờ: Chile"
+},
+{
+"value": "🇨🇲",
+"name": "flag: Cameroon | cờ: Cameroon"
+},
+{
+"value": "🇨🇳",
+"name": "flag: China | cờ: Trung Quốc"
+},
+{
+"value": "🇨🇴",
+"name": "flag: Colombia | cờ: Colombia"
+},
+{
+"value": "🇨🇵",
+"name": "flag: Clipperton Island | cờ: Đảo Clipperton"
+},
+{
+"value": "🇨🇷",
+"name": "flag: Costa Rica | cờ: Costa Rica"
+},
+{
+"value": "🇨🇺",
+"name": "flag: Cuba | cờ: Cuba"
+},
+{
+"value": "🇨🇻",
+"name": "flag: Cape Verde | cờ: Cape Verde"
+},
+{
+"value": "🇨🇼",
+"name": "flag: Curaçao | cờ: Curaçao"
+},
+{
+"value": "🇨🇽",
+"name": "flag: Christmas Island | cờ: Đảo Giáng Sinh"
+},
+{
+"value": "🇨🇾",
+"name": "flag: Cyprus | cờ: Síp"
+},
+{
+"value": "🇨🇿",
+"name": "flag: Czechia | cờ: Séc"
+},
+{
+"value": "🇩🇪",
+"name": "flag: Germany | cờ: Đức"
+},
+{
+"value": "🇩🇬",
+"name": "flag: Diego Garcia | cờ: Diego Garcia"
+},
+{
+"value": "🇩🇯",
+"name": "flag: Djibouti | cờ: Djibouti"
+},
+{
+"value": "🇩🇰",
+"name": "flag: Denmark | cờ: Đan Mạch"
+},
+{
+"value": "🇩🇲",
+"name": "flag: Dominica | cờ: Dominica"
+},
+{
+"value": "🇩🇴",
+"name": "flag: Dominican Republic | cờ: Cộng hòa Dominica"
+},
+{
+"value": "🇩🇿",
+"name": "flag: Algeria | cờ: Algeria"
+},
+{
+"value": "🇪🇦",
+"name": "flag: Ceuta & Melilla | cờ: Ceuta và Melilla"
+},
+{
+"value": "🇪🇨",
+"name": "flag: Ecuador | cờ: Ecuador"
+},
+{
+"value": "🇪🇪",
+"name": "flag: Estonia | cờ: Estonia"
+},
+{
+"value": "🇪🇬",
+"name": "flag: Egypt | cờ: Ai Cập"
+},
+{
+"value": "🇪🇭",
+"name": "flag: Western Sahara | cờ: Tây Sahara"
+},
+{
+"value": "🇪🇷",
+"name": "flag: Eritrea | cờ: Eritrea"
+},
+{
+"value": "🇪🇸",
+"name": "flag: Spain | cờ: Tây Ban Nha"
+},
+{
+"value": "🇪🇹",
+"name": "flag: Ethiopia | cờ: Ethiopia"
+},
+{
+"value": "🇪🇺",
+"name": "flag: European Union | cờ: Liên Minh Châu Âu"
+},
+{
+"value": "🇫🇮",
+"name": "flag: Finland | cờ: Phần Lan"
+},
+{
+"value": "🇫🇯",
+"name": "flag: Fiji | cờ: Fiji"
+},
+{
+"value": "🇫🇰",
+"name": "flag: Falkland Islands | cờ: Quần đảo Falkland"
+},
+{
+"value": "🇫🇲",
+"name": "flag: Micronesia | cờ: Micronesia"
+},
+{
+"value": "🇫🇴",
+"name": "flag: Faroe Islands | cờ: Quần đảo Faroe"
+},
+{
+"value": "🇫🇷",
+"name": "flag: France | cờ: Pháp"
+},
+{
+"value": "🇬🇦",
+"name": "flag: Gabon | cờ: Gabon"
+},
+{
+"value": "🇬🇧",
+"name": "flag: United Kingdom | cờ: Vương quốc Anh"
+},
+{
+"value": "🇬🇩",
+"name": "flag: Grenada | cờ: Grenada"
+},
+{
+"value": "🇬🇪",
+"name": "flag: Georgia | cờ: Georgia"
+},
+{
+"value": "🇬🇫",
+"name": "flag: French Guiana | cờ: Guiana thuộc Pháp"
+},
+{
+"value": "🇬🇬",
+"name": "flag: Guernsey | cờ: Guernsey"
+},
+{
+"value": "🇬🇭",
+"name": "flag: Ghana | cờ: Ghana"
+},
+{
+"value": "🇬🇮",
+"name": "flag: Gibraltar | cờ: Gibraltar"
+},
+{
+"value": "🇬🇱",
+"name": "flag: Greenland | cờ: Greenland"
+},
+{
+"value": "🇬🇲",
+"name": "flag: Gambia | cờ: Gambia"
+},
+{
+"value": "🇬🇳",
+"name": "flag: Guinea | cờ: Guinea"
+},
+{
+"value": "🇬🇵",
+"name": "flag: Guadeloupe | cờ: Guadeloupe"
+},
+{
+"value": "🇬🇶",
+"name": "flag: Equatorial Guinea | cờ: Guinea Xích Đạo"
+},
+{
+"value": "🇬🇷",
+"name": "flag: Greece | cờ: Hy Lạp"
+},
+{
+"value": "🇬🇸",
+"name": "flag: South Georgia & South Sandwich Islands | cờ: Nam Georgia & Quần đảo Nam Sandwich"
+},
+{
+"value": "🇬🇹",
+"name": "flag: Guatemala | cờ: Guatemala"
+},
+{
+"value": "🇬🇺",
+"name": "flag: Guam | cờ: Guam"
+},
+{
+"value": "🇬🇼",
+"name": "flag: Guinea-Bissau | cờ: Guinea-Bissau"
+},
+{
+"value": "🇬🇾",
+"name": "flag: Guyana | cờ: Guyana"
+},
+{
+"value": "🇭🇰",
+"name": "flag: Hong Kong SAR China | cờ: Đặc khu Hành chính Hồng Kông, Trung Quốc"
+},
+{
+"value": "🇭🇲",
+"name": "flag: Heard Island & McDonald Islands | cờ: Quần đảo Heard và McDonald"
+},
+{
+"value": "🇭🇳",
+"name": "flag: Honduras | cờ: Honduras"
+},
+{
+"value": "🇭🇷",
+"name": "flag: Croatia | cờ: Croatia"
+},
+{
+"value": "🇭🇹",
+"name": "flag: Haiti | cờ: Haiti"
+},
+{
+"value": "🇭🇺",
+"name": "flag: Hungary | cờ: Hungary"
+},
+{
+"value": "🇮🇨",
+"name": "flag: Canary Islands | cờ: Quần đảo Canary"
+},
+{
+"value": "🇮🇩",
+"name": "flag: Indonesia | cờ: Indonesia"
+},
+{
+"value": "🇮🇪",
+"name": "flag: Ireland | cờ: Ireland"
+},
+{
+"value": "🇮🇱",
+"name": "flag: Israel | cờ: Israel"
+},
+{
+"value": "🇮🇲",
+"name": "flag: Isle of Man | cờ: Đảo Man"
+},
+{
+"value": "🇮🇳",
+"name": "flag: India | cờ: Ấn Độ"
+},
+{
+"value": "🇮🇴",
+"name": "flag: British Indian Ocean Territory | cờ: Lãnh thổ Ấn Độ Dương thuộc Anh"
+},
+{
+"value": "🇮🇶",
+"name": "flag: Iraq | cờ: Iraq"
+},
+{
+"value": "🇮🇷",
+"name": "flag: Iran | cờ: Iran"
+},
+{
+"value": "🇮🇸",
+"name": "flag: Iceland | cờ: Iceland"
+},
+{
+"value": "🇮🇹",
+"name": "flag: Italy | cờ: Italy"
+},
+{
+"value": "🇯🇪",
+"name": "flag: Jersey | cờ: Jersey"
+},
+{
+"value": "🇯🇲",
+"name": "flag: Jamaica | cờ: Jamaica"
+},
+{
+"value": "🇯🇴",
+"name": "flag: Jordan | cờ: Jordan"
+},
+{
+"value": "🇯🇵",
+"name": "flag: Japan | cờ: Nhật Bản"
+},
+{
+"value": "🇰🇪",
+"name": "flag: Kenya | cờ: Kenya"
+},
+{
+"value": "🇰🇬",
+"name": "flag: Kyrgyzstan | cờ: Kyrgyzstan"
+},
+{
+"value": "🇰🇭",
+"name": "flag: Cambodia | cờ: Campuchia"
+},
+{
+"value": "🇰🇮",
+"name": "flag: Kiribati | cờ: Kiribati"
+},
+{
+"value": "🇰🇲",
+"name": "flag: Comoros | cờ: Comoros"
+},
+{
+"value": "🇰🇳",
+"name": "flag: St. Kitts & Nevis | cờ: St. Kitts và Nevis"
+},
+{
+"value": "🇰🇵",
+"name": "flag: North Korea | cờ: Triều Tiên"
+},
+{
+"value": "🇰🇷",
+"name": "flag: South Korea | cờ: Hàn Quốc"
+},
+{
+"value": "🇰🇼",
+"name": "flag: Kuwait | cờ: Kuwait"
+},
+{
+"value": "🇰🇾",
+"name": "flag: Cayman Islands | cờ: Quần đảo Cayman"
+},
+{
+"value": "🇰🇿",
+"name": "flag: Kazakhstan | cờ: Kazakhstan"
+},
+{
+"value": "🇱🇦",
+"name": "flag: Laos | cờ: Lào"
+},
+{
+"value": "🇱🇧",
+"name": "flag: Lebanon | cờ: Li-băng"
+},
+{
+"value": "🇱🇨",
+"name": "flag: St. Lucia | cờ: St. Lucia"
+},
+{
+"value": "🇱🇮",
+"name": "flag: Liechtenstein | cờ: Liechtenstein"
+},
+{
+"value": "🇱🇰",
+"name": "flag: Sri Lanka | cờ: Sri Lanka"
+},
+{
+"value": "🇱🇷",
+"name": "flag: Liberia | cờ: Liberia"
+},
+{
+"value": "🇱🇸",
+"name": "flag: Lesotho | cờ: Lesotho"
+},
+{
+"value": "🇱🇹",
+"name": "flag: Lithuania | cờ: Litva"
+},
+{
+"value": "🇱🇺",
+"name": "flag: Luxembourg | cờ: Luxembourg"
+},
+{
+"value": "🇱🇻",
+"name": "flag: Latvia | cờ: Latvia"
+},
+{
+"value": "🇱🇾",
+"name": "flag: Libya | cờ: Libya"
+},
+{
+"value": "🇲🇦",
+"name": "flag: Morocco | cờ: Ma-rốc"
+},
+{
+"value": "🇲🇨",
+"name": "flag: Monaco | cờ: Monaco"
+},
+{
+"value": "🇲🇩",
+"name": "flag: Moldova | cờ: Moldova"
+},
+{
+"value": "🇲🇪",
+"name": "flag: Montenegro | cờ: Montenegro"
+},
+{
+"value": "🇲🇫",
+"name": "flag: St. Martin | cờ: St. Martin"
+},
+{
+"value": "🇲🇬",
+"name": "flag: Madagascar | cờ: Madagascar"
+},
+{
+"value": "🇲🇭",
+"name": "flag: Marshall Islands | cờ: Quần đảo Marshall"
+},
+{
+"value": "🇲🇰",
+"name": "flag: North Macedonia | cờ: Bắc Macedonia"
+},
+{
+"value": "🇲🇱",
+"name": "flag: Mali | cờ: Mali"
+},
+{
+"value": "🇲🇲",
+"name": "flag: Myanmar (Burma) | cờ: Myanmar (Miến Điện)"
+},
+{
+"value": "🇲🇳",
+"name": "flag: Mongolia | cờ: Mông Cổ"
+},
+{
+"value": "🇲🇴",
+"name": "flag: Macao SAR China | cờ: Đặc khu Hành chính Macao, Trung Quốc"
+},
+{
+"value": "🇲🇵",
+"name": "flag: Northern Mariana Islands | cờ: Quần đảo Bắc Mariana"
+},
+{
+"value": "🇲🇶",
+"name": "flag: Martinique | cờ: Martinique"
+},
+{
+"value": "🇲🇷",
+"name": "flag: Mauritania | cờ: Mauritania"
+},
+{
+"value": "🇲🇸",
+"name": "flag: Montserrat | cờ: Montserrat"
+},
+{
+"value": "🇲🇹",
+"name": "flag: Malta | cờ: Malta"
+},
+{
+"value": "🇲🇺",
+"name": "flag: Mauritius | cờ: Mauritius"
+},
+{
+"value": "🇲🇻",
+"name": "flag: Maldives | cờ: Maldives"
+},
+{
+"value": "🇲🇼",
+"name": "flag: Malawi | cờ: Malawi"
+},
+{
+"value": "🇲🇽",
+"name": "flag: Mexico | cờ: Mexico"
+},
+{
+"value": "🇲🇾",
+"name": "flag: Malaysia | cờ: Malaysia"
+},
+{
+"value": "🇲🇿",
+"name": "flag: Mozambique | cờ: Mozambique"
+},
+{
+"value": "🇳🇦",
+"name": "flag: Namibia | cờ: Namibia"
+},
+{
+"value": "🇳🇨",
+"name": "flag: New Caledonia | cờ: New Caledonia"
+},
+{
+"value": "🇳🇪",
+"name": "flag: Niger | cờ: Niger"
+},
+{
+"value": "🇳🇫",
+"name": "flag: Norfolk Island | cờ: Đảo Norfolk"
+},
+{
+"value": "🇳🇬",
+"name": "flag: Nigeria | cờ: Nigeria"
+},
+{
+"value": "🇳🇮",
+"name": "flag: Nicaragua | cờ: Nicaragua"
+},
+{
+"value": "🇳🇱",
+"name": "flag: Netherlands | cờ: Hà Lan"
+},
+{
+"value": "🇳🇴",
+"name": "flag: Norway | cờ: Na Uy"
+},
+{
+"value": "🇳🇵",
+"name": "flag: Nepal | cờ: Nepal"
+},
+{
+"value": "🇳🇷",
+"name": "flag: Nauru | cờ: Nauru"
+},
+{
+"value": "🇳🇺",
+"name": "flag: Niue | cờ: Niue"
+},
+{
+"value": "🇳🇿",
+"name": "flag: New Zealand | cờ: New Zealand"
+},
+{
+"value": "🇴🇲",
+"name": "flag: Oman | cờ: Oman"
+},
+{
+"value": "🇵🇦",
+"name": "flag: Panama | cờ: Panama"
+},
+{
+"value": "🇵🇪",
+"name": "flag: Peru | cờ: Peru"
+},
+{
+"value": "🇵🇫",
+"name": "flag: French Polynesia | cờ: Polynesia thuộc Pháp"
+},
+{
+"value": "🇵🇬",
+"name": "flag: Papua New Guinea | cờ: Papua New Guinea"
+},
+{
+"value": "🇵🇭",
+"name": "flag: Philippines | cờ: Philippines"
+},
+{
+"value": "🇵🇰",
+"name": "flag: Pakistan | cờ: Pakistan"
+},
+{
+"value": "🇵🇱",
+"name": "flag: Poland | cờ: Ba Lan"
+},
+{
+"value": "🇵🇲",
+"name": "flag: St. Pierre & Miquelon | cờ: Saint Pierre và Miquelon"
+},
+{
+"value": "🇵🇳",
+"name": "flag: Pitcairn Islands | cờ: Quần đảo Pitcairn"
+},
+{
+"value": "🇵🇷",
+"name": "flag: Puerto Rico | cờ: Puerto Rico"
+},
+{
+"value": "🇵🇸",
+"name": "flag: Palestinian Territories | cờ: Lãnh thổ Palestine"
+},
+{
+"value": "🇵🇹",
+"name": "flag: Portugal | cờ: Bồ Đào Nha"
+},
+{
+"value": "🇵🇼",
+"name": "flag: Palau | cờ: Palau"
+},
+{
+"value": "🇵🇾",
+"name": "flag: Paraguay | cờ: Paraguay"
+},
+{
+"value": "🇶🇦",
+"name": "flag: Qatar | cờ: Qatar"
+},
+{
+"value": "🇷🇪",
+"name": "flag: Réunion | cờ: Réunion"
+},
+{
+"value": "🇷🇴",
+"name": "flag: Romania | cờ: Romania"
+},
+{
+"value": "🇷🇸",
+"name": "flag: Serbia | cờ: Serbia"
+},
+{
+"value": "🇷🇺",
+"name": "flag: Russia | cờ: Nga"
+},
+{
+"value": "🇷🇼",
+"name": "flag: Rwanda | cờ: Rwanda"
+},
+{
+"value": "🇸🇦",
+"name": "flag: Saudi Arabia | cờ: Ả Rập Xê-út"
+},
+{
+"value": "🇸🇧",
+"name": "flag: Solomon Islands | cờ: Quần đảo Solomon"
+},
+{
+"value": "🇸🇨",
+"name": "flag: Seychelles | cờ: Seychelles"
+},
+{
+"value": "🇸🇩",
+"name": "flag: Sudan | cờ: Sudan"
+},
+{
+"value": "🇸🇪",
+"name": "flag: Sweden | cờ: Thụy Điển"
+},
+{
+"value": "🇸🇬",
+"name": "flag: Singapore | cờ: Singapore"
+},
+{
+"value": "🇸🇭",
+"name": "flag: St. Helena, Ascension & Tristan da Cunha | cờ: St. Helena"
+},
+{
+"value": "🇸🇮",
+"name": "flag: Slovenia | cờ: Slovenia"
+},
+{
+"value": "🇸🇯",
+"name": "flag: Svalbard & Jan Mayen | cờ: Svalbard và Jan Mayen"
+},
+{
+"value": "🇸🇰",
+"name": "flag: Slovakia | cờ: Slovakia"
+},
+{
+"value": "🇸🇱",
+"name": "flag: Sierra Leone | cờ: Sierra Leone"
+},
+{
+"value": "🇸🇲",
+"name": "flag: San Marino | cờ: San Marino"
+},
+{
+"value": "🇸🇳",
+"name": "flag: Senegal | cờ: Senegal"
+},
+{
+"value": "🇸🇴",
+"name": "flag: Somalia | cờ: Somalia"
+},
+{
+"value": "🇸🇷",
+"name": "flag: Suriname | cờ: Suriname"
+},
+{
+"value": "🇸🇸",
+"name": "flag: South Sudan | cờ: Nam Sudan"
+},
+{
+"value": "🇸🇹",
+"name": "flag: São Tomé & Príncipe | cờ: São Tomé và Príncipe"
+},
+{
+"value": "🇸🇻",
+"name": "flag: El Salvador | cờ: El Salvador"
+},
+{
+"value": "🇸🇽",
+"name": "flag: Sint Maarten | cờ: Sint Maarten"
+},
+{
+"value": "🇸🇾",
+"name": "flag: Syria | cờ: Syria"
+},
+{
+"value": "🇸🇿",
+"name": "flag: Eswatini | cờ: Eswatini"
+},
+{
+"value": "🇹🇦",
+"name": "flag: Tristan da Cunha | cờ: Tristan da Cunha"
+},
+{
+"value": "🇹🇨",
+"name": "flag: Turks & Caicos Islands | cờ: Quần đảo Turks và Caicos"
+},
+{
+"value": "🇹🇩",
+"name": "flag: Chad | cờ: Chad"
+},
+{
+"value": "🇹🇫",
+"name": "flag: French Southern and Antarctic Lands | cờ: Lãnh thổ phía Nam Thuộc Pháp"
+},
+{
+"value": "🇹🇬",
+"name": "flag: Togo | cờ: Togo"
+},
+{
+"value": "🇹🇭",
+"name": "flag: Thailand | cờ: Thái Lan"
+},
+{
+"value": "🇹🇯",
+"name": "flag: Tajikistan | cờ: Tajikistan"
+},
+{
+"value": "🇹🇰",
+"name": "flag: Tokelau | cờ: Tokelau"
+},
+{
+"value": "🇹🇱",
+"name": "flag: Timor-Leste | cờ: Timor-Leste"
+},
+{
+"value": "🇹🇲",
+"name": "flag: Turkmenistan | cờ: Turkmenistan"
+},
+{
+"value": "🇹🇳",
+"name": "flag: Tunisia | cờ: Tunisia"
+},
+{
+"value": "🇹🇴",
+"name": "flag: Tonga | cờ: Tonga"
+},
+{
+"value": "🇹🇷",
+"name": "flag: Türkiye | cờ: Thổ Nhĩ Kỳ"
+},
+{
+"value": "🇹🇹",
+"name": "flag: Trinidad & Tobago | cờ: Trinidad và Tobago"
+},
+{
+"value": "🇹🇻",
+"name": "flag: Tuvalu | cờ: Tuvalu"
+},
+{
+"value": "🇹🇼",
+"name": "flag: Taiwan | cờ: Đài Loan"
+},
+{
+"value": "🇹🇿",
+"name": "flag: Tanzania | cờ: Tanzania"
+},
+{
+"value": "🇺🇦",
+"name": "flag: Ukraine | cờ: Ukraina"
+},
+{
+"value": "🇺🇬",
+"name": "flag: Uganda | cờ: Uganda"
+},
+{
+"value": "🇺🇲",
+"name": "flag: U.S. Outlying Islands | cờ: Các tiểu đảo xa của Hoa Kỳ"
+},
+{
+"value": "🇺🇳",
+"name": "flag: United Nations | cờ: Liên hợp quốc"
+},
+{
+"value": "🇺🇸",
+"name": "flag: United States | cờ: Hoa Kỳ"
+},
+{
+"value": "🇺🇾",
+"name": "flag: Uruguay | cờ: Uruguay"
+},
+{
+"value": "🇺🇿",
+"name": "flag: Uzbekistan | cờ: Uzbekistan"
+},
+{
+"value": "🇻🇦",
+"name": "flag: Vatican City | cờ: Thành Vatican"
+},
+{
+"value": "🇻🇨",
+"name": "flag: St. Vincent & Grenadines | cờ: St. Vincent và Grenadines"
+},
+{
+"value": "🇻🇪",
+"name": "flag: Venezuela | cờ: Venezuela"
+},
+{
+"value": "🇻🇬",
+"name": "flag: British Virgin Islands | cờ: Quần đảo Virgin thuộc Anh"
+},
+{
+"value": "🇻🇮",
+"name": "flag: U.S. Virgin Islands | cờ: Quần đảo Virgin thuộc Hoa Kỳ"
+},
+{
+"value": "🇻🇳",
+"name": "flag: Vietnam | cờ: Việt Nam"
+},
+{
+"value": "🇻🇺",
+"name": "flag: Vanuatu | cờ: Vanuatu"
+},
+{
+"value": "🇼🇫",
+"name": "flag: Wallis & Futuna | cờ: Wallis và Futuna"
+},
+{
+"value": "🇼🇸",
+"name": "flag: Samoa | cờ: Samoa"
+},
+{
+"value": "🇽🇰",
+"name": "flag: Kosovo | cờ: Kosovo"
+},
+{
+"value": "🇾🇪",
+"name": "flag: Yemen | cờ: Yemen"
+},
+{
+"value": "🇾🇹",
+"name": "flag: Mayotte | cờ: Mayotte"
+},
+{
+"value": "🇿🇦",
+"name": "flag: South Africa | cờ: Nam Phi"
+},
+{
+"value": "🇿🇲",
+"name": "flag: Zambia | cờ: Zambia"
+},
+{
+"value": "🇿🇼",
+"name": "flag: Zimbabwe | cờ: Zimbabwe"
+},
+{
+"value": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+"name": "flag: England | cờ: Anh Quốc"
+},
+{
+"value": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+"name": "flag: Scotland | cờ: Scotland"
+},
+{
+"value": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+"name": "flag: Wales | cờ: Xứ Wales"
+}
 ]
