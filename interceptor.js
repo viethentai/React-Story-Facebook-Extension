@@ -36,19 +36,13 @@
     return "";
   }
 
-  function getFriendlyName(bodyText) {
-    if (!bodyText) return "";
-    try {
-      const params = new URLSearchParams(bodyText);
-      return (
-        params.get("fb_api_req_friendly_name") ||
-        params.get("doc_id") ||
-        ""
-      );
-    } catch {
-      const match = bodyText.match(/fb_api_req_friendly_name=([^&]+)/);
-      return match ? decodeURIComponent(match[1]) : "";
-    }
+  // Chỉ lấy tên request và doc_id, không dò trong nội dung còn lại.
+  function getRequestIds(bodyText) {
+    const params = new URLSearchParams(bodyText);
+    return {
+      name: params.get("fb_api_req_friendly_name") || "",
+      docId: params.get("doc_id") || ""
+    };
   }
 
   function shouldBlock(url, bodyText) {
@@ -56,17 +50,18 @@
     if (!isGraphQLUrl(url)) return { block: false, reason: "" };
     if (!bodyText) return { block: false, reason: "" };
 
-    const lowerBody = bodyText.toLowerCase();
-    const friendlyName = getFriendlyName(bodyText);
+    const { name, docId } = getRequestIds(bodyText);
+    const lowerName = name.toLowerCase();
 
     for (const rawKeyword of state.keywords) {
       const keyword = rawKeyword.trim();
       if (!keyword) continue;
-      if (lowerBody.includes(keyword.toLowerCase())) {
-        return {
-          block: true,
-          reason: friendlyName || keyword
-        };
+      // Số là doc_id (phải khớp đúng), chữ là (một phần) tên request.
+      const matched = /^\d+$/.test(keyword)
+        ? docId === keyword
+        : lowerName.includes(keyword.toLowerCase());
+      if (matched) {
+        return { block: true, reason: name || keyword };
       }
     }
 
