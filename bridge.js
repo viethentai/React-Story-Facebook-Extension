@@ -15,8 +15,8 @@
       {
         source: "fb-story-stealth-bridge",
         type: "CONFIG",
-        stealthEnabled: config.stealthEnabled,
-        stealthKeywords: config.stealthKeywords
+        enabled: config.stealthEnabled,
+        keywords: config.stealthKeywords
       },
       window.location.origin
     );
@@ -51,7 +51,7 @@
     if (data.type === "BLOCKED") {
       chrome.storage.local.get({ stealthBlockedCount: 0 }, (stored) => {
         chrome.storage.local.set({
-          stealthBlockedCount: (stored.blockedCount || 0) + 1
+          stealthBlockedCount: (stored.stealthBlockedCount || 0) + 1
         });
       });
     }
