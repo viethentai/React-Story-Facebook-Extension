@@ -1,5 +1,4 @@
 const FACEBOOK_ORIGIN = "https://www.facebook.com/";
-const STORY_PATH_TOKEN = "/stories/";
 const RECENT_EMOJIS_LIMIT = 12;
 const AUDIO_DB_NAME = "popup-media-db";
 const AUDIO_STORE_NAME = "tracks";
@@ -13,8 +12,10 @@ const ENGLISH = {
   "Đang bật": "On", "Đã tắt": "Off", "Request đã chặn": "Blocked requests", "Đặt lại": "Reset", "Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)": "Keywords / doc_id to block (one per line)", "Lưu từ khóa": "Save keywords",
   "Thả cảm xúc, trả lời hoặc bấm sticker thì chủ story vẫn thấy.": "Reactions, replies and sticker taps are still visible to the poster.",
   "Story & Chat Toolkit": "Story & Chat Toolkit",
-  "Công cụ Story và Chat cho Facebook": "Story and Chat tools for Facebook",
   "Trạng thái tab hiện tại": "Current tab status", "Đang kiểm tra": "Checking", "Chưa xác định": "Unknown",
+  "Tải lại tab Story": "Reload the Story tab",
+  "Trang chat Facebook": "Facebook chat page", "Chống thu hồi tin nhắn đang bật.": "Anti-unsend is on.", "Chống thu hồi tin nhắn đang tắt.": "Anti-unsend is off.", "Chức năng chat nằm trong tab Message.": "Chat tools are in the Message tab.", "Trang Facebook": "Facebook page", "Mở Story hoặc trang chat để dùng công cụ.": "Open a Story or chat page to use the tools.",
+  "Messenger": "Messenger", "Chặn báo đã xem đang bật.": "Seen blocking is on.", "Chặn báo đã xem đang tắt.": "Seen blocking is off.", "Trang không được hỗ trợ": "Unsupported page", "Mở Facebook để dùng extension.": "Open Facebook to use the extension.",
   "Tab": "Tab", "Điều khiển": "Controls", "Cài đặt": "Settings", "Làm mới": "Refresh",
   "Tìm emoji hoặc dán trực tiếp ký tự…": "Find an emoji or paste a character…", "Gần đây": "Recent", "Kho emoji": "Emoji library",
   "Chọn một emoji để gửi reaction cho story đang mở.": "Choose an emoji to react to the open story.",
@@ -40,6 +41,11 @@ const state = {
   recentEmojis: [],
   isOnFacebook: false,
   isOnStory: false,
+  isOnMessages: false,
+  isOnMessenger: false,
+  isPageConnected: false,
+  stealthEnabled: true,
+  antiUnsendEnabled: false,
   isPopupBusy: false,
   pageTheme: "light",
   effectiveTheme: "light",
@@ -544,20 +550,35 @@ async function loadSettings() {
 async function refreshActiveTabState(showMessage = false) {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   state.activeTab = tab || null;
-  state.isOnFacebook = Boolean(tab?.url?.startsWith(FACEBOOK_ORIGIN));
-  state.isOnStory = Boolean(tab?.url?.includes(STORY_PATH_TOKEN));
+  let url = null;
+  try {
+    url = tab?.url ? new URL(tab.url) : null;
+  } catch (error) {
+    url = null;
+  }
+  const hostname = url?.hostname.toLowerCase() || "";
+  state.isOnFacebook = hostname === "facebook.com" || hostname.endsWith(".facebook.com");
+  state.isOnStory = url?.protocol === "https:" && hostname === "www.facebook.com" && /^\/stories(?:\/|$)/.test(url.pathname);
+  state.isOnMessages = state.isOnFacebook && url.pathname.startsWith("/messages");
+  state.isOnMessenger = hostname === "messenger.com" || hostname.endsWith(".messenger.com");
+  const storedFeatures = await chrome.storage.local.get({ stealthEnabled: true, antiUnsendEnabled: false });
+  state.stealthEnabled = Boolean(storedFeatures.stealthEnabled);
+  state.antiUnsendEnabled = Boolean(storedFeatures.antiUnsendEnabled);
 
-  await refreshPageTheme();
+  const context = await refreshPageTheme();
+  state.isPageConnected = context?.status === "ok";
   updateThemeModeUI();
   applyEffectiveTheme();
   renderPageState();
   updateControls();
 
   if (showMessage) {
-    if (state.isOnStory) {
+    if (state.isOnStory && state.isPageConnected) {
       setMessage("Tab story đã sẵn sàng. Chọn emoji để gửi reaction.", "success");
+    } else if (state.isOnStory) {
+      setMessage("Không thể kết nối với tab này. Hãy mở Facebook Story và tải lại trang.", "warning");
     } else if (state.isOnFacebook) {
-      setMessage("Bạn đang ở Facebook nhưng chưa mở story.", "warning");
+      setMessage(state.isOnMessages ? "Chức năng chat nằm trong tab Message." : "Bạn đang ở Facebook nhưng chưa mở story.", "warning");
     } else {
       setMessage("Popup chỉ hoạt động khi tab hiện tại là Facebook Story.", "warning");
     }
@@ -575,6 +596,7 @@ async function refreshPageTheme() {
   }
 
   state.effectiveTheme = state.themePreference === "auto" ? state.pageTheme : state.themePreference;
+  return context;
 }
 
 function applyEffectiveTheme() {
@@ -1097,26 +1119,40 @@ function renderPageState() {
   }
 
   if (state.isOnStory) {
-    elements.pageStatus.textContent = t("Sẵn sàng gửi reaction");
-    elements.pageStatus.className = "status-pill ready";
+    elements.pageStatus.textContent = t(state.isPageConnected ? "Sẵn sàng gửi reaction" : "Tải lại tab Story");
+    elements.pageStatus.className = `status-pill ${state.isPageConnected ? "ready" : "warning"}`;
     elements.pageMeta.textContent = "Facebook Story";
     return;
   }
 
-  if (state.isOnFacebook) {
-    elements.pageStatus.textContent = t("Đang ở Facebook");
-    elements.pageStatus.className = "status-pill warning";
-    elements.pageMeta.textContent = t("Hãy mở một story");
+  if (state.isOnMessages) {
+    elements.pageStatus.textContent = t("Trang chat Facebook");
+    elements.pageStatus.className = `status-pill ${state.antiUnsendEnabled ? "ready" : "warning"}`;
+    elements.pageMeta.textContent = t(state.antiUnsendEnabled ? "Chống thu hồi tin nhắn đang bật." : "Chống thu hồi tin nhắn đang tắt.");
     return;
   }
 
-  elements.pageStatus.textContent = t("Sai ngữ cảnh");
+  if (state.isOnMessenger) {
+    elements.pageStatus.textContent = t("Messenger");
+    elements.pageStatus.className = `status-pill ${state.stealthEnabled ? "ready" : "warning"}`;
+    elements.pageMeta.textContent = t(state.stealthEnabled ? "Chặn báo đã xem đang bật." : "Chặn báo đã xem đang tắt.");
+    return;
+  }
+
+  if (state.isOnFacebook) {
+    elements.pageStatus.textContent = t("Trang Facebook");
+    elements.pageStatus.className = "status-pill warning";
+    elements.pageMeta.textContent = t("Mở Story hoặc trang chat để dùng công cụ.");
+    return;
+  }
+
+  elements.pageStatus.textContent = t("Trang không được hỗ trợ");
   elements.pageStatus.className = "status-pill error";
-  elements.pageMeta.textContent = shortenUrl(state.activeTab.url);
+  elements.pageMeta.textContent = t("Mở Facebook để dùng extension.");
 }
 
 function updateControls() {
-  const disabled = !state.isOnStory || state.isPopupBusy;
+  const disabled = !state.isOnStory || !state.isPageConnected || state.isPopupBusy;
   elements.search.disabled = state.allEmojis.length === 0;
   elements.refreshStatus.disabled = state.isPopupBusy;
   elements.openStory.disabled = state.isPopupBusy;
@@ -1156,7 +1192,7 @@ function renderEmojiGrid() {
     button.className = "emoji-btn";
     button.textContent = emoji.value;
     button.title = emoji.name || emoji.value;
-    button.disabled = !state.isOnStory || state.isPopupBusy;
+    button.disabled = !state.isOnStory || !state.isPageConnected || state.isPopupBusy;
     button.addEventListener("click", () => triggerReaction(emoji.value));
     fragment.appendChild(button);
   });
@@ -1180,7 +1216,7 @@ function renderRecentEmojis() {
     button.className = "recent-btn";
     button.textContent = value;
     button.title = t(`Gửi lại ${value}`);
-    button.disabled = !state.isOnStory || state.isPopupBusy;
+    button.disabled = !state.isOnStory || !state.isPageConnected || state.isPopupBusy;
     button.addEventListener("click", () => triggerReaction(value));
     fragment.appendChild(button);
   });
@@ -1189,7 +1225,7 @@ function renderRecentEmojis() {
 }
 
 async function triggerReaction(emoji) {
-  if (!state.isOnStory || !state.activeTab?.id) {
+  if (!state.isOnStory || !state.isPageConnected || !state.activeTab?.id) {
     setMessage("Mở một Facebook Story trước khi gửi reaction.", "warning");
     return;
   }
