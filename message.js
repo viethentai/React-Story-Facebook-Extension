@@ -1,7 +1,7 @@
 // Chống thu hồi: giữ tạm nội dung tin đã hiện, chỉ trong bộ nhớ của tab (đóng tab là mất).
 (() => {
-  const UNSENT = /(đã thu hồi (một )?tin nhắn|tin nhắn đã (được |bị )?thu hồi|unsent a message|message was unsent)/i;
-  const OWN = /^\s*(bạn đã thu hồi|you unsent)/i;
+  const UNSENT = /(đã (xóa|xoá|thu hồi|gỡ) (một )?tin nhắn|tin nhắn đã (được |bị )?thu hồi|(unsent|removed) a message|message was unsent)/i;
+  const OWN = /(bạn đã (xóa|xoá|thu hồi|gỡ)|you (unsent|removed))/i;
   const NOTE = "react-unsent-note";
 
   let enabled = false;
@@ -64,8 +64,8 @@
     const rows = [...document.querySelectorAll('[role="main"] [role="row"]')];
     rows.forEach((row, index) => {
       const current = read(row);
-      if (current.text.length < 120 && UNSENT.test(current.text)) {
-        if (OWN.test(current.text) || row.querySelector(`.${NOTE}`)) return;
+      if (current.text.length < 120 && UNSENT.test(current.text.normalize("NFC"))) {
+        if (OWN.test(current.text.normalize("NFC")) || row.querySelector(`.${NOTE}`)) return;
         const saved = cache.get(row) || findReplaced(rows, index);
         if (saved) {
           cache.set(row, saved);
