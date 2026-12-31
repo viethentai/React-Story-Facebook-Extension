@@ -108,6 +108,7 @@ function cacheElements() {
   elements.message = document.getElementById("message");
   elements.toggle = document.getElementById("toggle-ui");
   elements.pageStatus = document.getElementById("page-status");
+  elements.pageStatusLabel = document.getElementById("page-status-label");
   elements.refreshStatus = document.getElementById("refresh-status");
   elements.openStory = document.getElementById("open-story");
   elements.themeModeToggle = document.getElementById("theme-mode-toggle");
@@ -1112,7 +1113,7 @@ function dataUrlToBytes(dataUrl) {
 
 function renderPageState() {
   if (!state.activeTab?.url) {
-    elements.pageStatus.textContent = t("Không tìm thấy tab");
+    elements.pageStatusLabel.textContent = t("Không tìm thấy tab");
     elements.pageStatus.className = "status-pill error";
     return;
   }
@@ -1121,7 +1122,7 @@ function renderPageState() {
   try {
     url = new URL(state.activeTab.url);
   } catch (error) {
-    elements.pageStatus.textContent = t("Không tìm thấy tab");
+    elements.pageStatusLabel.textContent = t("Không tìm thấy tab");
     elements.pageStatus.className = "status-pill error";
     return;
   }
@@ -1129,30 +1130,30 @@ function renderPageState() {
   const pathname = url.pathname.replace(/\/$/, "");
 
   if (state.isOnStory) {
-    elements.pageStatus.textContent = t("Facebook · Story");
+    elements.pageStatusLabel.textContent = t("Facebook · Story");
     elements.pageStatus.className = `status-pill ${state.isPageConnected ? "ready" : "warning"}`;
     return;
   }
 
   if (state.isOnMessages) {
-    elements.pageStatus.textContent = t("Facebook · Messages");
+    elements.pageStatusLabel.textContent = t("Facebook · Messages");
     elements.pageStatus.className = `status-pill ${state.antiUnsendEnabled ? "ready" : "warning"}`;
     return;
   }
 
   if (state.isOnMessenger) {
-    elements.pageStatus.textContent = pathname ? `${hostname}${pathname}` : hostname;
+    elements.pageStatusLabel.textContent = pathname ? `${hostname}${pathname}` : hostname;
     elements.pageStatus.className = `status-pill ${state.stealthEnabled ? "ready" : "warning"}`;
     return;
   }
 
   if (state.isOnFacebook) {
-    elements.pageStatus.textContent = pathname ? `${hostname}${pathname}` : t("Facebook · Trang chủ");
+    elements.pageStatusLabel.textContent = pathname ? `${hostname}${pathname}` : t("Facebook · Trang chủ");
     elements.pageStatus.className = "status-pill warning";
     return;
   }
 
-  elements.pageStatus.textContent = pathname ? `${hostname}${pathname}` : hostname;
+  elements.pageStatusLabel.textContent = pathname ? `${hostname}${pathname}` : hostname;
   elements.pageStatus.className = "status-pill error";
 }
 
