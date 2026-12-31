@@ -880,6 +880,18 @@
 
           <details class="setting-card">
             <summary class="setting-title">Nâng cao</summary>
+            <div class="setting-row">
+              <div class="setting-copy">
+                <span class="setting-title">Chẩn đoán request chat</span>
+                <span class="setting-help">Bật trước khi mở khung chat, tắt sau khi lấy log. Chỉ lưu tên request và doc_id.</span>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="stealth-diagnostics-toggle">
+                <span class="toggle-track"></span>
+              </label>
+            </div>
+            <textarea id="stealth-diagnostics-output" class="search keyword-input" rows="5" readonly placeholder="Chưa ghi nhận request nào."></textarea>
+            <button id="stealth-diagnostics-clear" class="ghost-btn" type="button">Xóa danh sách</button>
             <label class="setting-help" for="stealth-keywords">Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)</label>
             <textarea id="stealth-keywords" class="search keyword-input" rows="4" spellcheck="false"></textarea>
             <button id="stealth-save" class="action-btn" type="button">Lưu từ khóa</button>
