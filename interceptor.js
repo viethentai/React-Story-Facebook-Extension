@@ -12,8 +12,10 @@
   // Mặc định bật để tránh lọt request trong vài ms đầu trước khi bridge.js gửi config
   const state = {
     enabled: true,
-    keywords: [...DEFAULT_KEYWORDS]
+    keywords: [...DEFAULT_KEYWORDS],
+    diagnosticsEnabled: false
   };
+  const observedRequestKeys = new Set();
 
   function isGraphQLUrl(url) {
     if (!url || typeof url !== "string") return false;
@@ -46,11 +48,26 @@
   }
 
   function shouldBlock(url, bodyText) {
-    if (!state.enabled) return { block: false, reason: "" };
     if (!isGraphQLUrl(url)) return { block: false, reason: "" };
     if (!bodyText) return { block: false, reason: "" };
 
     const { name, docId } = getRequestIds(bodyText);
+    if (state.diagnosticsEnabled && name && /^\d+$/.test(docId)) {
+      const key = `${name}:${docId}`;
+      if (!observedRequestKeys.has(key)) {
+        observedRequestKeys.add(key);
+        if (observedRequestKeys.size > 200) {
+          observedRequestKeys.delete(observedRequestKeys.values().next().value);
+        }
+        window.postMessage({
+          source: "fb-story-stealth-main",
+          type: "OBSERVED_REQUEST",
+          name: name.slice(0, 160),
+          docId: /^\d+$/.test(docId) ? docId : ""
+        }, window.location.origin);
+      }
+    }
+    if (!state.enabled) return { block: false, reason: "" };
     const lowerName = name.toLowerCase();
 
     for (const rawKeyword of state.keywords) {
@@ -91,6 +108,8 @@
       if (Array.isArray(data.keywords)) {
         state.keywords = data.keywords;
       }
+      if (data.diagnosticsEnabled && !state.diagnosticsEnabled) observedRequestKeys.clear();
+      state.diagnosticsEnabled = Boolean(data.diagnosticsEnabled);
     }
   });
 
