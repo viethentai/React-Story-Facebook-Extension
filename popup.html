@@ -191,6 +191,8 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
+      flex: 0 1 65%;
+      width: 65%;
       max-width: 65%;
       min-width: 0;
       padding: 7px 11px;
@@ -205,10 +207,19 @@
 
     .status-pill::before {
       content: "";
+      flex: 0 0 8px;
       width: 8px;
       height: 8px;
       border-radius: 50%;
       background: #9aa9bd;
+    }
+
+    .status-pill-label {
+      display: block;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
 
     .status-pill.ready {
@@ -809,7 +820,7 @@
       <div class="status-card">
         <div class="status-row">
           <span class="status-label">Trạng thái tab hiện tại</span>
-          <span id="page-status" class="status-pill">Đang kiểm tra</span>
+          <span id="page-status" class="status-pill"><span id="page-status-label" class="status-pill-label">Đang kiểm tra</span></span>
         </div>
       </div>
     </section>
