@@ -5,9 +5,8 @@
   const NOTE = "react-unsent-note";
 
   let enabled = false;
-  let cache = new WeakMap();
-  let previous = [];
-  let thread = "";
+  const byId = new Map();
+  let byWrapper = new WeakMap();
   let scheduled = false;
 
   function read(row) {
@@ -23,17 +22,6 @@
       .filter((img) => !img.closest(`.${NOTE}`) && img.width >= 100)
       .map((img) => img.src);
     return { text, images };
-  }
-
-  // Dùng khi Facebook thay hẳn phần tử: tìm nội dung cũ qua tin liền trước hoặc liền sau.
-  function findReplaced(rows, index) {
-    for (const step of [-1, 1]) {
-      const neighbor = rows[index + step];
-      const at = previous.indexOf(neighbor);
-      const old = at >= 0 ? previous[at - step] : null;
-      if (old && !old.isConnected) return cache.get(old);
-    }
-    return null;
   }
 
   function showNote(row, saved) {
@@ -54,31 +42,36 @@
     scheduled = false;
     if (!enabled || !location.pathname.startsWith("/messages")) return;
 
-    // Đổi đoạn chat thì xóa bộ nhớ để không gán nhầm tin giữa hai đoạn.
-    if (thread !== location.pathname) {
-      thread = location.pathname;
-      cache = new WeakMap();
-      previous = [];
-    }
+    // Mỗi tin nhắn trên Messenger web được đánh dấu bằng data-message-id.
+    const messages = document.querySelectorAll("[data-message-id]");
+    messages.forEach((message) => {
+      const id = message.getAttribute("data-message-id");
+      // Dự phòng khi tin đã thu hồi mang mã khác: nhớ theo khung chứa tin.
+      const wrapper = message.closest("[data-virtualized]") || message;
+      const current = read(message);
+      const text = current.text.normalize("NFC");
 
-    const rows = [...document.querySelectorAll('[role="main"] [role="row"]')];
-    rows.forEach((row, index) => {
-      const current = read(row);
-      if (current.text.length < 120 && UNSENT.test(current.text.normalize("NFC"))) {
-        if (OWN.test(current.text.normalize("NFC")) || row.querySelector(`.${NOTE}`)) return;
-        const saved = cache.get(row) || findReplaced(rows, index);
+      if (text.length < 120 && UNSENT.test(text)) {
+        if (OWN.test(text) || message.querySelector(`.${NOTE}`)) return;
+        const fallback = byWrapper.get(wrapper);
+        const saved = byId.get(id) || (fallback?.thread === location.pathname ? fallback.data : null);
         if (saved) {
-          cache.set(row, saved);
-          showNote(row, saved);
+          byId.set(id, saved);
+          showNote(message, saved);
         }
         return;
       }
-      // Dòng đang trống (đang vẽ lại) thì giữ nội dung đã lưu.
-      if (current.text || current.images.length) cache.set(row, current);
+
+      // Khung đang trống (đang vẽ lại) thì giữ nội dung đã lưu.
+      if (!current.text && !current.images.length) return;
+      byId.set(id, current);
+      byWrapper.set(wrapper, { thread: location.pathname, data: current });
+      // Giới hạn bộ nhớ: bỏ tin cũ nhất.
+      if (byId.size > 1000) byId.delete(byId.keys().next().value);
     });
-    previous = rows;
+
     // Trạng thái để kiểm tra lỗi, không chứa nội dung tin nhắn.
-    document.documentElement.dataset.reactUnsend = `rows:${rows.length}`;
+    document.documentElement.dataset.reactUnsend = `rows:${messages.length} saved:${byId.size}`;
   }
 
   function schedule() {
@@ -91,8 +84,8 @@
     enabled = Boolean(value);
     document.documentElement.dataset.reactUnsend = enabled ? "on" : "off";
     if (!enabled) {
-      cache = new WeakMap();
-      previous = [];
+      byId.clear();
+      byWrapper = new WeakMap();
       document.querySelectorAll(`.${NOTE}`).forEach((note) => note.remove());
     }
     schedule();
