@@ -1,6 +1,6 @@
-# React Story Facebook Extension
+# Story & Chat Toolkit for Facebook
 
-A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that reacts to Facebook Stories with any emoji and can view Stories without sending the "seen" report.
+A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc): react to Facebook Stories with any emoji, view Stories without sending the "seen" report and keep messages that others unsend. Not affiliated with Meta.
 
 ## Features
 
@@ -10,7 +10,7 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that r
 
 ## Installation
 
-1. Download and extract this repository.
+1. Download and extract this repository, or run `git clone https://github.com/viethentai/story-chat-toolkit-for-facebook.git`.
 2. Open `chrome://extensions/` (Cốc Cốc: `coccoc://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and select the extracted folder.
 4. Reload any open Facebook tabs.
