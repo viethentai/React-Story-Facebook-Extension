@@ -25,10 +25,18 @@
   }
 
   function showNote(row, saved) {
+    // Bỏ tên người gửi ở đầu nội dung đã lưu (tên lấy từ dòng thông báo).
+    const notice = read(row).text.normalize("NFC");
+    const sender = notice.match(/(?:^|· )([^·]+?) (?:đã|unsent|removed) /)?.[1];
+    const parts = saved.text.split(" · ");
+    if (sender && parts[0]?.normalize("NFC") === sender && (parts.length > 1 || saved.images.length)) {
+      parts.shift();
+    }
+
     const note = document.createElement("div");
     note.className = NOTE;
-    note.style.cssText = "margin:4px 12px;padding:6px 10px;border:1px dashed #f0932b;border-radius:10px;font-size:13px;color:var(--primary-text,inherit);white-space:pre-wrap;";
-    note.textContent = `Đã thu hồi: ${saved.text}`;
+    note.style.cssText = "margin:4px 12px 4px 50px;width:fit-content;max-width:65%;overflow-wrap:anywhere;padding:6px 10px;border:1px dashed #f0932b;border-radius:10px;font-size:13px;color:var(--primary-text,inherit);white-space:pre-wrap;";
+    note.textContent = `Đã thu hồi: ${parts.join(" · ")}`;
     for (const src of saved.images) {
       const image = document.createElement("img");
       image.src = src;
