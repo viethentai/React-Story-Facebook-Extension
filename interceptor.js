@@ -124,22 +124,23 @@
 
   // Hook window.fetch
   const originalFetch = window.fetch;
-  window.fetch = function (...args) {
+  window.fetch = async function (...args) {
     try {
       const [input, init] = args;
       const url = typeof input === "string" ? input : input?.url || "";
-      const bodyText = bodyToString(init?.body);
+      let bodyText = bodyToString(init?.body);
+      if (!bodyText && isGraphQLUrl(url) && typeof Request !== "undefined" && input instanceof Request) {
+        bodyText = await input.clone().text();
+      }
       const check = shouldBlock(url, bodyText);
 
       if (check.block) {
         notifyBlocked(check.reason);
-        return Promise.resolve(
-          new Response(JSON.stringify({ data: {} }), {
-            status: 200,
-            statusText: "OK",
-            headers: { "Content-Type": "application/json; charset=utf-8" }
-          })
-        );
+        return new Response(JSON.stringify({ data: {} }), {
+          status: 200,
+          statusText: "OK",
+          headers: { "Content-Type": "application/json; charset=utf-8" }
+        });
       }
     } catch {
       // Lỗi kiểm tra thì để request đi bình thường.
