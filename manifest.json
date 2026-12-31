@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "React Story Facebook (Hybrid)",
   "description": "Thả biểu cảm theo ý muốn của bạn",
-  "version": "7.6.0",
+  "version": "7.7.0",
   "icons": {
     "16": "icon/icon16.png",
     "48": "icon/icon48.png",
@@ -19,6 +19,11 @@
   "permissions": ["activeTab", "storage"],
   "host_permissions": ["https://www.facebook.com/*"],
   "content_scripts": [
+    {
+      "matches": ["*://*.facebook.com/*"],
+      "js": ["message.js"],
+      "run_at": "document_idle"
+    },
     {
       "matches": ["*://*.facebook.com/*", "*://*.messenger.com/*"],
       "js": ["interceptor.js"],
