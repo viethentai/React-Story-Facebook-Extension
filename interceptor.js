@@ -66,6 +66,17 @@
     }, window.location.origin);
   }
 
+  function observePostRoute(url, method, transport) {
+    if (!state.diagnosticsEnabled || String(method || "").toUpperCase() !== "POST") return;
+    try {
+      const parsed = new URL(url, window.location.href);
+      if (parsed.origin !== window.location.origin || isGraphQLUrl(parsed.href)) return;
+      observeRequest(`POST ${parsed.pathname.slice(0, 140)}`, "", transport);
+    } catch {
+      // Ignore non-URL request inputs.
+    }
+  }
+
   function getSocketRequestIds(payload) {
     if (typeof payload !== "string" || payload.length > 65536) return null;
     let root;
@@ -172,6 +183,8 @@
     try {
       const [input, init] = args;
       const url = typeof input === "string" ? input : input?.url || "";
+      const method = init?.method || (typeof Request !== "undefined" && input instanceof Request ? input.method : "GET");
+      observePostRoute(url, method, "fetch");
       let bodyText = bodyToString(init?.body);
       if (!bodyText && isGraphQLUrl(url) && typeof Request !== "undefined" && input instanceof Request) {
         bodyText = await input.clone().text();
@@ -209,11 +222,13 @@
 
   XMLHttpRequest.prototype.open = function (method, url, ...rest) {
     this.__fbssUrl = typeof url === "string" ? url : url?.toString() || "";
+    this.__fbssMethod = String(method || "GET").toUpperCase();
     return originalOpen.call(this, method, url, ...rest);
   };
 
   XMLHttpRequest.prototype.send = function (body) {
     try {
+      observePostRoute(this.__fbssUrl, this.__fbssMethod, "xhr");
       const bodyText = bodyToString(body);
       const check = shouldBlock(this.__fbssUrl, bodyText);
 
