@@ -47,26 +47,70 @@
     };
   }
 
+  function observeRequest(name, docId, transport) {
+    if (!state.diagnosticsEnabled || !name) return;
+    const safeName = String(name).slice(0, 160);
+    const safeDocId = /^\d+$/.test(String(docId || "")) ? String(docId) : "";
+    const key = `${transport}:${safeName}:${safeDocId}`;
+    if (observedRequestKeys.has(key)) return;
+    observedRequestKeys.add(key);
+    if (observedRequestKeys.size > 200) {
+      observedRequestKeys.delete(observedRequestKeys.values().next().value);
+    }
+    window.postMessage({
+      source: "fb-story-stealth-main",
+      type: "OBSERVED_REQUEST",
+      name: safeName,
+      docId: safeDocId,
+      transport
+    }, window.location.origin);
+  }
+
+  function getSocketRequestIds(payload) {
+    if (typeof payload !== "string" || payload.length > 65536) return null;
+    let root;
+    try {
+      root = JSON.parse(payload);
+    } catch {
+      return null;
+    }
+
+    let name = "";
+    let docId = "";
+    const visited = new Set();
+    function visit(value, depth = 0) {
+      if (!value || typeof value !== "object" || depth > 5 || visited.has(value)) return;
+      visited.add(value);
+      const entries = Array.isArray(value) ? value.slice(0, 40).map((item, index) => [String(index), item]) : Object.entries(value).slice(0, 60);
+      for (const [key, item] of entries) {
+        const normalizedKey = key.toLowerCase();
+        if (!name && ["fb_api_req_friendly_name", "operationname", "requestname", "mutationname", "queryname"].includes(normalizedKey) && typeof item === "string") {
+          name = item;
+        }
+        if (!docId && ["doc_id", "docid"].includes(normalizedKey) && (typeof item === "string" || typeof item === "number")) {
+          docId = String(item);
+        }
+        if (item && typeof item === "object") {
+          visit(item, depth + 1);
+        } else if (typeof item === "string" && item.length <= 8192 && /^[\[{]/.test(item)) {
+          try {
+            visit(JSON.parse(item), depth + 1);
+          } catch {
+            // Ignore non-JSON strings; never log raw frame content.
+          }
+        }
+      }
+    }
+    visit(root);
+    return name ? { name, docId } : null;
+  }
+
   function shouldBlock(url, bodyText) {
     if (!isGraphQLUrl(url)) return { block: false, reason: "" };
     if (!bodyText) return { block: false, reason: "" };
 
     const { name, docId } = getRequestIds(bodyText);
-    if (state.diagnosticsEnabled && name && /^\d+$/.test(docId)) {
-      const key = `${name}:${docId}`;
-      if (!observedRequestKeys.has(key)) {
-        observedRequestKeys.add(key);
-        if (observedRequestKeys.size > 200) {
-          observedRequestKeys.delete(observedRequestKeys.values().next().value);
-        }
-        window.postMessage({
-          source: "fb-story-stealth-main",
-          type: "OBSERVED_REQUEST",
-          name: name.slice(0, 160),
-          docId: /^\d+$/.test(docId) ? docId : ""
-        }, window.location.origin);
-      }
-    }
+    observeRequest(name, docId, "graphql");
     if (!state.enabled) return { block: false, reason: "" };
     const lowerName = name.toLowerCase();
 
@@ -147,6 +191,16 @@
     }
 
     return originalFetch.apply(this, args);
+  };
+
+  // Some Messenger read-state updates may travel over text WebSocket frames.
+  const originalWebSocketSend = WebSocket.prototype.send;
+  WebSocket.prototype.send = function (data) {
+    if (state.diagnosticsEnabled && typeof data === "string") {
+      const request = getSocketRequestIds(data);
+      if (request) observeRequest(request.name, request.docId, "websocket");
+    }
+    return originalWebSocketSend.call(this, data);
   };
 
   // Hook XMLHttpRequest
