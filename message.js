@@ -77,6 +77,8 @@
       if (current.text || current.images.length) cache.set(row, current);
     });
     previous = rows;
+    // Trạng thái để kiểm tra lỗi, không chứa nội dung tin nhắn.
+    document.documentElement.dataset.reactUnsend = `rows:${rows.length}`;
   }
 
   function schedule() {
@@ -87,6 +89,7 @@
 
   function setEnabled(value) {
     enabled = Boolean(value);
+    document.documentElement.dataset.reactUnsend = enabled ? "on" : "off";
     if (!enabled) {
       cache = new WeakMap();
       previous = [];
