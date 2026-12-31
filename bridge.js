@@ -76,12 +76,13 @@
     if (data.type === "OBSERVED_REQUEST") {
       const name = typeof data.name === "string" ? data.name.slice(0, 160) : "";
       const docId = typeof data.docId === "string" && /^\d+$/.test(data.docId) ? data.docId : "";
-      if (!name || !docId) return;
-      const key = `${name}:${docId}`;
+      const transport = data.transport === "websocket" ? "websocket" : "graphql";
+      if (!name) return;
+      const key = `${transport}:${name}:${docId}`;
       if (observedRequestKeys.has(key)) return;
       observedRequestKeys.add(key);
-      if (diagnosticLog.some((item) => item?.name === name && item?.docId === docId)) return;
-      diagnosticLog = [...diagnosticLog, { name, docId }].slice(-50);
+      if (diagnosticLog.some((item) => item?.name === name && item?.docId === docId && (item?.transport || "graphql") === transport)) return;
+      diagnosticLog = [...diagnosticLog, { name, docId, transport }].slice(-50);
       chrome.storage.local.set({ stealthRequestDiagnostics: diagnosticLog });
     }
   });
