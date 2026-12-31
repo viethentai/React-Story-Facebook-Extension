@@ -7,6 +7,7 @@ const AUDIO_STATE_KEY = "audioPlaybackState";
 const LANGUAGE_KEY = "uiLanguage";
 const ACTIVE_TAB_KEY = "activePopupTab";
 const ENGLISH = {
+  "Chống thu hồi tin nhắn": "Anti-unsend", "Xem lại tin người khác đã thu hồi.": "Keep seeing messages other people unsent.", "Chỉ lưu tin đã hiện khi đang mở đoạn chat trên facebook.com/messages. Đóng hoặc tải lại tab là mất.": "Only keeps messages shown while the chat is open on facebook.com/messages. Closing or reloading the tab erases them.",
   "Nâng cao": "Advanced", "Khôi phục mặc định": "Restore defaults", "Đã khôi phục từ khóa mặc định.": "Default keywords restored.",
   "Ẩn danh": "Anonymous", "Chặn báo \"đã xem\" Story": "Block Story \"seen\" reports", "Người đăng sẽ không thấy bạn trong danh sách đã xem.": "The poster will not see you in the viewer list.",
   "Đang bật": "On", "Đã tắt": "Off", "Request đã chặn": "Blocked requests", "Đặt lại": "Reset", "Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)": "Keywords / doc_id to block (one per line)", "Lưu từ khóa": "Save keywords",
@@ -68,6 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
   restoreActiveTab();
   bindActions();
   bindStealth();
+  bindAntiUnsend();
   bindThemeSync();
 
   renderPageState();
@@ -454,6 +456,15 @@ async function bindStealth() {
   count.textContent = String(data.stealthBlockedCount || 0);
   keywords.value = data.stealthKeywords.join("\n");
   showEnabled(toggle.checked);
+}
+
+async function bindAntiUnsend() {
+  const toggle = document.getElementById("unsend-toggle");
+  toggle.addEventListener("change", () => {
+    chrome.storage.local.set({ antiUnsendEnabled: toggle.checked });
+  });
+  const data = await chrome.storage.local.get({ antiUnsendEnabled: false });
+  toggle.checked = Boolean(data.antiUnsendEnabled);
 }
 
 function bindThemeSync() {
