@@ -76,7 +76,9 @@
     if (data.type === "OBSERVED_REQUEST") {
       const name = typeof data.name === "string" ? data.name.slice(0, 160) : "";
       const docId = typeof data.docId === "string" && /^\d+$/.test(data.docId) ? data.docId : "";
-      const transport = data.transport === "websocket" ? "websocket" : "graphql";
+      const transport = ["graphql", "websocket", "fetch", "xhr"].includes(data.transport)
+        ? data.transport
+        : "unknown";
       if (!name) return;
       const key = `${transport}:${name}:${docId}`;
       if (observedRequestKeys.has(key)) return;
