@@ -14,6 +14,7 @@ const ENGLISH = {
   "Story & Chat Toolkit": "Story & Chat Toolkit",
   "Trạng thái tab hiện tại": "Current tab status", "Đang kiểm tra": "Checking", "Chưa xác định": "Unknown",
   "Tải lại tab Story": "Reload the Story tab",
+  "Facebook · Story": "Facebook · Story", "Facebook · Messages": "Facebook · Messages", "Facebook · Trang chủ": "Facebook · Home",
   "Trang chat Facebook": "Facebook chat page", "Chống thu hồi tin nhắn đang bật.": "Anti-unsend is on.", "Chống thu hồi tin nhắn đang tắt.": "Anti-unsend is off.", "Chức năng chat nằm trong tab Message.": "Chat tools are in the Message tab.", "Trang Facebook": "Facebook page", "Mở Story hoặc trang chat để dùng công cụ.": "Open a Story or chat page to use the tools.",
   "Messenger": "Messenger", "Chặn báo đã xem đang bật.": "Seen blocking is on.", "Chặn báo đã xem đang tắt.": "Seen blocking is off.", "Trang không được hỗ trợ": "Unsupported page", "Mở Facebook để dùng extension.": "Open Facebook to use the extension.",
   "Tab": "Tab", "Điều khiển": "Controls", "Cài đặt": "Settings", "Làm mới": "Refresh",
@@ -107,7 +108,6 @@ function cacheElements() {
   elements.message = document.getElementById("message");
   elements.toggle = document.getElementById("toggle-ui");
   elements.pageStatus = document.getElementById("page-status");
-  elements.pageMeta = document.getElementById("page-meta");
   elements.refreshStatus = document.getElementById("refresh-status");
   elements.openStory = document.getElementById("open-story");
   elements.themeModeToggle = document.getElementById("theme-mode-toggle");
@@ -1114,41 +1114,46 @@ function renderPageState() {
   if (!state.activeTab?.url) {
     elements.pageStatus.textContent = t("Không tìm thấy tab");
     elements.pageStatus.className = "status-pill error";
-    elements.pageMeta.textContent = t("Không có URL hoạt động");
     return;
   }
 
+  let url;
+  try {
+    url = new URL(state.activeTab.url);
+  } catch (error) {
+    elements.pageStatus.textContent = t("Không tìm thấy tab");
+    elements.pageStatus.className = "status-pill error";
+    return;
+  }
+  const hostname = url.hostname.toLowerCase().replace(/^www\./, "");
+  const pathname = url.pathname.replace(/\/$/, "");
+
   if (state.isOnStory) {
-    elements.pageStatus.textContent = t(state.isPageConnected ? "Sẵn sàng gửi reaction" : "Tải lại tab Story");
+    elements.pageStatus.textContent = t("Facebook · Story");
     elements.pageStatus.className = `status-pill ${state.isPageConnected ? "ready" : "warning"}`;
-    elements.pageMeta.textContent = "Facebook Story";
     return;
   }
 
   if (state.isOnMessages) {
-    elements.pageStatus.textContent = t("Trang chat Facebook");
+    elements.pageStatus.textContent = t("Facebook · Messages");
     elements.pageStatus.className = `status-pill ${state.antiUnsendEnabled ? "ready" : "warning"}`;
-    elements.pageMeta.textContent = t(state.antiUnsendEnabled ? "Chống thu hồi tin nhắn đang bật." : "Chống thu hồi tin nhắn đang tắt.");
     return;
   }
 
   if (state.isOnMessenger) {
-    elements.pageStatus.textContent = t("Messenger");
+    elements.pageStatus.textContent = pathname ? `${hostname}${pathname}` : hostname;
     elements.pageStatus.className = `status-pill ${state.stealthEnabled ? "ready" : "warning"}`;
-    elements.pageMeta.textContent = t(state.stealthEnabled ? "Chặn báo đã xem đang bật." : "Chặn báo đã xem đang tắt.");
     return;
   }
 
   if (state.isOnFacebook) {
-    elements.pageStatus.textContent = t("Trang Facebook");
+    elements.pageStatus.textContent = pathname ? `${hostname}${pathname}` : t("Facebook · Trang chủ");
     elements.pageStatus.className = "status-pill warning";
-    elements.pageMeta.textContent = t("Mở Story hoặc trang chat để dùng công cụ.");
     return;
   }
 
-  elements.pageStatus.textContent = t("Trang không được hỗ trợ");
+  elements.pageStatus.textContent = pathname ? `${hostname}${pathname}` : hostname;
   elements.pageStatus.className = "status-pill error";
-  elements.pageMeta.textContent = t("Mở Facebook để dùng extension.");
 }
 
 function updateControls() {
