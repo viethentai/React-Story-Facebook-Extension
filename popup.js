@@ -12,6 +12,7 @@ const ENGLISH = {
   "Đang bật": "On", "Đã tắt": "Off", "Request đã chặn": "Blocked requests", "Đặt lại": "Reset", "Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)": "Keywords / doc_id to block (one per line)", "Lưu từ khóa": "Save keywords",
   "Thả cảm xúc, trả lời hoặc bấm sticker thì chủ story vẫn thấy.": "Reactions, replies and sticker taps are still visible to the poster.",
   "Story & Chat Toolkit": "Story & Chat Toolkit",
+  "Chẩn đoán request chat": "Chat request diagnostics", "Bật trước khi mở khung chat, tắt sau khi lấy log. Chỉ lưu tên request và doc_id.": "Turn on before opening a chat and turn off after capture. Only request names and doc_ids are saved.", "Chưa ghi nhận request nào.": "No requests captured yet.", "Xóa danh sách": "Clear list",
   "Trạng thái tab hiện tại": "Current tab status", "Đang kiểm tra": "Checking", "Chưa xác định": "Unknown",
   "Tải lại tab Story": "Reload the Story tab",
   "Facebook · Story": "Facebook · Story", "Facebook · Messages": "Facebook · Messages", "Facebook · Trang chủ": "Facebook · Home",
@@ -418,7 +419,9 @@ function bindActions() {
 const STEALTH_DEFAULTS = {
   stealthEnabled: true,
   stealthKeywords: ["storiesUpdateSeenStateMutation", "updateStorySeenState", "storySeenState", "StorySeen"],
-  stealthBlockedCount: 0
+  stealthBlockedCount: 0,
+  stealthDiagnosticsEnabled: false,
+  stealthRequestDiagnostics: []
 };
 
 async function bindStealth() {
@@ -427,6 +430,13 @@ async function bindStealth() {
   const count = document.getElementById("stealth-count");
   const keywords = document.getElementById("stealth-keywords");
   const saved = document.getElementById("stealth-saved");
+  const diagnosticsToggle = document.getElementById("stealth-diagnostics-toggle");
+  const diagnosticsOutput = document.getElementById("stealth-diagnostics-output");
+  const renderDiagnostics = (items) => {
+    diagnosticsOutput.value = (Array.isArray(items) ? items : [])
+      .map((item) => `${item.name} | ${item.docId}`)
+      .join("\n");
+  };
   const showEnabled = (enabled) => {
     badge.textContent = t(enabled ? "Đang bật" : "Đã tắt");
     badge.className = `status-pill ${enabled ? "ready" : ""}`;
@@ -435,6 +445,17 @@ async function bindStealth() {
   toggle.addEventListener("change", () => {
     chrome.storage.local.set({ stealthEnabled: toggle.checked });
     showEnabled(toggle.checked);
+  });
+  diagnosticsToggle.addEventListener("change", async () => {
+    if (diagnosticsToggle.checked) {
+      await chrome.storage.local.set({ stealthRequestDiagnostics: [] });
+      renderDiagnostics([]);
+    }
+    await chrome.storage.local.set({ stealthDiagnosticsEnabled: diagnosticsToggle.checked });
+  });
+  document.getElementById("stealth-diagnostics-clear").addEventListener("click", async () => {
+    await chrome.storage.local.set({ stealthRequestDiagnostics: [] });
+    renderDiagnostics([]);
   });
   document.getElementById("stealth-reset").addEventListener("click", () => {
     chrome.storage.local.set({ stealthBlockedCount: 0 });
@@ -453,13 +474,16 @@ async function bindStealth() {
     setTimeout(() => { saved.textContent = ""; }, 2000);
   });
   chrome.storage.onChanged.addListener((changes, area) => {
-    if (area === "local" && changes.stealthBlockedCount) {
-      count.textContent = String(changes.stealthBlockedCount.newValue || 0);
-    }
+    if (area !== "local") return;
+    if (changes.stealthBlockedCount) count.textContent = String(changes.stealthBlockedCount.newValue || 0);
+    if (changes.stealthRequestDiagnostics) renderDiagnostics(changes.stealthRequestDiagnostics.newValue);
+    if (changes.stealthDiagnosticsEnabled) diagnosticsToggle.checked = Boolean(changes.stealthDiagnosticsEnabled.newValue);
   });
 
   const data = await chrome.storage.local.get(STEALTH_DEFAULTS);
   toggle.checked = Boolean(data.stealthEnabled);
+  diagnosticsToggle.checked = Boolean(data.stealthDiagnosticsEnabled);
+  renderDiagnostics(data.stealthRequestDiagnostics);
   count.textContent = String(data.stealthBlockedCount || 0);
   keywords.value = data.stealthKeywords.join("\n");
   showEnabled(toggle.checked);
