@@ -12,7 +12,7 @@ const ENGLISH = {
   "Đang bật": "On", "Đã tắt": "Off", "Request đã chặn": "Blocked requests", "Đặt lại": "Reset", "Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)": "Keywords / doc_id to block (one per line)", "Lưu từ khóa": "Save keywords",
   "Thả cảm xúc, trả lời hoặc bấm sticker thì chủ story vẫn thấy.": "Reactions, replies and sticker taps are still visible to the poster.",
   "Story & Chat Toolkit": "Story & Chat Toolkit",
-  "Chẩn đoán request chat": "Chat request diagnostics", "Bật trước khi mở khung chat, tắt sau khi lấy log. Chỉ lưu tên request và doc_id.": "Turn on before opening a chat and turn off after capture. Only request names and doc_ids are saved.", "Chưa ghi nhận request nào.": "No requests captured yet.", "Xóa danh sách": "Clear list",
+  "Chẩn đoán request chat": "Chat request diagnostics", "Bật trước khi mở khung chat, tắt sau khi lấy log. Chỉ lưu tên, doc_id và loại kết nối.": "Turn on before opening a chat and turn off after capture. Only request names, doc_ids, and transport type are saved.", "Chưa ghi nhận request nào.": "No requests captured yet.", "Xóa danh sách": "Clear list",
   "Trạng thái tab hiện tại": "Current tab status", "Đang kiểm tra": "Checking", "Chưa xác định": "Unknown",
   "Tải lại tab Story": "Reload the Story tab",
   "Facebook · Story": "Facebook · Story", "Facebook · Messages": "Facebook · Messages", "Facebook · Trang chủ": "Facebook · Home",
@@ -434,7 +434,7 @@ async function bindStealth() {
   const diagnosticsOutput = document.getElementById("stealth-diagnostics-output");
   const renderDiagnostics = (items) => {
     diagnosticsOutput.value = (Array.isArray(items) ? items : [])
-      .map((item) => `${item.name} | ${item.docId}`)
+      .map((item) => `${item.name}${item.docId ? ` | ${item.docId}` : ""} | ${item.transport || "graphql"}`)
       .join("\n");
   };
   const showEnabled = (enabled) => {
