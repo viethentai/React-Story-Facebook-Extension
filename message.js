@@ -3,6 +3,7 @@
   const UNSENT = /(đã (xóa|xoá|thu hồi|gỡ) (một )?tin nhắn|tin nhắn đã (được |bị )?thu hồi|(unsent|removed) a message|message was unsent)/i;
   const OWN = /(bạn đã (xóa|xoá|thu hồi|gỡ)|you (unsent|removed))/i;
   const NOTE = "react-unsent-note";
+  const HIDDEN = "data-react-unsent-hidden";
 
   let enabled = false;
   const byId = new Map();
@@ -45,6 +46,23 @@
     return { text, media, voice: timer ? timer.textContent.trim() : "" };
   }
 
+  // Tìm cột chứa bong bóng thông báo (nằm cạnh avatar) và màu nền của bong bóng.
+  function findNotice(row) {
+    const leaf = [...row.querySelectorAll('[dir="auto"]')]
+      .find((node) => !node.querySelector('[dir="auto"]') && UNSENT.test(node.textContent.normalize("NFC")));
+    if (!leaf) return {};
+
+    let column = leaf;
+    let background = "";
+    while (column !== row) {
+      const color = getComputedStyle(column).backgroundColor;
+      if (!background && color !== "transparent" && color !== "rgba(0, 0, 0, 0)") background = color;
+      if (column.parentElement.children.length > 1) return { column, background };
+      column = column.parentElement;
+    }
+    return { background };
+  }
+
   function showNote(row, saved) {
     // Bỏ tên người gửi ở đầu nội dung đã lưu (tên lấy từ dòng thông báo).
     const notice = read(row).text.normalize("NFC");
@@ -56,7 +74,7 @@
 
     const note = document.createElement("div");
     note.className = NOTE;
-    note.style.cssText = "margin:4px 12px 4px 50px;width:fit-content;max-width:65%;overflow-wrap:anywhere;padding:6px 10px;border:1px dashed #f0932b;border-radius:10px;font-size:13px;color:var(--primary-text,inherit);white-space:pre-wrap;";
+    note.style.cssText = "display:flex;flex-direction:column;align-items:flex-start;max-width:65%;min-width:0;";
     const audio = audioById.get(saved.id);
     if (saved.voice) {
       parts.length = 0;
@@ -64,7 +82,19 @@
     }
     const media = audio ? [...saved.media, { tag: "audio", src: audio }] : saved.media;
     const empty = !parts.length && !media.length;
-    note.textContent = `Đã thu hồi: ${empty ? "(loại tin này chưa lưu được)" : parts.join(" · ")}`;
+    const { column, background } = findNotice(row);
+    const text = empty ? "(loại tin này chưa lưu được)" : parts.join(" · ");
+
+    if (text) {
+      const bubble = document.createElement("div");
+      // Dùng màu nền của bong bóng gốc để khớp với chủ đề đoạn chat.
+      const color = background || "var(--comment-background, #3a3b3c)";
+      const [r, g, b] = (background.match(/\d+/g) || []).map(Number);
+      const textColor = background ? (r * 0.3 + g * 0.6 + b * 0.1 < 140 ? "#ffffff" : "#050505") : "var(--primary-text, inherit)";
+      bubble.style.cssText = `padding:8px 12px;border-radius:18px;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere;background:${color};color:${textColor};`;
+      bubble.textContent = text;
+      note.appendChild(bubble);
+    }
 
     for (const item of media) {
       const element = document.createElement(item.tag);
@@ -83,7 +113,18 @@
       }
       note.appendChild(element);
     }
-    row.appendChild(note);
+    const label = document.createElement("div");
+    label.style.cssText = "margin:2px 12px 0;font-size:11px;color:#f0932b;";
+    label.textContent = "Đã thu hồi";
+    note.appendChild(label);
+
+    if (column) {
+      column.before(note);
+      column.setAttribute(HIDDEN, "");
+      column.style.display = "none";
+    } else {
+      row.appendChild(note);
+    }
   }
 
   function scan() {
@@ -137,6 +178,10 @@
       audioById.clear();
       byWrapper = new WeakMap();
       document.querySelectorAll(`.${NOTE}`).forEach((note) => note.remove());
+      document.querySelectorAll(`[${HIDDEN}]`).forEach((column) => {
+        column.style.display = "";
+        column.removeAttribute(HIDDEN);
+      });
     }
     schedule();
   }
