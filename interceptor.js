@@ -66,12 +66,17 @@
     }, window.location.origin);
   }
 
-  function observePostRoute(url, method, transport) {
+  function observePostRoute(url, method, transport, bodyText = "") {
     if (!state.diagnosticsEnabled || String(method || "").toUpperCase() !== "POST") return;
     try {
       const parsed = new URL(url, window.location.href);
-      if (parsed.origin !== window.location.origin || isGraphQLUrl(parsed.href)) return;
+      if (parsed.origin !== window.location.origin) return;
+      if (isGraphQLUrl(parsed.href)) return;
       observeRequest(`POST ${parsed.pathname.slice(0, 140)}`, "", transport);
+      if (!bodyText) return;
+      const formIds = getRequestIds(bodyText);
+      const bodyIds = formIds.name ? formIds : getSocketRequestIds(bodyText);
+      if (bodyIds?.name) observeRequest(bodyIds.name, bodyIds.docId, transport);
     } catch {
       // Ignore non-URL request inputs.
     }
@@ -95,7 +100,7 @@
       const entries = Array.isArray(value) ? value.slice(0, 40).map((item, index) => [String(index), item]) : Object.entries(value).slice(0, 60);
       for (const [key, item] of entries) {
         const normalizedKey = key.toLowerCase();
-        if (!name && ["fb_api_req_friendly_name", "operationname", "requestname", "mutationname", "queryname"].includes(normalizedKey) && typeof item === "string") {
+        if (!name && ["fb_api_req_friendly_name", "operationname", "operation_name", "requestname", "request_name", "mutationname", "mutation_name", "queryname", "query_name"].includes(normalizedKey) && typeof item === "string") {
           name = item;
         }
         if (!docId && ["doc_id", "docid"].includes(normalizedKey) && (typeof item === "string" || typeof item === "number")) {
@@ -184,11 +189,15 @@
       const [input, init] = args;
       const url = typeof input === "string" ? input : input?.url || "";
       const method = init?.method || (typeof Request !== "undefined" && input instanceof Request ? input.method : "GET");
-      observePostRoute(url, method, "fetch");
       let bodyText = bodyToString(init?.body);
-      if (!bodyText && isGraphQLUrl(url) && typeof Request !== "undefined" && input instanceof Request) {
+      const isSameOriginRequest = (() => {
+        try { return new URL(url, window.location.href).origin === window.location.origin; } catch { return false; }
+      })();
+      const shouldReadRequestBody = isGraphQLUrl(url) || (state.diagnosticsEnabled && isSameOriginRequest && String(method).toUpperCase() === "POST");
+      if (!bodyText && shouldReadRequestBody && typeof Request !== "undefined" && input instanceof Request) {
         bodyText = await input.clone().text();
       }
+      observePostRoute(url, method, "fetch", bodyText);
       const check = shouldBlock(url, bodyText);
 
       if (check.block) {
@@ -228,8 +237,8 @@
 
   XMLHttpRequest.prototype.send = function (body) {
     try {
-      observePostRoute(this.__fbssUrl, this.__fbssMethod, "xhr");
       const bodyText = bodyToString(body);
+      observePostRoute(this.__fbssUrl, this.__fbssMethod, "xhr", bodyText);
       const check = shouldBlock(this.__fbssUrl, bodyText);
 
       if (check.block) {
