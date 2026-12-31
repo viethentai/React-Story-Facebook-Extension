@@ -4,6 +4,8 @@
   const OWN = /(bạn đã (xóa|xoá|thu hồi|gỡ)|you (unsent|removed))/i;
   const NOTE = "react-unsent-note";
   const HIDDEN = "data-react-unsent-hidden";
+  // Facebook floating chat rows from the supplied DOM sample.
+  const FLOATING_CHAT_ROW_SELECTOR = ".x78zum5.xdt5ytf.x1n2onr6[data-message-id]";
 
   let enabled = false;
   const byId = new Map();
@@ -129,10 +131,18 @@
 
   function scan() {
     scheduled = false;
-    if (!enabled || !location.pathname.startsWith("/messages")) return;
+    if (!enabled) return;
 
-    // Mỗi tin nhắn trên Messenger web được đánh dấu bằng data-message-id.
-    const messages = document.querySelectorAll("[data-message-id]");
+    // Keep the broad selector on the full Messages page. On other Facebook pages,
+    // only inspect rows matching the temporary class selector inside an open chat log.
+    const messageRows = new Set();
+    if (location.pathname.startsWith("/messages")) {
+      document.querySelectorAll("[data-message-id]").forEach((message) => messageRows.add(message));
+    }
+    document.querySelectorAll('[role="log"]').forEach((chatLog) => {
+      chatLog.querySelectorAll(FLOATING_CHAT_ROW_SELECTOR).forEach((message) => messageRows.add(message));
+    });
+    const messages = [...messageRows];
     messages.forEach((message) => {
       const id = message.getAttribute("data-message-id");
       // Dự phòng khi tin đã thu hồi mang mã khác: nhớ theo khung chứa tin.
