@@ -13,7 +13,7 @@
   let scheduled = false;
   // Tin thoại: nhớ tin vừa bấm để gán đúng âm thanh được phát.
   const audioById = new Map();
-  let clicked = { id: "", time: 0 };
+  const clickedVoiceMessages = new Map();
 
   function read(row) {
     const clone = row.cloneNode(true);
@@ -23,13 +23,14 @@
       .map((node) => node.textContent.trim())
       .filter(Boolean);
     const text = texts.length ? [...new Set(texts)].join(" · ") : clone.textContent.trim();
-    // Lấy ảnh, sticker, video, âm thanh. Bỏ avatar và emoji nhỏ (dưới 48px).
+    // Lấy ảnh, sticker, video, âm thanh. Bỏ avatar nhỏ nhưng giữ icon emoji có alt.
     const media = [];
     row.querySelectorAll('img, video, audio, [style*="background-image"]').forEach((node) => {
       if (node.closest(`.${NOTE}`)) return;
       const { width, height } = node.getBoundingClientRect();
       const tag = node.tagName.toLowerCase();
-      if (tag !== "audio" && width < 48) return;
+      const hasEmojiAlt = tag === "img" && /\p{Extended_Pictographic}/u.test(node.getAttribute("alt") || "");
+      if (tag !== "audio" && width < 48 && !hasEmojiAlt) return;
 
       if (tag === "img" || tag === "video" || tag === "audio") {
         const src = node.currentSrc || node.src;
@@ -198,15 +199,26 @@
 
   document.addEventListener("click", (event) => {
     const message = event.target.closest?.("[data-message-id]");
-    if (message) clicked = { id: message.getAttribute("data-message-id"), time: Date.now() };
+    if (message) {
+      const id = message.getAttribute("data-message-id");
+      const now = Date.now();
+      clickedVoiceMessages.set(id, now);
+      for (const [messageId, time] of clickedVoiceMessages) {
+        if (now - time > 10000) clickedVoiceMessages.delete(messageId);
+      }
+      while (clickedVoiceMessages.size > 20) {
+        clickedVoiceMessages.delete(clickedVoiceMessages.keys().next().value);
+      }
+    }
   }, true);
 
   window.addEventListener("message", (event) => {
     if (event.source !== window || event.data?.source !== "react-unsend-voice") return;
-    if (!enabled || !clicked.id || Date.now() - clicked.time > 10000) return;
+    const clickedAt = clickedVoiceMessages.get(event.data.messageId);
+    if (!enabled || !clickedAt || Date.now() - clickedAt > 10000) return;
     const { blob, src } = event.data;
     const url = blob instanceof Blob ? URL.createObjectURL(blob) : src;
-    if (url) audioById.set(clicked.id, url);
+    if (url) audioById.set(event.data.messageId, url);
   });
 
   chrome.storage.local.get({ antiUnsendEnabled: false }, (data) => setEnabled(data.antiUnsendEnabled));
