@@ -8,6 +8,9 @@
   const byId = new Map();
   let byWrapper = new WeakMap();
   let scheduled = false;
+  // Tin thoại: nhớ tin vừa bấm để gán đúng âm thanh được phát.
+  const audioById = new Map();
+  let clicked = { id: "", time: 0 };
 
   function read(row) {
     const clone = row.cloneNode(true);
@@ -37,7 +40,9 @@
         media.push({ tag: "div", width, height, backgroundImage, backgroundSize, backgroundPosition });
       }
     });
-    return { text, media };
+    // Tin thoại có thanh trượt và đồng hồ, không có file âm thanh trên trang.
+    const timer = row.querySelector('[role="slider"]') && row.querySelector('[role="timer"]');
+    return { text, media, voice: timer ? timer.textContent.trim() : "" };
   }
 
   function showNote(row, saved) {
@@ -52,10 +57,16 @@
     const note = document.createElement("div");
     note.className = NOTE;
     note.style.cssText = "margin:4px 12px 4px 50px;width:fit-content;max-width:65%;overflow-wrap:anywhere;padding:6px 10px;border:1px dashed #f0932b;border-radius:10px;font-size:13px;color:var(--primary-text,inherit);white-space:pre-wrap;";
-    const empty = !parts.length && !saved.media.length;
+    const audio = audioById.get(saved.id);
+    if (saved.voice) {
+      parts.length = 0;
+      parts.push(`Tin thoại (${saved.voice})${audio ? "" : ", chưa lưu được âm thanh vì tin chưa được bấm nghe"}`);
+    }
+    const media = audio ? [...saved.media, { tag: "audio", src: audio }] : saved.media;
+    const empty = !parts.length && !media.length;
     note.textContent = `Đã thu hồi: ${empty ? "(loại tin này chưa lưu được)" : parts.join(" · ")}`;
 
-    for (const item of saved.media) {
+    for (const item of media) {
       const element = document.createElement(item.tag);
       element.style.cssText = "display:block;max-width:200px;margin-top:6px;border-radius:8px;";
       if (item.tag === "div") {
@@ -100,7 +111,8 @@
       }
 
       // Khung đang trống (đang vẽ lại) thì giữ nội dung đã lưu.
-      if (!current.text && !current.media.length) return;
+      if (!current.text && !current.media.length && !current.voice) return;
+      current.id = id;
       byId.set(id, current);
       byWrapper.set(wrapper, { thread: location.pathname, data: current });
       // Giới hạn bộ nhớ: bỏ tin cũ nhất.
@@ -122,11 +134,25 @@
     document.documentElement.dataset.reactUnsend = enabled ? "on" : "off";
     if (!enabled) {
       byId.clear();
+      audioById.clear();
       byWrapper = new WeakMap();
       document.querySelectorAll(`.${NOTE}`).forEach((note) => note.remove());
     }
     schedule();
   }
+
+  document.addEventListener("click", (event) => {
+    const message = event.target.closest?.("[data-message-id]");
+    if (message) clicked = { id: message.getAttribute("data-message-id"), time: Date.now() };
+  }, true);
+
+  window.addEventListener("message", (event) => {
+    if (event.source !== window || event.data?.source !== "react-unsend-voice") return;
+    if (!enabled || !clicked.id || Date.now() - clicked.time > 10000) return;
+    const { blob, src } = event.data;
+    const url = blob instanceof Blob ? URL.createObjectURL(blob) : src;
+    if (url) audioById.set(clicked.id, url);
+  });
 
   chrome.storage.local.get({ antiUnsendEnabled: false }, (data) => setEnabled(data.antiUnsendEnabled));
   chrome.storage.onChanged.addListener((changes, area) => {
