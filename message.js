@@ -17,11 +17,27 @@
       .map((node) => node.textContent.trim())
       .filter(Boolean);
     const text = texts.length ? [...new Set(texts)].join(" · ") : clone.textContent.trim();
-    // Bỏ avatar và emoji nhỏ, chỉ giữ ảnh trong tin nhắn.
-    const images = [...row.querySelectorAll("img")]
-      .filter((img) => !img.closest(`.${NOTE}`) && img.width >= 100)
-      .map((img) => img.src);
-    return { text, images };
+    // Lấy ảnh, sticker, video, âm thanh. Bỏ avatar và emoji nhỏ (dưới 48px).
+    const media = [];
+    row.querySelectorAll('img, video, audio, [style*="background-image"]').forEach((node) => {
+      if (node.closest(`.${NOTE}`)) return;
+      const { width, height } = node.getBoundingClientRect();
+      const tag = node.tagName.toLowerCase();
+      if (tag !== "audio" && width < 48) return;
+
+      if (tag === "img" || tag === "video" || tag === "audio") {
+        const src = node.currentSrc || node.src;
+        if (src) media.push({ tag, src });
+        return;
+      }
+
+      // Sticker động thường là ảnh nền: giữ nguyên khung cắt để hiện đúng hình.
+      const { backgroundImage, backgroundSize, backgroundPosition } = node.style;
+      if (backgroundImage.startsWith("url(")) {
+        media.push({ tag: "div", width, height, backgroundImage, backgroundSize, backgroundPosition });
+      }
+    });
+    return { text, media };
   }
 
   function showNote(row, saved) {
@@ -29,19 +45,32 @@
     const notice = read(row).text.normalize("NFC");
     const sender = notice.match(/(?:^|· )([^·]+?) (?:đã|unsent|removed) /)?.[1];
     const parts = saved.text.split(" · ");
-    if (sender && parts[0]?.normalize("NFC") === sender && (parts.length > 1 || saved.images.length)) {
+    if (sender && parts[0]?.normalize("NFC") === sender) {
       parts.shift();
     }
 
     const note = document.createElement("div");
     note.className = NOTE;
     note.style.cssText = "margin:4px 12px 4px 50px;width:fit-content;max-width:65%;overflow-wrap:anywhere;padding:6px 10px;border:1px dashed #f0932b;border-radius:10px;font-size:13px;color:var(--primary-text,inherit);white-space:pre-wrap;";
-    note.textContent = `Đã thu hồi: ${parts.join(" · ")}`;
-    for (const src of saved.images) {
-      const image = document.createElement("img");
-      image.src = src;
-      image.style.cssText = "display:block;max-width:200px;margin-top:6px;border-radius:8px;";
-      note.appendChild(image);
+    const empty = !parts.length && !saved.media.length;
+    note.textContent = `Đã thu hồi: ${empty ? "(loại tin này chưa lưu được)" : parts.join(" · ")}`;
+
+    for (const item of saved.media) {
+      const element = document.createElement(item.tag);
+      element.style.cssText = "display:block;max-width:200px;margin-top:6px;border-radius:8px;";
+      if (item.tag === "div") {
+        Object.assign(element.style, {
+          width: `${item.width}px`,
+          height: `${item.height}px`,
+          backgroundImage: item.backgroundImage,
+          backgroundSize: item.backgroundSize,
+          backgroundPosition: item.backgroundPosition
+        });
+      } else {
+        element.src = item.src;
+        if (item.tag !== "img") element.controls = true;
+      }
+      note.appendChild(element);
     }
     row.appendChild(note);
   }
@@ -71,7 +100,7 @@
       }
 
       // Khung đang trống (đang vẽ lại) thì giữ nội dung đã lưu.
-      if (!current.text && !current.images.length) return;
+      if (!current.text && !current.media.length) return;
       byId.set(id, current);
       byWrapper.set(wrapper, { thread: location.pathname, data: current });
       // Giới hạn bộ nhớ: bỏ tin cũ nhất.
@@ -103,6 +132,8 @@
   chrome.storage.onChanged.addListener((changes, area) => {
     if (area === "local" && changes.antiUnsendEnabled) setEnabled(changes.antiUnsendEnabled.newValue);
   });
+  // Sticker và ảnh tải xong mới có kích thước, nên quét lại lúc đó.
+  document.addEventListener("load", schedule, true);
   new MutationObserver(schedule).observe(document.documentElement, {
     childList: true,
     subtree: true,
