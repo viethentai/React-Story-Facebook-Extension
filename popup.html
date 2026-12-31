@@ -817,8 +817,8 @@
 
     <section class="panel">
       <div class="tabs">
-        <button class="tab active" data-target="tab-remote">Điều khiển</button>
-        <button class="tab" data-target="tab-stealth">Ẩn danh</button>
+        <button class="tab active" data-target="tab-remote">Story</button>
+        <button class="tab" data-target="tab-message">Message</button>
         <button class="tab" data-target="tab-settings">Cài đặt</button>
       </div>
 
@@ -840,9 +840,6 @@
 
         <div id="message" class="message">Chọn một emoji để gửi reaction cho story đang mở.</div>
         <button id="open-story" class="action-btn" type="button">Mở Facebook Story</button>
-      </div>
-
-      <div id="tab-stealth" class="content">
         <div class="setting-block">
           <div class="setting-card">
             <div class="setting-row">
@@ -879,6 +876,24 @@
             <span id="stealth-saved" class="setting-help" aria-live="polite"></span>
             <button id="stealth-restore" class="mode-btn" type="button">Khôi phục mặc định</button>
           </details>
+        </div>
+      </div>
+
+      <div id="tab-message" class="content">
+        <div class="setting-block">
+          <div class="setting-card">
+            <div class="setting-row">
+              <div class="setting-copy">
+                <span class="setting-title">Chống thu hồi tin nhắn</span>
+                <span class="setting-help">Xem lại tin người khác đã thu hồi.</span>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="unsend-toggle">
+                <span class="toggle-track"></span>
+              </label>
+            </div>
+            <span class="setting-help">Chỉ lưu tin đã hiện khi đang mở đoạn chat trên facebook.com/messages. Đóng hoặc tải lại tab là mất.</span>
+          </div>
         </div>
       </div>
 

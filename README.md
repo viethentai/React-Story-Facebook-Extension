@@ -4,8 +4,8 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that r
 
 ## Features
 
-- **Controls:** search the emoji library, reuse recent emojis and send a reaction to the open Story.
-- **Anonymous:** block the Story "seen" report on facebook.com and messenger.com, count blocked requests and edit the blocked keywords / `doc_id`.
+- **Story:** search the emoji library, reuse recent emojis and send a reaction to the open Story. Also blocks the Story "seen" report on facebook.com and messenger.com, counts blocked requests and edits the blocked keywords / `doc_id`.
+- **Message:** optional anti-unsend on facebook.com/messages (off by default, kept in tab memory only).
 - **Settings:** Vietnamese or English, auto/dark/light theme, on-page emoji button and a local music player.
 
 ## Installation
@@ -18,7 +18,7 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that r
 ## Anonymous viewing
 
 - It only blocks the "seen" report. Reactions, replies, polls and stickers are still visible to the poster.
-- Facebook changes its API from time to time. If you show up as a viewer, open DevTools → **Network** → filter `graphql`, then add the new `fb_api_req_friendly_name` or `doc_id` under **Anonymous → Advanced**.
+- Facebook changes its API from time to time. If you show up as a viewer, open DevTools → **Network** → filter `graphql`, then add the new `fb_api_req_friendly_name` or `doc_id` under **Story → Advanced**.
 - Test with a second account first.
 
 ## Project structure
@@ -29,6 +29,8 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc) that r
 | `popup.html`, `popup.js` | Popup interface |
 | `story.js`, `styles.css` | Emoji button on the Story page |
 | `interceptor.js`, `bridge.js` | "Seen" report blocking |
+| `voice.js` | Keeps a copy of played voice messages for anti-unsend |
+| `message.js` | Anti-unsend for chats |
 | `db/emoji.json` | Emoji list with English and Vietnamese names |
 | `fonts/` | Bundled color emoji font |
 
