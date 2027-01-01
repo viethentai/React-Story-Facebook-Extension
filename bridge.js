@@ -54,6 +54,8 @@
   });
 
   window.addEventListener("message", (event) => {
+    // Tab cũ còn chạy script sau khi extension được tải lại thì bỏ qua.
+    if (!chrome.runtime?.id) return;
     if (event.source !== window) return;
     if (event.origin !== window.location.origin) return;
     const data = event.data;
