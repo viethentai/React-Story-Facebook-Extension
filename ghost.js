@@ -29,6 +29,7 @@
     button.textContent = language === "en" ? "Private reading · Tap to reply" : "Đang đọc ẩn · Bấm để trả lời";
     button.addEventListener("click", () => {
       unlocked.add(chat);
+      chat.setAttribute("data-react-ghost-open", "");
       update();
       chat.querySelector('[role="textbox"]')?.focus();
     });
@@ -89,18 +90,28 @@
     update();
   }
 
-  // Không cho con trỏ tự nhảy vào khung đang khóa.
-  document.addEventListener("focusin", (event) => {
-    for (const chat of overlays.keys()) {
-      if (chat.contains(event.target)) event.target.blur();
+  // Chặn sự kiện focus trước khi Facebook nhận được (con trỏ vào bằng cách không gọi focus()).
+  function blockFocus(event) {
+    if (!enabled || location.pathname.startsWith("/messages")) return;
+    for (const chat of findChats().keys()) {
+      if (chat.contains(event.target) && !unlocked.has(chat)) {
+        event.stopImmediatePropagation();
+        event.target.blur?.();
+        return;
+      }
     }
-  }, true);
+  }
+  window.addEventListener("focus", blockFocus, true);
+  window.addEventListener("focusin", blockFocus, true);
 
   // Rời khung sau khi trả lời thì khóa lại.
   document.addEventListener("pointerdown", (event) => {
     if (!enabled || event.target.closest?.(".react-ghost-overlay")) return;
     findChats().forEach((log, chat) => {
-      if (!chat.contains(event.target)) unlocked.delete(chat);
+      if (!chat.contains(event.target)) {
+        unlocked.delete(chat);
+        chat.removeAttribute("data-react-ghost-open");
+      }
     });
   }, true);
 
