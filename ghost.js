@@ -94,6 +94,8 @@
   function blockFocus(event) {
     if (!enabled || location.pathname.startsWith("/messages")) return;
     const target = event.target;
+    // Khi chuyển tab, sự kiện focus đến từ window hoặc document, không phải phần tử.
+    if (!(target instanceof Element)) return;
     if (target.getAttribute?.("role") === "textbox"
       && !target.closest('[role="main"], [role="dialog"], [data-react-ghost-open]')) {
       event.stopImmediatePropagation();
