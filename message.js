@@ -8,6 +8,8 @@
   const FLOATING_CHAT_ROW_SELECTOR = ".x78zum5.xdt5ytf.x1n2onr6[data-message-id]";
 
   let enabled = false;
+  let language = "vi";
+  const tr = (vi, en) => (language === "en" ? en : vi);
   const byId = new Map();
   let byWrapper = new WeakMap();
   let scheduled = false;
@@ -81,12 +83,13 @@
     const audio = audioById.get(saved.id);
     if (saved.voice) {
       parts.length = 0;
-      parts.push(`Tin thoại (${saved.voice})${audio ? "" : ", chưa lưu được âm thanh vì tin chưa được bấm nghe"}`);
+      const missing = audio ? "" : tr(", chưa lưu được âm thanh vì tin chưa được bấm nghe", ", audio not saved because it was not played");
+      parts.push(`${tr("Tin thoại", "Voice message")} (${saved.voice})${missing}`);
     }
     const media = audio ? [...saved.media, { tag: "audio", src: audio }] : saved.media;
     const empty = !parts.length && !media.length;
     const { column, background } = findNotice(row);
-    const text = empty ? "(loại tin này chưa lưu được)" : parts.join(" · ");
+    const text = empty ? tr("(loại tin này chưa lưu được)", "(this message type cannot be saved yet)") : parts.join(" · ");
 
     if (text) {
       const bubble = document.createElement("div");
@@ -118,7 +121,7 @@
     }
     const label = document.createElement("div");
     label.style.cssText = "margin:2px 12px 0;font-size:11px;color:#f0932b;";
-    label.textContent = "Đã thu hồi";
+    label.textContent = tr("Đã thu hồi", "Unsent");
     note.appendChild(label);
 
     if (column) {
@@ -181,6 +184,14 @@
     setTimeout(scan, 100);
   }
 
+  function removeNotes() {
+      document.querySelectorAll(`.${NOTE}`).forEach((note) => note.remove());
+      document.querySelectorAll(`[${HIDDEN}]`).forEach((column) => {
+        column.style.display = "";
+        column.removeAttribute(HIDDEN);
+      });
+  }
+
   function setEnabled(value) {
     enabled = Boolean(value);
     document.documentElement.dataset.reactUnsend = enabled ? "on" : "off";
@@ -188,11 +199,7 @@
       byId.clear();
       audioById.clear();
       byWrapper = new WeakMap();
-      document.querySelectorAll(`.${NOTE}`).forEach((note) => note.remove());
-      document.querySelectorAll(`[${HIDDEN}]`).forEach((column) => {
-        column.style.display = "";
-        column.removeAttribute(HIDDEN);
-      });
+      removeNotes();
     }
     schedule();
   }
@@ -221,8 +228,16 @@
     if (url) audioById.set(event.data.messageId, url);
   });
 
-  chrome.storage.local.get({ antiUnsendEnabled: false }, (data) => setEnabled(data.antiUnsendEnabled));
+  chrome.storage.local.get({ antiUnsendEnabled: false, uiLanguage: "vi" }, (data) => {
+    language = data.uiLanguage;
+    setEnabled(data.antiUnsendEnabled);
+  });
   chrome.storage.onChanged.addListener((changes, area) => {
+    if (area === "local" && changes.uiLanguage) {
+      language = changes.uiLanguage.newValue;
+      removeNotes();
+      schedule();
+    }
     if (area === "local" && changes.antiUnsendEnabled) setEnabled(changes.antiUnsendEnabled.newValue);
   });
   // Sticker và ảnh tải xong mới có kích thước, nên quét lại lúc đó.
