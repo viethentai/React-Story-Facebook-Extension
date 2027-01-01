@@ -6,9 +6,9 @@ const AUDIO_STATE_KEY = "audioPlaybackState";
 const LANGUAGE_KEY = "uiLanguage";
 const ACTIVE_TAB_KEY = "activePopupTab";
 const ENGLISH = {
-  "Chống thu hồi tin nhắn": "Anti-unsend", "Xem lại tin người khác đã thu hồi.": "Keep seeing messages other people unsent.", "Chỉ lưu tin đã hiện khi đang mở đoạn chat trên facebook.com/messages. Đóng hoặc tải lại tab là mất.": "Only keeps messages shown while the chat is open on facebook.com/messages. Closing or reloading the tab erases them.",
+  "Chống thu hồi tin nhắn": "Anti-unsend", "Xem lại tin người khác đã thu hồi.": "Keep seeing messages other people unsent.", "Chỉ lưu tin đã hiện khi đang mở đoạn chat, ở trang tin nhắn hoặc khung chat nhỏ. Đóng hoặc tải lại tab là mất. Tin thoại phải bấm nghe trước khi bị thu hồi thì mới lưu được âm thanh.": "Only keeps messages shown while the chat is open, on the Messages page or in a floating chat. Closing or reloading the tab erases them. Voice audio is only saved if you play it before it is unsent.",
   "Nâng cao": "Advanced", "Khôi phục mặc định": "Restore defaults", "Đã khôi phục từ khóa mặc định.": "Default keywords restored.",
-  "Ẩn danh": "Anonymous", "Chặn báo \"đã xem\" Story": "Block Story \"seen\" reports", "Người đăng sẽ không thấy bạn trong danh sách đã xem.": "The poster will not see you in the viewer list.",
+  "Chặn báo \"đã xem\" Story": "Block Story \"seen\" reports", "Người đăng sẽ không thấy bạn trong danh sách đã xem.": "The poster will not see you in the viewer list.",
   "Đang bật": "On", "Đã tắt": "Off", "Request đã chặn": "Blocked requests", "Đặt lại": "Reset", "Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)": "Keywords / doc_id to block (one per line)", "Lưu từ khóa": "Save keywords",
   "Thả cảm xúc, trả lời hoặc bấm sticker thì chủ story vẫn thấy.": "Reactions, replies and sticker taps are still visible to the poster.",
   "Story & Chat Toolkit": "Story & Chat Toolkit",
@@ -18,7 +18,7 @@ const ENGLISH = {
   "Facebook · Story": "Facebook · Story", "Facebook · Messages": "Facebook · Messages", "Facebook · Trang chủ": "Facebook · Home",
   "Trang chat Facebook": "Facebook chat page", "Chống thu hồi tin nhắn đang bật.": "Anti-unsend is on.", "Chống thu hồi tin nhắn đang tắt.": "Anti-unsend is off.", "Chức năng chat nằm trong tab Message.": "Chat tools are in the Message tab.", "Trang Facebook": "Facebook page", "Mở Story hoặc trang chat để dùng công cụ.": "Open a Story or chat page to use the tools.",
   "Messenger": "Messenger", "Chặn báo đã xem đang bật.": "Seen blocking is on.", "Chặn báo đã xem đang tắt.": "Seen blocking is off.", "Trang không được hỗ trợ": "Unsupported page", "Mở Facebook để dùng extension.": "Open Facebook to use the extension.",
-  "Tab": "Tab", "Điều khiển": "Controls", "Cài đặt": "Settings", "Làm mới": "Refresh",
+  "Tab": "Tab", "Cài đặt": "Settings", "Làm mới": "Refresh",
   "Tìm emoji hoặc dán trực tiếp ký tự…": "Find an emoji or paste a character…", "Gần đây": "Recent", "Kho emoji": "Emoji library",
   "Chọn một emoji để gửi reaction cho story đang mở.": "Choose an emoji to react to the open story.",
   "Ngôn ngữ": "Language", "Chọn ngôn ngữ hiển thị cho tiện ích.": "Choose the extension display language.",
@@ -26,7 +26,7 @@ const ENGLISH = {
   "Chế độ sáng/tối": "Light/dark mode", "Đang tự động đồng bộ theo giao diện web.": "Automatically follows the website appearance.", "Giao diện: Tự động": "Appearance: Auto",
   "Nhạc nền": "Background music", "Thêm nhiều bài hát và phát các định dạng mà trình duyệt hỗ trợ.": "Add songs and play formats supported by the browser.", "Thêm bài hát": "Add songs", "Xóa playlist": "Clear playlist",
   "Đang phát": "Now playing", "0 bài": "0 tracks", "Chưa có bài hát nào.": "No songs yet.", "Lùi": "Previous", "Phát": "Play", "Tạm dừng": "Pause", "Tới": "Next", "Âm lượng": "Volume", "Playlist đang trống.": "The playlist is empty.", "Mở Facebook Story": "Open Facebook Story",
-  "Không thể tải danh sách emoji.": "Could not load the emoji list.", "Tab story đã sẵn sàng. Chọn emoji để gửi reaction.": "Story tab is ready. Choose an emoji to react.", "Bạn đang ở Facebook nhưng chưa mở story.": "You are on Facebook, but no story is open.", "Popup chỉ hoạt động khi tab hiện tại là Facebook Story.": "The popup only works when the current tab is a Facebook Story.",
+  "Không thể tải danh sách emoji.": "Could not load the emoji list.", "Tab story đã sẵn sàng. Chọn emoji để gửi reaction.": "Story tab is ready. Choose an emoji to react.", "Bạn đang ở Facebook nhưng chưa mở story.": "You are on Facebook, but no story is open.", "Thả cảm xúc chỉ dùng được khi đang mở Facebook Story.": "Reactions only work while a Facebook Story is open.",
   "Giao diện: Dark": "Appearance: Dark", "Đang khóa popup ở dark mode.": "Popup is locked to dark mode.", "Giao diện: Light": "Appearance: Light", "Đang khóa popup ở light mode.": "Popup is locked to light mode.",
   "Không tìm thấy tab": "No tab found", "Không có URL hoạt động": "No active URL", "Sẵn sàng gửi reaction": "Ready to react", "Đang ở Facebook": "On Facebook", "Hãy mở một story": "Open a story", "Sai ngữ cảnh": "Wrong context",
   "Không có emoji phù hợp với từ khóa hiện tại.": "No emoji matches the current search.", "Các emoji bạn dùng gần đây sẽ hiện ở đây.": "Your recently used emoji will appear here.",
@@ -44,7 +44,6 @@ const state = {
   isOnFacebook: false,
   isOnStory: false,
   isOnMessages: false,
-  isOnMessenger: false,
   isPageConnected: false,
   stealthEnabled: true,
   antiUnsendEnabled: false,
@@ -585,7 +584,6 @@ async function refreshActiveTabState(showMessage = false) {
   state.isOnFacebook = hostname === "facebook.com" || hostname.endsWith(".facebook.com");
   state.isOnStory = url?.protocol === "https:" && hostname === "www.facebook.com" && /^\/stories(?:\/|$)/.test(url.pathname);
   state.isOnMessages = state.isOnFacebook && url.pathname.startsWith("/messages");
-  state.isOnMessenger = hostname === "messenger.com" || hostname.endsWith(".messenger.com");
   const storedFeatures = await chrome.storage.local.get({ stealthEnabled: true, antiUnsendEnabled: false });
   state.stealthEnabled = Boolean(storedFeatures.stealthEnabled);
   state.antiUnsendEnabled = Boolean(storedFeatures.antiUnsendEnabled);
@@ -605,7 +603,7 @@ async function refreshActiveTabState(showMessage = false) {
     } else if (state.isOnFacebook) {
       setMessage(state.isOnMessages ? "Chức năng chat nằm trong tab Message." : "Bạn đang ở Facebook nhưng chưa mở story.", "warning");
     } else {
-      setMessage("Popup chỉ hoạt động khi tab hiện tại là Facebook Story.", "warning");
+      setMessage("Thả cảm xúc chỉ dùng được khi đang mở Facebook Story.", "warning");
     }
   }
 }
@@ -1162,12 +1160,6 @@ function renderPageState() {
   if (state.isOnMessages) {
     elements.pageStatusLabel.textContent = t("Facebook · Messages");
     elements.pageStatus.className = `status-pill ${state.antiUnsendEnabled ? "ready" : "warning"}`;
-    return;
-  }
-
-  if (state.isOnMessenger) {
-    elements.pageStatusLabel.textContent = pathname ? `${hostname}${pathname}` : hostname;
-    elements.pageStatus.className = `status-pill ${state.stealthEnabled ? "ready" : "warning"}`;
     return;
   }
 
