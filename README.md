@@ -29,6 +29,7 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc): react
 | `popup.html`, `popup.js` | Popup interface |
 | `story.js`, `styles.css` | Emoji button on the Story page |
 | `interceptor.js`, `bridge.js` | "Seen" report blocking |
+| `ghost-focus.js` | Stops floating chats from grabbing the cursor during private reading |
 | `ghost.js` | Private reading lock for floating chats |
 | `voice.js` | Keeps a copy of played voice messages for anti-unsend |
 | `message.js` | Anti-unsend for chats |
