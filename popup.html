@@ -191,19 +191,35 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
+      flex: 0 1 65%;
+      width: 65%;
+      max-width: 65%;
+      min-width: 0;
       padding: 7px 11px;
       border-radius: 999px;
       background: rgba(22, 34, 56, 0.06);
       font-size: 11px;
       font-weight: 600;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
 
     .status-pill::before {
       content: "";
+      flex: 0 0 8px;
       width: 8px;
       height: 8px;
       border-radius: 50%;
       background: #9aa9bd;
+    }
+
+    .status-pill-label {
+      display: block;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
 
     .status-pill.ready {
@@ -801,16 +817,10 @@
         <span class="eyebrow-dot"></span>
         Story &amp; Chat Toolkit
       </div>
-      <h1>Công cụ Story và Chat cho Facebook</h1>
-
       <div class="status-card">
         <div class="status-row">
           <span class="status-label">Trạng thái tab hiện tại</span>
-          <span id="page-status" class="status-pill">Đang kiểm tra</span>
-        </div>
-        <div class="helper-row">
-          <span class="meta-label">Tab</span>
-          <span id="page-meta" class="meta-value">Chưa xác định</span>
+          <span id="page-status" class="status-pill"><span id="page-status-label" class="status-pill-label">Đang kiểm tra</span></span>
         </div>
       </div>
     </section>
@@ -870,6 +880,18 @@
 
           <details class="setting-card">
             <summary class="setting-title">Nâng cao</summary>
+            <div class="setting-row">
+              <div class="setting-copy">
+                <span class="setting-title">Chẩn đoán request chat</span>
+                <span class="setting-help">Bật trước khi mở khung chat, tắt sau khi lấy log. Chỉ lưu tên request hoặc pathname, doc_id và loại kết nối.</span>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="stealth-diagnostics-toggle">
+                <span class="toggle-track"></span>
+              </label>
+            </div>
+            <textarea id="stealth-diagnostics-output" class="search keyword-input" rows="5" readonly placeholder="Chưa ghi nhận request nào."></textarea>
+            <button id="stealth-diagnostics-clear" class="ghost-btn" type="button">Xóa danh sách</button>
             <label class="setting-help" for="stealth-keywords">Từ khóa / doc_id cần chặn (mỗi dòng 1 mục)</label>
             <textarea id="stealth-keywords" class="search keyword-input" rows="4" spellcheck="false"></textarea>
             <button id="stealth-save" class="action-btn" type="button">Lưu từ khóa</button>
@@ -892,7 +914,7 @@
                 <span class="toggle-track"></span>
               </label>
             </div>
-            <span class="setting-help">Chỉ lưu tin đã hiện khi đang mở đoạn chat trên facebook.com/messages. Đóng hoặc tải lại tab là mất.</span>
+            <span class="setting-help">Chỉ lưu tin đã hiện khi đang mở đoạn chat, ở trang tin nhắn hoặc khung chat nhỏ. Đóng hoặc tải lại tab là mất. Tin thoại phải bấm nghe trước khi bị thu hồi thì mới lưu được âm thanh.</span>
           </div>
         </div>
       </div>

@@ -4,8 +4,8 @@ A Manifest V3 extension for Chromium browsers (Chrome, Edge, Cốc Cốc): react
 
 ## Features
 
-- **Story:** search the emoji library, reuse recent emojis and send a reaction to the open Story. Also blocks the Story "seen" report on facebook.com and messenger.com, counts blocked requests and edits the blocked keywords / `doc_id`.
-- **Message:** optional anti-unsend on facebook.com/messages (off by default, kept in tab memory only).
+- **Story:** search the emoji library, reuse recent emojis and send a reaction to the open Story. Also blocks the Story "seen" report on facebook.com, counts blocked requests and edits the blocked keywords / `doc_id`.
+- **Message:** optional anti-unsend on facebook.com/messages and the floating chat windows (off by default, kept in tab memory only). Voice message audio is only saved if you play it before it is unsent. Request diagnostics under **Story → Advanced** record request names locally for troubleshooting.
 - **Settings:** Vietnamese or English, auto/dark/light theme, on-page emoji button and a local music player.
 
 ## Installation
