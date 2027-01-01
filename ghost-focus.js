@@ -5,11 +5,10 @@
   function isLockedChatBox(element) {
     const state = document.documentElement.dataset.reactGhost;
     if (!state || state === "off" || location.pathname.startsWith("/messages")) return false;
-    if (element.getAttribute("role") !== "textbox" || element.closest('[role="main"], [data-react-ghost-open]')) return false;
-    for (let box = element.parentElement; box && box !== document.body; box = box.parentElement) {
-      if (box.querySelector('[role="log"]')) return true;
-    }
-    return false;
+    // Không đợi danh sách tin: khung vừa bật có thể kích hoạt ô nhập trước khi tin tải xong.
+    // Ô nhập của khung chat nhỏ nằm ngoài bảng tin và không thuộc hộp thoại.
+    return element.getAttribute("role") === "textbox"
+      && !element.closest('[role="main"], [role="dialog"], [data-react-ghost-open]');
   }
 
   HTMLElement.prototype.focus = function (...args) {
