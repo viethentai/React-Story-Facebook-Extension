@@ -4,7 +4,12 @@
   let language = "vi";
   let timer = 0;
   const overlays = new Map(); // khung chat -> lớp phủ
-  const unlocked = new WeakSet();
+  const unlocked = new WeakSet(); // đã bấm "trả lời"
+  const userOpened = new WeakSet(); // người dùng tự mở: không khóa
+  const known = new WeakSet();
+  let openedAt = 0;
+  const isOpen = (chat) => unlocked.has(chat) || userOpened.has(chat);
+  const justOpenedByUser = () => Date.now() - openedAt < 3000;
 
   // Khung chat nhỏ là phần tử nhỏ nhất chứa cả danh sách tin (role=log) và ô nhập.
   function findChats() {
@@ -13,7 +18,15 @@
       if (log.closest('[role="main"]')) return;
       let box = log.parentElement;
       while (box && box !== document.body && !box.querySelector('[role="textbox"]')) box = box.parentElement;
-      if (box && box !== document.body) chats.set(box, log);
+      if (!box || box === document.body) return;
+      chats.set(box, log);
+      if (known.has(box)) return;
+      // Phân loại một lần khi khung vừa xuất hiện.
+      known.add(box);
+      if (justOpenedByUser()) {
+        userOpened.add(box);
+        box.setAttribute("data-react-ghost-open", "");
+      }
     });
     return chats;
   }
@@ -61,13 +74,17 @@
     // Trang /messages đánh dấu đã xem ngay khi mở đoạn chat nên không áp dụng.
     const chats = enabled && !location.pathname.startsWith("/messages") ? findChats() : new Map();
     for (const chat of overlays.keys()) {
-      if (!chats.has(chat) || unlocked.has(chat)) removeOverlay(chat);
+      if (!chats.has(chat) || isOpen(chat)) removeOverlay(chat);
     }
     // Trạng thái để kiểm tra lỗi.
     document.documentElement.dataset.reactGhost = enabled ? `chats:${chats.size}` : "off";
 
     chats.forEach((log, chat) => {
-      if (unlocked.has(chat)) return;
+      if (isOpen(chat)) {
+        chat.removeAttribute("data-react-ghost-locked");
+        return;
+      }
+      chat.setAttribute("data-react-ghost-locked", "");
       if (!overlays.has(chat)) overlays.set(chat, createOverlay(chat));
       if (chat.contains(document.activeElement)) document.activeElement.blur();
 
@@ -97,13 +114,14 @@
     // Khi chuyển tab, sự kiện focus đến từ window hoặc document, không phải phần tử.
     if (!(target instanceof Element)) return;
     if (target.getAttribute?.("role") === "textbox"
-      && !target.closest('[role="main"], [role="dialog"], [data-react-ghost-open]')) {
+      && !target.closest('[role="main"], [role="dialog"], [data-react-ghost-open]')
+      && (!justOpenedByUser() || target.closest("[data-react-ghost-locked]"))) {
       event.stopImmediatePropagation();
       target.blur();
       return;
     }
     for (const chat of findChats().keys()) {
-      if (chat.contains(event.target) && !unlocked.has(chat)) {
+      if (chat.contains(event.target) && !isOpen(chat)) {
         event.stopImmediatePropagation();
         event.target.blur?.();
         return;
@@ -117,12 +135,32 @@
   document.addEventListener("pointerdown", (event) => {
     if (!enabled || event.target.closest?.(".react-ghost-overlay")) return;
     findChats().forEach((log, chat) => {
-      if (!chat.contains(event.target)) {
+      if (!chat.contains(event.target) && !userOpened.has(chat)) {
         unlocked.delete(chat);
         chat.removeAttribute("data-react-ghost-open");
       }
     });
   }, true);
+
+  // Ghi lại cú bấm có thể mở khung chat: danh bạ, danh sách tin nhắn, icon thu nhỏ, nút "Nhắn tin".
+  function noteUserOpen(event) {
+    if (!enabled || !event.isTrusted) return;
+    if (event.type === "keydown" && event.key !== "Enter") return;
+    const target = event.target;
+    if (!(target instanceof Element) || target.closest(".react-ghost-overlay")) return;
+    // Bấm bên trong khung chat đang mở (thu nhỏ, đóng…) không phải là mở khung.
+    for (const chat of findChats().keys()) {
+      if (chat.contains(target)) return;
+    }
+    // Trong bảng tin chỉ tính nút nhắn tin, để thích hay bình luận không bị hiểu là mở chat.
+    const button = target.closest('[role="button"], [role="link"], a, button');
+    const label = `${button?.getAttribute("aria-label") || ""} ${button?.textContent || ""}`;
+    if (target.closest('[role="main"]') && !/nhắn tin|message/i.test(label.normalize("NFC"))) return;
+    openedAt = Date.now();
+    document.documentElement.dataset.reactGhostOpened = String(openedAt);
+  }
+  window.addEventListener("pointerdown", noteUserOpen, true);
+  window.addEventListener("keydown", noteUserOpen, true);
 
   chrome.storage.local.get({ ghostChatEnabled: false, uiLanguage: "vi" }, (data) => {
     language = data.uiLanguage;
