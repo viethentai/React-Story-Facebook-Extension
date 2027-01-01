@@ -93,6 +93,13 @@
   // Chặn sự kiện focus trước khi Facebook nhận được (con trỏ vào bằng cách không gọi focus()).
   function blockFocus(event) {
     if (!enabled || location.pathname.startsWith("/messages")) return;
+    const target = event.target;
+    if (target.getAttribute?.("role") === "textbox"
+      && !target.closest('[role="main"], [role="dialog"], [data-react-ghost-open]')) {
+      event.stopImmediatePropagation();
+      target.blur();
+      return;
+    }
     for (const chat of findChats().keys()) {
       if (chat.contains(event.target) && !unlocked.has(chat)) {
         event.stopImmediatePropagation();
