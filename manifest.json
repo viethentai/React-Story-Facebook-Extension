@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Story & Chat Toolkit for Facebook",
   "description": "Thả emoji bất kỳ, xem story ẩn danh và xem lại tin nhắn bị thu hồi",
-  "version": "7.10.4",
+  "version": "7.10.5",
   "icons": {
     "16": "icon/icon16.png",
     "48": "icon/icon48.png",
