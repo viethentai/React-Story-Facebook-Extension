@@ -62,6 +62,8 @@
     for (const chat of overlays.keys()) {
       if (!chats.has(chat) || unlocked.has(chat)) removeOverlay(chat);
     }
+    // Trạng thái để kiểm tra lỗi.
+    document.documentElement.dataset.reactGhost = enabled ? `chats:${chats.size}` : "off";
 
     chats.forEach((log, chat) => {
       if (unlocked.has(chat)) return;
